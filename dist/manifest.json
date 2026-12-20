@@ -1,16 +1,15 @@
 {
-  "name": "Ahmed Hamzah - Senior Backend Developer",
-  "short_name": "Ahmed Hamzah",
-  "description": "Senior Backend Developer specializing in Python, Django, and AI/ML integration",
-  "start_url": "/",
-  "scope": "/",
+  "name": "Ahmed M. Hamzah | Senior Backend & AI Engineer",
+  "short_name": "Ahmed M. Hamzah",
+  "description": "Founder of Hamzawi Soft. Backend engineering, AI and business software.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "theme_color": "#1a1a2e",
-  "background_color": "#ffffff",
-  "orientation": "portrait-primary",
+  "theme_color": "#0a0c0d",
+  "background_color": "#0a0c0d",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "./favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

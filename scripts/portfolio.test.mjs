@@ -1,0 +1,76 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { existsSync, readFileSync } from 'node:fs'
+import { projects, repoUrl } from '../src/data/projects.js'
+import { site, resume } from '../src/data/profile.js'
+
+const read = path => readFileSync(`dist/${path}`, 'utf8')
+const languages = ['en', 'ar']
+const pages = new Map()
+for (const lang of languages) {
+  for (const project of [null, ...projects]) {
+    const suffix = project ? `projects/${project.slug}/` : ''
+    const path = (lang === 'ar' ? 'ar/' : '') + suffix
+    pages.set(site + path, { lang, project, suffix, html: read(path + 'index.html') })
+  }
+}
+
+test('robots and sitemap list exactly the canonical pages', () => {
+  assert.equal(pages.size, (projects.length + 1) * languages.length)
+  const urls = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])
+  assert.deepEqual(urls.sort(), [...pages.keys()].sort())
+  assert.ok(read('robots.txt').includes(`Sitemap: ${site}sitemap.xml`))
+})
+
+test('the downloadable PDF is identical to the source résumé', () => {
+  const pdf = readFileSync(`dist/${resume}`)
+  assert.equal(pdf.subarray(0, 5).toString(), '%PDF-')
+  assert.deepEqual(pdf, readFileSync(`public/${resume}`))
+})
+
+test('Google Search Console verification is served unchanged at the site root', () => {
+  const file = 'googlec4596c0a1de0ac4e.html'
+  assert.equal(read(file), `google-site-verification: ${file}`)
+  assert.deepEqual(readFileSync(`dist/${file}`), readFileSync(`public/${file}`))
+})
+
+for (const [url, { html, lang, project, suffix }] of pages) {
+  test(`prerendered content and links: ${url}`, () => {
+    assert.ok(html.includes(`<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">`))
+    assert.equal(html.match(/<h1\b/g)?.length, 1)
+    assert.ok(html.includes(`<link rel="canonical" href="${url}"`))
+    for (const other of [...languages, 'x-default']) {
+      const target = site + (other === 'ar' ? 'ar/' : '') + suffix
+      assert.ok(html.includes(`hreflang="${other}" href="${target}"`))
+    }
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])
+    assert.equal(schema.url, url)
+    assert.equal(schema.inLanguage, lang)
+    assert.equal(schema['@type'], project ? 'WebPage' : 'ProfilePage')
+    const entity = schema.mainEntity
+    if (project) {
+      assert.equal(entity.name, project.name[lang === 'ar' ? 1 : 0])
+      assert.deepEqual(entity.codeRepository, project.repos?.map(repoUrl))
+      assert.equal(entity[project.collaboration ? 'contributor' : 'author'].name, 'Ahmed Moheb Hamzah')
+    } else {
+      assert.equal(entity.name, 'Ahmed Moheb Hamzah')
+      assert.equal(html.match(/class="card /g)?.length, projects.length)
+    }
+    assert.ok(html.includes(`property="og:url" content="${url}"`))
+    assert.ok(html.includes(resume))
+    const image = html.match(/property="og:image" content="([^"]+)"/)[1]
+    const links = [...html.matchAll(/\b(?:src|href)="([^"]+)"/g)].map(m => m[1])
+    for (const link of [image, ...links]) {
+      const target = new URL(link, url)
+      if (target.origin !== new URL(site).origin) continue
+      const { hash } = target
+      target.hash = ''
+      if (target.pathname.endsWith('/')) {
+        assert.ok(pages.has(target.href), link)
+        if (hash) assert.ok(pages.get(target.href).html.includes(`id="${hash.slice(1)}"`), link)
+      } else {
+        assert.ok(existsSync(`dist${target.pathname}`), link)
+      }
+    }
+  })
+}
