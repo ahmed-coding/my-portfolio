@@ -3,7 +3,40 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "routes": [
+    {
+      "src": "^/((?:ar/)?(?:projects/[a-z0-9-]+/)?)$",
+      "methods": ["GET", "HEAD"],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:[^,]*,\\s*)*text/markdown\\s*(?:;\\s*q=(?:1(?:\\.0{0,3})?|0?\\.\\d{0,2}[1-9]\\d{0,2})\\s*)?(?:,.*)?"
+        }
+      ],
+      "dest": "/$1index.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept",
+        "Link": "</.well-known/ard.json>; rel=\"ard\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      }
+    }
+  ],
   "headers": [
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Vary", "value": "Accept" },
+        { "key": "Link", "value": "</.well-known/ard.json>; rel=\"ard\", </.well-known/ard.json>; rel=\"ai-catalog\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" }
+      ]
+    },
+    {
+      "source": "/(ar/|projects/[^/]+/|ar/projects/[^/]+/)",
+      "headers": [
+        { "key": "Vary", "value": "Accept" },
+        { "key": "Link", "value": "</.well-known/ard.json>; rel=\"ard\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\"" }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [

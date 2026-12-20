@@ -12,4 +12,12 @@
 
 When adding a project, supply the 1080 × 720 illustration at `public/work/{slug}.webp` and a 540 × 360 thumbnail at `public/work/thumbs/{slug}.webp`. Publish only public source links and attribute team contributions with `collaboration: true`.
 
+## Agent discovery checks
+
+The `Link` response header advertises the ARD manifest and `llms.txt`. Vercel routes an explicit `Accept: text/markdown` request to the corresponding static document and sends `Vary: Accept`. Browsers get the HTML page by default. The `Content-Signal` policy requests that crawlers allow search and AI input and exclude the content from training. Compliance depends on the crawler.
+
+With a fresh build and preview server running, use `node scripts/check-discovery.mjs http://127.0.0.1:4173/`. After deployment, run `node scripts/check-discovery.mjs` to check the public host. This also checks that ordinary HTML still works after requesting Markdown.
+
+DNS-AID requires a domain with DNS control. The portfolio advertises a read-only catalog over HTTPS. It does not host an A2A agent or an MCP server.
+
 Run `npm run build` before `npm test`. The tests check generated pages, structured data, internal links, local files, PDF consistency and sitemap coverage. Use `npm run preview` to inspect the build. See [search engine setup](SEARCH_ENGINE_SETUP.md) for checks that require a public deployment and access to the relevant accounts.

@@ -5,6 +5,7 @@ import { projects, repoUrl } from '../src/data/projects.js'
 import { site, resume, questions, networks } from '../src/data/profile.js'
 
 const read = path => readFileSync(`dist/${path}`, 'utf8')
+const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'))
 const languages = ['en', 'ar']
 const pages = new Map()
 for (const lang of languages) {
@@ -20,6 +21,7 @@ test('robots and sitemap list exactly the canonical pages', () => {
   const urls = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])
   assert.deepEqual(urls.sort(), [...pages.keys()].sort())
   assert.ok(read('robots.txt').includes(`Sitemap: ${site}sitemap.xml`))
+  assert.match(read('robots.txt'), /User-agent: \*\s+Content-Signal: search=yes, ai-input=yes, ai-train=no\s+Allow: \//)
 })
 
 test('the downloadable PDF is identical to the source résumé', () => {
@@ -72,6 +74,30 @@ test('social links have the confirmed destinations on every page', () => {
   for (const { html } of pages.values()) {
     for (const { label, href } of networks) assert.ok(html.includes(`href="${href}" aria-label="${label}"`))
   }
+})
+
+test('Markdown requests resolve to the matching document and exclude assets', () => {
+  const [route] = vercel.routes
+  assert.deepEqual(route.methods, ['GET', 'HEAD'])
+  const accept = new RegExp(`^(?:${route.has[0].value})$`)
+  assert.ok(accept.test('text/markdown'))
+  assert.ok(accept.test('text/markdown, text/html;q=0.8'))
+  for (const type of ['*/*', 'text/html', 'text/markdown;q=0', 'text/markdown;q=0.00, */*']) {
+    assert.ok(!accept.test(type), type)
+  }
+  const source = new RegExp(route.src)
+  for (const url of pages.keys()) {
+    const { pathname } = new URL(url)
+    assert.equal(pathname.replace(source, route.dest), `${pathname}index.md`)
+  }
+  for (const path of ['/robots.txt', '/index.md', '/googlec4596c0a1de0ac4e.html', '/assets/app.js', '/other/']) {
+    assert.ok(!source.test(path))
+  }
+  assert.equal(route.headers.Vary, 'Accept')
+  assert.equal(route.headers['Content-Type'], 'text/markdown; charset=utf-8')
+  const home = vercel.headers.find(rule => rule.source === '/')
+  assert.ok(home.headers.some(h => h.key === 'Vary' && h.value === 'Accept'))
+  assert.ok(home.headers.some(h => h.key === 'Link' && h.value.includes('</.well-known/ard.json>; rel="ard"')))
 })
 
 for (const [url, { html, lang, project, suffix }] of pages) {

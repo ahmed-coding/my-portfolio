@@ -117,7 +117,12 @@ try {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${pages.map(({ path, project }) => `  <url><loc>${site}${path}</loc><image:image><image:loc>${imageURL(project)}</image:loc></image:image></url>`).join('\n')}
 </urlset>\n`)
-  await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site}sitemap.xml\n`)
+  await writeFile('dist/robots.txt', `User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: ${site}sitemap.xml
+`)
   console.log(`Rendered ${pages.length} HTML pages, Markdown, discovery files and sitemap for ${site}`)
 } finally {
   await vite.close()
