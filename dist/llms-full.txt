@@ -1,0 +1,1113 @@
+# Ahmed M. Hamzah
+
+[Original page](https://ahmed-coding.vercel.app/)
+
+Senior Backend & AI Engineer
+
+Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years building Python and Django backends, AI agents, business systems and mobile APIs.
+
+## Experience
+
+### Hamzawi Soft · Founder & Software Engineer
+
+Aug 2026 – Present
+
+I founded Hamzawi Soft in Sana’a to build custom software for businesses. I work with teams to map their processes, choose the architecture and deliver web, mobile and AI tools in Arabic and English.
+
+### Independent · Backend & Trading Systems Developer
+
+Mar 2022 – Present
+
+I took five backend systems from requirements to production, serving over 10,000 users. My work included real estate search, ML price estimates and tools for testing trading strategies.
+
+### NQ7 Group · Senior Django Developer & Team Lead
+
+Jan 2021 – Oct 2024
+
+I led five backend developers and coordinated with frontend and mobile teams. We built over 40 REST endpoints and maintained internal platforms for three institutions with 5,000+ daily users.
+
+## Skills
+
+- Backend engineering: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets
+- Applied AI: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy
+- Data & infrastructure: PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD
+- Web & mobile: React · Next.js · TypeScript · JavaScript · Tailwind CSS · Flutter · Dart · Android · Java · Firebase · RTL · SEO
+- Security & quality: JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git
+- Technical leadership: Product discovery · Architecture · Team leadership · Code review · Technical documentation · Delivery planning
+
+## Projects
+
+- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
+- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
+- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
+- [Multi-Agent Workspace](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
+- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
+- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md)
+- [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
+- [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
+- [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
+- [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md)
+- [Arabic Business Assistant](https://ahmed-coding.vercel.app/projects/business-assistant/index.md)
+- [Customer Conversation API](https://ahmed-coding.vercel.app/projects/conversation-api/index.md)
+
+## Working with me
+
+### What can you build for my business?
+
+I design APIs and build web, desktop and mobile tools around your team’s daily work. For example, I connected hotel reception and housekeeping so both teams can track the same room from check-in to checkout.
+
+### Can an AI assistant work with our internal documents?
+
+Yes. I use retrieval-augmented generation (RAG) to find relevant passages before the model answers. In my Frappe workspace, each site has separate storage and access rules control which tools agents can use.
+
+### Can you join an existing development team?
+
+Yes. I’ve led a team of five backend developers and contributed to shared Django and Android repositories. On Fashion Commerce, I worked with the team on the APIs, shopping cart, checkout and PDF invoices.
+
+### What should I include in a project brief?
+
+Tell me who will use the product, which task takes the most time today and what a successful first release should do. If you have an existing system, include the integrations you need and any deadline. A short message in Arabic or English is enough to start.
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Gravitas Core
+
+[Original page](https://ahmed-coding.vercel.app/projects/gravitas-core/)
+
+A Python MCP server that lets coding agents pick up unfinished work after a restart.
+
+Ahmed M. Hamzah · Public code
+
+GitHub activity: Feb 2026
+
+## The challenge
+
+Switching models mid-task can cost an agent its working context. A new session needs to know what changed, which checks failed and what to try next.
+
+## My approach
+
+I built a task ledger in SQLite that records each transition from planning to execution and verification. It keeps failed attempts alongside the current state.
+
+I connected browser checks in Playwright to the same workflow. A handover package carries the goal, constraints and evidence into the next session.
+
+## Technologies
+
+Python · MCP · SQLite · Playwright
+
+## GitHub
+
+- [Gravitas-Core](https://github.com/ahmed-coding/Gravitas-Core)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# AI Real Estate Platform
+
+[Original page](https://ahmed-coding.vercel.app/projects/real-estate/)
+
+Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.
+
+Ahmed M. Hamzah · Public code
+
+GitHub activity: Jan 2024 – Mar 2026
+
+## The challenge
+
+A buyer needs fast search results while a seller may be generating a description or estimating a price. Putting every request through the same process makes lightweight interactions wait for slower ones.
+
+## My approach
+
+I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.
+
+I combined Elasticsearch filters with a retrieval-based assistant so people can explore the catalog with structured criteria or a question in their own words.
+
+## Technologies
+
+Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+
+## GitHub
+
+- [RealEstate-Project](https://github.com/ahmed-coding/RealEstate-Project)
+- [RealEstate-Web](https://github.com/ahmed-coding/RealEstate-Web)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Hotel Operations Suite
+
+[Original page](https://ahmed-coding.vercel.app/projects/hotel-operations/)
+
+A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: Nov 2026 – Dec 2026
+
+## The challenge
+
+Reception and housekeeping need a shared view of room readiness. The company operating the software also needs to manage subscriptions across properties while keeping each hotel’s records separate.
+
+## My approach
+
+I worked on a Windows application in C# and .NET that connects reservations, arrivals, room status and checkout in one hotel-local workflow.
+
+I separated licensing, billing and support into a Django platform with a versioned REST API and audit records scoped to each property.
+
+## Technologies
+
+C# · .NET · Django · Django REST Framework
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Multi-Agent Workspace
+
+[Original page](https://ahmed-coding.vercel.app/projects/agent-workspace/)
+
+A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: Oct 2026 – Nov 2026
+
+## The challenge
+
+An agent answering a question needs the right documents and a controlled set of tools. With several teams sharing infrastructure, both have to respect the boundaries of each workspace.
+
+## My approach
+
+I split the runtime, knowledge store and tool registry into Frappe apps. Document ingestion handles chunking, embeddings and separate storage for each site.
+
+I connected a bilingual React interface to document ingestion and added task evaluations, access rules and data retention checks.
+
+## Technologies
+
+Python · Frappe · React · TypeScript · Embeddings
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Fashion Commerce
+
+[Original page](https://ahmed-coding.vercel.app/projects/fashion/)
+
+A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.
+
+Ahmed M. Hamzah · Team contributor
+
+GitHub activity: Dec 2023 – Feb 2024
+
+## The challenge
+
+A shopper sees the same purchase as a cart, an order and an invoice. The Android app and the backend need to agree on products and promotions at every step.
+
+## My approach
+
+I contributed to the team’s Django REST APIs for products, carts, favorites, promotions and orders, and added PDF invoice export.
+
+On Android, I integrated the product API and worked on sign-in, cart updates and checkout screens in Java. My contributions span three shared repositories.
+
+## Technologies
+
+Python · Django REST Framework · Android · Java · ReportLab
+
+## GitHub
+
+- [Ahmed-M-SH/Fashion-APIs](https://github.com/Ahmed-M-SH/Fashion-APIs)
+- [Ahmed-M-SH/Fashion-V2](https://github.com/Ahmed-M-SH/Fashion-V2)
+- [Ahmed-M-SH/Fashion](https://github.com/Ahmed-M-SH/Fashion)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Jwark Home Services
+
+[Original page](https://ahmed-coding.vercel.app/projects/jwark/)
+
+Arabic localization and booking flows across customer and provider apps for home services.
+
+Ahmed M. Hamzah · Public code
+
+GitHub activity: Feb 2026 – Apr 2026
+
+## The challenge
+
+A booking involves two people looking at the same appointment from different sides. Both apps need consistent language and phone sign-in that fits the local market.
+
+## My approach
+
+I adapted an existing Flutter booking solution, revising onboarding, phone verification and Arabic wording in both mobile apps.
+
+I worked across the provider profile, customer journey and Laravel administration panel to align the service configuration.
+
+## Technologies
+
+Flutter · Dart · Firebase · Laravel
+
+## GitHub
+
+- [jwark-user-app](https://github.com/ahmed-coding/jwark-user-app)
+- [jwark-provider-app](https://github.com/ahmed-coding/jwark-provider-app)
+- [jwark-admin-dashboard](https://github.com/ahmed-coding/jwark-admin-dashboard)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Warranty Management
+
+[Original page](https://ahmed-coding.vercel.app/projects/warranty/)
+
+Warranty activation at the point of sale, public verification and dealer claim tracking.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: Jun 2026 – Sep 2026
+
+## The challenge
+
+A customer wants to verify a warranty quickly. A dealer needs to file a claim against the same record, and administrators need to know how the warranty was activated.
+
+## My approach
+
+I linked code generation and dealer assignment to activation and claim review. QR codes connect physical products to the verification page.
+
+I preserved the original activation source in the record, then added report filters and PDF exports for administrators.
+
+## Technologies
+
+PHP · Laravel · QR codes · PDF
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Sanad
+
+[Original page](https://ahmed-coding.vercel.app/projects/sanad/)
+
+An Arabic marketplace for lending and donating medical equipment in Yemen.
+
+Ahmed M. Hamzah · Public code
+
+GitHub activity: Jun 2026
+
+## The challenge
+
+A family may have a wheelchair it no longer needs while someone nearby is struggling to find one. Finding a suitable device and arranging a handover are separate tasks.
+
+## My approach
+
+I built a searchable catalog with location filters and device details so families can see what is available nearby.
+
+I separated donor, beneficiary and administrator dashboards so an equipment listing and an incoming request can each be reviewed.
+
+## Technologies
+
+PHP · MySQL · Arabic RTL
+
+## GitHub
+
+- [sanad](https://github.com/ahmed-coding/sanad)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Workforce Operations
+
+[Original page](https://ahmed-coding.vercel.app/projects/workforce/)
+
+An Arabic operations portal for employee records, contract history and document renewals.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: May 2026 – Aug 2026
+
+## The challenge
+
+Changing a worker’s current status can hide the history behind it. HR teams need a clear timeline of contracts and residency documents, plus notice before important deadlines.
+
+## My approach
+
+I modeled visas, arrivals and changes of employment as separate records, with server-side rules for each transition.
+
+I combined role-based access with an audit trail and scheduled expiry alerts so teams can trace changes and plan renewals.
+
+## Technologies
+
+Django · PostgreSQL · Celery · Redis · RBAC
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Algorithmic Trading Lab
+
+[Original page](https://ahmed-coding.vercel.app/projects/trading-lab/)
+
+A Django control panel and reinforcement learning experiments for testing trading strategies.
+
+Ahmed M. Hamzah · Public code
+
+GitHub activity: Oct 2024 – Jan 2026
+
+## The challenge
+
+Comparing strategies requires a repeatable simulation and a clear record of how each run was configured.
+
+## My approach
+
+I built a Django dashboard for configuring strategies and monitoring bots, then developed backtests using historical market data.
+
+I experimented with a CNN-LSTM model and a PPO agent, using technical indicators and normalized inputs to compare simulated trading decisions.
+
+## Technologies
+
+Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+
+## GitHub
+
+- [drl-model](https://github.com/ahmed-coding/drl-model)
+- [bot-admin-dashbord](https://github.com/ahmed-coding/bot-admin-dashbord)
+- [dqn-models](https://github.com/ahmed-coding/dqn-models)
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Arabic Business Assistant
+
+[Original page](https://ahmed-coding.vercel.app/projects/business-assistant/)
+
+A bilingual business assistant connecting document reading, chat and staff permissions.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: Sep 2026 – Oct 2026
+
+## The challenge
+
+Staff need a way to ask about business records from chat while keeping the access rules they already have in the main application.
+
+## My approach
+
+I worked on an Arabic-first Frappe application with a chat interface, document text recognition and a Telegram integration.
+
+I added tests for bilingual conversations, role-specific access and the approval path for proposed actions.
+
+## Technologies
+
+Frappe · Python · OCR · Telegram · MCP
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Customer Conversation API
+
+[Original page](https://ahmed-coding.vercel.app/projects/conversation-api/)
+
+Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.
+
+Ahmed M. Hamzah · Private work
+
+GitHub activity: Aug 2026 – Nov 2026
+
+## The challenge
+
+A voice note may arrive more than once when a client retries. A sales or support team needs a single conversation history even if connections are unreliable.
+
+## My approach
+
+I worked on a modular Django backend separating tenant settings, CRM, conversations and voice processing.
+
+I added speech-to-text workflows, duplicate request handling and validation for clients fetching new messages since their last update.
+
+## Technologies
+
+Django · Django REST Framework · Speech-to-text · pytest
+
+## Contact
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# أحمد محب حمزه
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/)
+
+مهندس أول للأنظمة الخلفية والذكاء الاصطناعي
+
+أحمد محب حمزه، مؤسس حمزاوي سوفت في صنعاء، اليمن. أكثر من خمس سنوات في تطوير البرمجيات، مع خبرة في بايثون وDjango ووكلاء الذكاء الاصطناعي وأنظمة الأعمال.
+
+## الخبرة
+
+### حمزاوي سوفت · المؤسس ومهندس برمجيات
+
+أغسطس ٢٠٢٦ – الآن
+
+أسست حمزاوي سوفت في صنعاء لتطوير برمجيات مخصّصة للشركات. أعمل مع الفرق على فهم إجراءاتها، واختيار معمارية النظام، وتطوير تطبيقات الويب والجوال وأدوات الذكاء الاصطناعي بالعربية والإنجليزية.
+
+### عمل مستقل · مطوّر أنظمة خلفية وأنظمة تداول
+
+مارس ٢٠٢٢ – الآن
+
+طوّرت خمسة أنظمة خلفية من تحليل المتطلبات حتى التشغيل تخدم أكثر من ١٠ آلاف مستخدم. شملت أعمالي البحث العقاري وتقدير الأسعار بالتعلّم الآلي وأدوات اختبار استراتيجيات التداول.
+
+### مجموعة NQ7 · مطوّر Django أول وقائد فريق
+
+يناير ٢٠٢١ – أكتوبر ٢٠٢٤
+
+قدت فريقًا من خمسة مطورين ونسّقت مع فرق الواجهات والجوال. طوّرنا أكثر من ٤٠ نقطة اتصال REST، وتولّينا تشغيل منصات داخلية لثلاث مؤسسات يستخدمها أكثر من ٥ آلاف شخص يوميًا.
+
+## المهارات
+
+- الأنظمة الخلفية: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets
+- الذكاء الاصطناعي التطبيقي: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy
+- البيانات والبنية التحتية: PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD
+- الويب والجوال: React · Next.js · TypeScript · JavaScript · Tailwind CSS · Flutter · Dart · Android · Java · Firebase · RTL · SEO
+- الأمان والجودة: JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git
+- القيادة التقنية: تحليل احتياجات العملاء · معمارية الأنظمة · قيادة الفرق · مراجعة الكود · التوثيق التقني · تخطيط التسليم
+
+## المشاريع
+
+- [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md)
+- [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md)
+- [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md)
+- [منصة الوكلاء الذكيين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
+- [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md)
+- [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md)
+- [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md)
+- [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md)
+- [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md)
+- [مختبر التداول الخوارزمي](https://ahmed-coding.vercel.app/ar/projects/trading-lab/index.md)
+- [مساعد الأعمال العربي](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md)
+- [واجهة محادثات العملاء](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md)
+
+## العمل معي
+
+### كيف يمكنك مساعدة شركتي برمجيًا؟
+
+أصمّم واجهات برمجية وأطوّر تطبيقات للويب والكمبيوتر والجوال تناسب طريقة عمل فريقك. في نظام إدارة الفنادق مثلًا، ربطت الاستقبال والتدبير الفندقي ليتمكّن الفريقان من متابعة حالة الغرفة من وصول النزيل إلى مغادرته.
+
+### هل يمكن لمساعد ذكي الإجابة من مستنداتنا الداخلية؟
+
+نعم. أستخدم تقنية التوليد المعزّز بالاسترجاع (RAG) للعثور على المقاطع ذات الصلة قبل توليد الإجابة. في منصة الوكلاء التي طوّرتها باستخدام Frappe، لكل موقع مساحة تخزين مستقلة، وتحدّد الصلاحيات الأدوات التي يُسمح للوكيل باستخدامها.
+
+### هل تعمل مع فرق تطوير لديها مشروع قائم؟
+
+نعم. قدت فريقًا من خمسة مطوّرين للأنظمة الخلفية، وساهمت في مستودعات مشتركة لمشاريع Django وأندرويد. في منصة فاشن عملت مع الفريق على الواجهات البرمجية وسلة التسوق وإتمام الطلبات وفواتير PDF.
+
+### ما المعلومات التي تحتاجها للبدء بمشروعي؟
+
+أخبرني من سيستخدم المنتج، وما المهمة التي تستغرق أكبر وقت حاليًا، وما الذي تريد إنجازه في النسخة الأولى. إذا كان لديك نظام قائم، اذكر الأنظمة المطلوب الربط معها وأي موعد محدد للتسليم. تكفي رسالة قصيرة بالعربية أو الإنجليزية.
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# Gravitas Core
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/)
+
+خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.
+
+أحمد محب حمزه · كود متاح
+
+نشاط GitHub: فبراير ٢٠٢٦
+
+## التحدي
+
+عند تبديل النموذج أثناء البرمجة قد يفقد الوكيل سياق العمل. تحتاج الجلسة الجديدة إلى معرفة ما تغيّر، وأي الاختبارات فشلت، وما الخطوة التالية.
+
+## طريقة العمل
+
+بنيت سجلًا للمهام في SQLite يتتبّع الانتقال من التخطيط إلى التنفيذ والتحقّق، ويحفظ المحاولات الفاشلة مع حالة المهمة.
+
+ربطت اختبارات المتصفح عبر Playwright بمسار العمل نفسه، وجمعت الهدف والقيود ونتائج الاختبارات في ملخص تستلمه الجلسة التالية.
+
+## التقنيات
+
+Python · MCP · SQLite · Playwright
+
+## GitHub
+
+- [Gravitas-Core](https://github.com/ahmed-coding/Gravitas-Core)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# منصة العقارات الذكية
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/real-estate/)
+
+بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.
+
+أحمد محب حمزه · كود متاح
+
+نشاط GitHub: يناير ٢٠٢٤ – مارس ٢٠٢٦
+
+## التحدي
+
+يحتاج المشتري إلى نتائج بحث سريعة في الوقت الذي يطلب فيه البائع تقدير السعر أو توليد وصف للعقار. جمع هذه الطلبات في مسار واحد يبطئ التفاعلات البسيطة.
+
+## طريقة العمل
+
+استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.
+
+جمعت بين مرشحات Elasticsearch ومساعد يسترجع معلومات العقارات ليتمكن المستخدم من تحديد شروط البحث أو طرح سؤال بلغته.
+
+## التقنيات
+
+Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+
+## GitHub
+
+- [RealEstate-Project](https://github.com/ahmed-coding/RealEstate-Project)
+- [RealEstate-Web](https://github.com/ahmed-coding/RealEstate-Web)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# نظام إدارة الفنادق
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/)
+
+تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: نوفمبر ٢٠٢٦ – ديسمبر ٢٠٢٦
+
+## التحدي
+
+يحتاج الاستقبال والتدبير الفندقي إلى معرفة جاهزية الغرف لحظة بلحظة، وتحتاج الشركة المشغّلة إلى إدارة الاشتراكات مع فصل سجلات كل فندق.
+
+## طريقة العمل
+
+طوّرت ضمن تطبيق Windows باستخدام C# و.NET مسارًا يربط الحجوزات والوصول وحالة الغرفة والمغادرة على مستوى الفندق.
+
+فصلت التراخيص والفوترة والدعم في منصة Django بواجهة REST ذات إصدارات وسجل تدقيق خاص بكل منشأة.
+
+## التقنيات
+
+C# · .NET · Django · Django REST Framework
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# منصة الوكلاء الذكيين
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/)
+
+مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: أكتوبر ٢٠٢٦ – نوفمبر ٢٠٢٦
+
+## التحدي
+
+يحتاج الوكيل إلى وثائق محددة وأدوات مسموح بها للإجابة عن الأسئلة. وعندما تشترك فرق عدة في البنية التحتية يجب أن تحترم كل عملية حدود مساحة العمل.
+
+## طريقة العمل
+
+فصلت التشغيل ومخزن المعرفة وسجل الأدوات في تطبيقات Frappe. تشمل معالجة الوثائق تقسيم النصوص وتوليد التضمينات وتخزين بيانات كل موقع على حدة.
+
+ربطت واجهة React ثنائية اللغة بإدخال المستندات، وأضفت تقييمات للمهام وقواعد للصلاحيات والتحقق من فترات الاحتفاظ بالبيانات.
+
+## التقنيات
+
+Python · Frappe · React · TypeScript · Embeddings
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# منصة فاشن للتجارة الإلكترونية
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/fashion/)
+
+مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.
+
+أحمد محب حمزه · مساهم ضمن فريق
+
+نشاط GitHub: ديسمبر ٢٠٢٣ – فبراير ٢٠٢٤
+
+## التحدي
+
+تظهر عملية الشراء للعميل كسلة ثم طلب ثم فاتورة. يحتاج تطبيق أندرويد والخادم إلى عرض بيانات متسقة للمنتجات والعروض في كل مرحلة.
+
+## طريقة العمل
+
+ساهمت مع الفريق في تطوير واجهات Django REST للمنتجات والسلة والمفضّلة والعروض والطلبات، وأضفت تصدير الفواتير بصيغة PDF.
+
+على أندرويد، ربطت واجهة المنتجات وطوّرت أجزاء من تسجيل الدخول وتحديث السلة وشاشات إتمام الشراء بلغة Java. تتوزع مساهماتي على ثلاثة مستودعات مشتركة.
+
+## التقنيات
+
+Python · Django REST Framework · Android · Java · ReportLab
+
+## GitHub
+
+- [Ahmed-M-SH/Fashion-APIs](https://github.com/Ahmed-M-SH/Fashion-APIs)
+- [Ahmed-M-SH/Fashion-V2](https://github.com/Ahmed-M-SH/Fashion-V2)
+- [Ahmed-M-SH/Fashion](https://github.com/Ahmed-M-SH/Fashion)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# جوارك للخدمات المنزلية
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/jwark/)
+
+تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.
+
+أحمد محب حمزه · كود متاح
+
+نشاط GitHub: فبراير ٢٠٢٦ – أبريل ٢٠٢٦
+
+## التحدي
+
+يشاهد العميل ومقدّم الخدمة الحجز نفسه من زاويتين مختلفتين. يحتاج الطرفان إلى مصطلحات متّسقة وتجربة دخول برقم الهاتف تناسب السوق المحلي.
+
+## طريقة العمل
+
+خصّصت حل حجوزات قائمًا على Flutter، وعدّلت خطوات التعريف بالتطبيق والتحقق من الهاتف والنصوص العربية في التطبيقين.
+
+عملت على ملف مقدّم الخدمة ورحلة العميل ولوحة الإدارة المبنية على Laravel لتوحيد إعدادات الخدمات.
+
+## التقنيات
+
+Flutter · Dart · Firebase · Laravel
+
+## GitHub
+
+- [jwark-user-app](https://github.com/ahmed-coding/jwark-user-app)
+- [jwark-provider-app](https://github.com/ahmed-coding/jwark-provider-app)
+- [jwark-admin-dashboard](https://github.com/ahmed-coding/jwark-admin-dashboard)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# إدارة الضمانات
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/warranty/)
+
+تفعيل الضمان عند البيع، والتحقق العام من صلاحيته، ومتابعة مطالبات الوكلاء.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: يونيو ٢٠٢٦ – سبتمبر ٢٠٢٦
+
+## التحدي
+
+يريد العميل التحقق من الضمان بسرعة، ويحتاج الوكيل إلى رفع مطالبة مرتبطة بالسجل نفسه، بينما تحتاج الإدارة إلى معرفة مصدر التفعيل.
+
+## طريقة العمل
+
+ربطت إنشاء دفعات الرموز وتوزيعها على الوكلاء بمراحل التفعيل ومراجعة المطالبات. تقود رموز QR المطبوعة على المنتجات إلى صفحة التحقق.
+
+ثبّتُّ مصدر التفعيل الأصلي في السجل، وأضفت مرشحات للتقارير وإمكانية تصديرها بصيغة PDF للإدارة.
+
+## التقنيات
+
+PHP · Laravel · QR codes · PDF
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# سَنَد
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/sanad/)
+
+منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.
+
+أحمد محب حمزه · كود متاح
+
+نشاط GitHub: يونيو ٢٠٢٦
+
+## التحدي
+
+قد تحتفظ أسرة بكرسي متحرك لم تعد تحتاج إليه، بينما تبحث عنه أسرة قريبة. العثور على الجهاز المناسب وتنظيم تسليمه يحتاجان إلى خطوتين مختلفتين.
+
+## طريقة العمل
+
+بنيت دليلًا للأجهزة يتيح البحث حسب الموقع والاطلاع على التفاصيل لمعرفة ما هو متاح بالقرب من الأسرة.
+
+فصلت لوحات المتبرع والمستفيد والمشرف لتسهيل مراجعة إعلانات الأجهزة وطلبات الاستعارة كلٌّ على حدة.
+
+## التقنيات
+
+PHP · MySQL · Arabic RTL
+
+## GitHub
+
+- [sanad](https://github.com/ahmed-coding/sanad)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# إدارة شؤون العاملين
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/workforce/)
+
+بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: مايو ٢٠٢٦ – أغسطس ٢٠٢٦
+
+## التحدي
+
+قد يؤدي تعديل الحالة الحالية للموظف إلى ضياع تفاصيل حالاته السابقة. تحتاج الموارد البشرية إلى تسلسل واضح للعقود ووثائق الإقامة مع تنبيهات قبل انتهاء الصلاحية.
+
+## طريقة العمل
+
+صمّمت سجلات مستقلة للتأشيرات والوصول وتغيّرات العمل، مع قواعد يتحقّق منها الخادم عند الانتقال بين الحالات.
+
+جمعت صلاحيات الأدوار وسجل التدقيق وتنبيهات انتهاء الوثائق المجدولة لتمكين الفرق من تتبع التغييرات والتخطيط للتجديد.
+
+## التقنيات
+
+Django · PostgreSQL · Celery · Redis · RBAC
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# مختبر التداول الخوارزمي
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/trading-lab/)
+
+لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.
+
+أحمد محب حمزه · كود متاح
+
+نشاط GitHub: أكتوبر ٢٠٢٤ – يناير ٢٠٢٦
+
+## التحدي
+
+تتطلب مقارنة الاستراتيجيات محاكاة قابلة للتكرار وسجلًا واضحًا بإعدادات كل تجربة.
+
+## طريقة العمل
+
+بنيت لوحة Django لضبط الاستراتيجيات ومراقبة الروبوتات، وطوّرت اختبارات تستند إلى بيانات السوق التاريخية.
+
+جرّبت نموذج CNN-LSTM ووكيل PPO مع مؤشرات فنية وبيانات مُطبّعة لمقارنة قرارات التداول في المحاكاة.
+
+## التقنيات
+
+Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+
+## GitHub
+
+- [drl-model](https://github.com/ahmed-coding/drl-model)
+- [bot-admin-dashbord](https://github.com/ahmed-coding/bot-admin-dashbord)
+- [dqn-models](https://github.com/ahmed-coding/dqn-models)
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# مساعد الأعمال العربي
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/business-assistant/)
+
+مساعد أعمال ثنائي اللغة يربط قراءة المستندات والمحادثات بصلاحيات الموظفين.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: سبتمبر ٢٠٢٦ – أكتوبر ٢٠٢٦
+
+## التحدي
+
+يحتاج الموظفون إلى الاستعلام عن سجلات العمل من المحادثة مع الحفاظ على صلاحياتهم المعتمدة في التطبيق الرئيسي.
+
+## طريقة العمل
+
+طوّرت وظائف في تطبيق Frappe يضع العربية أولًا، تشمل واجهة محادثة وقراءة النصوص من المستندات والتكامل مع Telegram.
+
+أضفت اختبارات للمحادثة باللغتين وصلاحيات الأدوار ومسار الموافقة على الإجراءات المقترحة.
+
+## التقنيات
+
+Frappe · Python · OCR · Telegram · MCP
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)
+
+---
+
+# واجهة محادثات العملاء
+
+[الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/conversation-api/)
+
+واجهات Django متعددة المستأجرين لمحادثات العملاء والرسائل الصوتية والمساعدة الذكية.
+
+أحمد محب حمزه · عمل خاص
+
+نشاط GitHub: أغسطس ٢٠٢٦ – نوفمبر ٢٠٢٦
+
+## التحدي
+
+قد تُرسل الملاحظة الصوتية أكثر من مرة عند إعادة المحاولة. يحتاج فريق المبيعات والدعم إلى سجل محادثة واحد حتى مع ضعف الاتصال.
+
+## طريقة العمل
+
+عملت على نظام Django مقسّم إلى وحدات منفصلة لإعدادات الشركات وإدارة علاقات العملاء والمحادثات ومعالجة الصوت.
+
+أضفت تحويل الصوت إلى نص ومعالجة الطلبات المكررة والتحقق من طلبات جلب الرسائل الجديدة منذ آخر تحديث.
+
+## التقنيات
+
+Django · Django REST Framework · Speech-to-text · pytest
+
+## التواصل
+
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/)
+- [السيرة الذاتية (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)
+- [ahmed.128hemzh@gmail.com](mailto:ahmed.128hemzh@gmail.com)
+- [GitHub](https://github.com/ahmed-coding)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-coding/)
+- [WhatsApp](https://wa.me/967783772110)
+- [Telegram](https://t.me/ahmed_hamza123)
+- [Instagram](https://www.instagram.com/ahmed_coding/)

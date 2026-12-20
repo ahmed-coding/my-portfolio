@@ -7,6 +7,7 @@ const sections = {
   projects: ['Projects', 'المشاريع'],
   experience: ['Experience', 'الخبرة'],
   skills: ['Skills', 'المهارات'],
+  questions: ['FAQ', 'الأسئلة'],
 }
 
 export default function Navigation({ page }) {
@@ -21,7 +22,7 @@ export default function Navigation({ page }) {
     function update() {
       if (project) return
       const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2
-      const id = atEnd ? 'contact' : Object.keys(sections).reverse()
+      const id = atEnd && location.hash === '#contact' ? 'contact' : Object.keys(sections).reverse()
         .find(key => document.getElementById(key).getBoundingClientRect().top < 155)
       setActive(id || 'home')
       setFragment(id && id !== 'home' ? '#' + id : '')

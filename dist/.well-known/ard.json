@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:ahmed-coding.vercel.app:portfolio:projects",
+      "displayName": "Ahmed Moheb Hamzah — Engineering portfolio",
+      "type": "application/ld+json",
+      "url": "https://ahmed-coding.vercel.app/portfolio.jsonld",
+      "representativeQueries": [
+        "Which Django and AI projects has Ahmed Moheb Hamzah worked on?",
+        "What was Ahmed’s role in Fashion Commerce?",
+        "ما خبرة أحمد محب حمزه في تطوير أنظمة الأعمال؟"
+      ]
+    }
+  ]
+}

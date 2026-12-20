@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import { projects, repoUrl } from '../src/data/projects.js'
-import { site, resume } from '../src/data/profile.js'
+import { site, resume, questions, networks } from '../src/data/profile.js'
 
 const read = path => readFileSync(`dist/${path}`, 'utf8')
 const languages = ['en', 'ar']
@@ -34,6 +34,46 @@ test('Google Search Console verification is served unchanged at the site root', 
   assert.deepEqual(readFileSync(`dist/${file}`), readFileSync(`public/${file}`))
 })
 
+test('each language and project appears in the AI index and full text', () => {
+  const index = read('llms.txt')
+  const full = read('llms-full.txt')
+  assert.match(index, /^# Ahmed Moheb Hamzah/)
+  for (const [url, { html, lang, project }] of pages) {
+    const doc = read(url.slice(site.length) + 'index.md')
+    assert.ok(index.includes(`(${url}index.md)`))
+    assert.ok(html.includes(`type="text/markdown" href="${url}index.md"`))
+    assert.ok(full.includes(doc))
+    assert.ok(doc.includes(`(${url})`))
+    if (project) assert.ok(doc.includes(project.summary[lang === 'ar' ? 1 : 0]))
+    else for (const { question, answer } of questions) {
+      for (const text of [question, answer].map(pair => pair[lang === 'ar' ? 1 : 0])) {
+        assert.ok(doc.includes(text) && html.includes(text))
+      }
+    }
+  }
+})
+
+test('ARD advertises a real JSON-LD catalog with consistent project attribution', () => {
+  const { entries } = JSON.parse(read('.well-known/ard.json'))
+  assert.equal(entries[0].url, `${site}portfolio.jsonld`)
+  const graph = JSON.parse(read('portfolio.jsonld'))['@graph']
+  assert.equal(graph.length, pages.size - 1)
+  const [person, ...work] = graph
+  for (const item of work) {
+    const { project } = pages.get(item.url)
+    assert.equal(item[project.collaboration ? 'contributor' : 'author']['@id'], person['@id'])
+    assert.deepEqual(item.codeRepository, project.repos?.map(repoUrl))
+  }
+})
+
+test('social links have the confirmed destinations on every page', () => {
+  const links = ['https://wa.me/967783772110', 'https://t.me/ahmed_hamza123', 'https://www.instagram.com/ahmed_coding/']
+  for (const href of links) assert.ok(networks.some(network => network.href === href))
+  for (const { html } of pages.values()) {
+    for (const { label, href } of networks) assert.ok(html.includes(`href="${href}" aria-label="${label}"`))
+  }
+})
+
 for (const [url, { html, lang, project, suffix }] of pages) {
   test(`prerendered content and links: ${url}`, () => {
     assert.ok(html.includes(`<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">`))
@@ -49,6 +89,7 @@ for (const [url, { html, lang, project, suffix }] of pages) {
     assert.equal(schema['@type'], project ? 'WebPage' : 'ProfilePage')
     const entity = schema.mainEntity
     if (project) {
+      assert.equal(schema.breadcrumb.itemListElement.at(-1).item, url)
       assert.equal(entity.name, project.name[lang === 'ar' ? 1 : 0])
       assert.deepEqual(entity.codeRepository, project.repos?.map(repoUrl))
       assert.equal(entity[project.collaboration ? 'contributor' : 'author'].name, 'Ahmed Moheb Hamzah')
@@ -59,6 +100,7 @@ for (const [url, { html, lang, project, suffix }] of pages) {
     assert.ok(html.includes(`property="og:url" content="${url}"`))
     assert.ok(html.includes(resume))
     const image = html.match(/property="og:image" content="([^"]+)"/)[1]
+    assert.ok(read('sitemap.xml').includes(`<image:loc>${image}</image:loc>`))
     const links = [...html.matchAll(/\b(?:src|href)="([^"]+)"/g)].map(m => m[1])
     for (const link of [image, ...links]) {
       const target = new URL(link, url)

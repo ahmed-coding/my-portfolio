@@ -1,0 +1,43 @@
+# Ahmed Moheb Hamzah | أحمد محب حمزه
+
+> Senior Backend & AI Engineer. Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years building Python and Django backends, AI agents, business systems and mobile APIs.
+
+## Profile
+
+- [Ahmed M. Hamzah](https://ahmed-coding.vercel.app/index.md): Senior Backend & AI Engineer
+- [أحمد محب حمزه](https://ahmed-coding.vercel.app/ar/index.md): مهندس أول للأنظمة الخلفية والذكاء الاصطناعي
+
+## Project case studies
+
+- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md): A Python MCP server that lets coding agents pick up unfinished work after a restart.
+- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md): Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.
+- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md): A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.
+- [Multi-Agent Workspace](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md): A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.
+- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md): A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.
+- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md): Arabic localization and booking flows across customer and provider apps for home services.
+- [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md): Warranty activation at the point of sale, public verification and dealer claim tracking.
+- [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md): An Arabic marketplace for lending and donating medical equipment in Yemen.
+- [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md): An Arabic operations portal for employee records, contract history and document renewals.
+- [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md): A Django control panel and reinforcement learning experiments for testing trading strategies.
+- [Arabic Business Assistant](https://ahmed-coding.vercel.app/projects/business-assistant/index.md): A bilingual business assistant connecting document reading, chat and staff permissions.
+- [Customer Conversation API](https://ahmed-coding.vercel.app/projects/conversation-api/index.md): Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.
+
+## دراسات المشاريع
+
+- [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md): خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.
+- [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md): بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.
+- [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md): تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.
+- [منصة الوكلاء الذكيين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md): مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.
+- [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md): مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.
+- [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md): تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.
+- [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md): تفعيل الضمان عند البيع، والتحقق العام من صلاحيته، ومتابعة مطالبات الوكلاء.
+- [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md): منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.
+- [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md): بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.
+- [مختبر التداول الخوارزمي](https://ahmed-coding.vercel.app/ar/projects/trading-lab/index.md): لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.
+- [مساعد الأعمال العربي](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md): مساعد أعمال ثنائي اللغة يربط قراءة المستندات والمحادثات بصلاحيات الموظفين.
+- [واجهة محادثات العملاء](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md): واجهات Django متعددة المستأجرين لمحادثات العملاء والرسائل الصوتية والمساعدة الذكية.
+
+## Optional
+
+- [Full portfolio in English and Arabic](https://ahmed-coding.vercel.app/llms-full.txt)
+- [Résumé (PDF)](https://ahmed-coding.vercel.app/Ahmed_Hamzah_Resume.pdf)

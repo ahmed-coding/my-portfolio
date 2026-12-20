@@ -6,7 +6,7 @@ import { Icon } from './Graphics.jsx'
 export function Cover({ item, base, priority }) {
   return (
     <div className="cover">
-      <img alt="" src={`${base}work/${item.slug}.webp`} width="1080" height="720"
+      <img alt="" src={`${base}work/${priority ? '' : 'thumbs/'}${item.slug}.webp`} width="1080" height="720"
         loading={priority ? 'eager' : 'lazy'} decoding="async" />
     </div>
   )
@@ -36,13 +36,14 @@ export function Gallery({ page }) {
       <div className={`gallery ${expanded ? '' : 'collapsed'}`} id="gallery">
         {items.map((item, i) => (
           <a className={`card ${i >= initial ? 'additional' : ''}`} href={`${home}projects/${item.slug}/`} key={item.slug}>
-            <Cover item={item} base={base} priority={i < 3} />
+            <Cover item={item} base={base} />
             <div className="card-content">
               <div className="meta">{t(categories[item.category])}
                 {item.dates && <><i />{item.dates.at(-1).slice(0, 4)}</>}
               </div>
               <h3>{t(item.name)}<Icon name="arrow" /></h3>
               <p>{t(item.summary)}</p>
+              <div className="card-tools" dir="ltr">{item.stack.slice(0, 3).join('  /  ')}</div>
             </div>
           </a>
         ))}
@@ -63,6 +64,8 @@ export function Gallery({ page }) {
 
 export function CaseStudy({ page }) {
   const { project, t, home, lang, base } = page
+  const group = projects.filter(item => item.category === project.category)
+  const related = group[(group.indexOf(project) + 1) % group.length]
   const next = projects[(projects.indexOf(project) + 1) % projects.length]
   const credit = project.collaboration ? ['Team project', 'مشروع جماعي']
     : project.repos ? ['Public code', 'كود متاح'] : ['Private work', 'عمل خاص']
@@ -96,6 +99,10 @@ export function CaseStudy({ page }) {
           {project.repos && <>
             <h3>{t(['Code on GitHub', 'الكود على GitHub'])}</h3>
             {project.repos.map(repo => <a key={repo} href={repoUrl(repo)}><Icon name="github" size={17} /><bdi>{repo}</bdi><Icon name="arrow" size={15} /></a>)}
+          </>}
+          {related !== next && related !== project && <>
+            <h3>{t(['Related project', 'مشروع ذو صلة'])}</h3>
+            <a href={`${home}projects/${related.slug}/`}>{t(related.name)}<Icon name="arrow" size={16} /></a>
           </>}
         </aside>
       </div>

@@ -1,4 +1,6 @@
-import { email, experience, github, linkedin, name, phone, resume, role, skills } from './data/profile.js'
+import { useState } from 'react'
+import { email, experience, name, networks, phone, questions, resume, role, skills, telegram, whatsapp } from './data/profile.js'
+import { projects } from './data/projects.js'
 import { getPage } from './routes.js'
 import Navigation from './components/Navigation.jsx'
 import { Icon, Stack } from './components/Graphics.jsx'
@@ -7,8 +9,9 @@ import { CaseStudy, Gallery } from './components/Projects.jsx'
 function SocialLinks() {
   return (
     <div className="social">
-      <a href={github} aria-label="GitHub"><Icon name="github" size={22} /></a>
-      <a href={linkedin} aria-label="LinkedIn"><Icon name="linkedin" size={20} /></a>
+      {networks.map(({ icon, label, href }) =>
+        <a key={icon} href={href} aria-label={label} title={label}><Icon name={icon} size={icon === 'telegram' ? 19 : 22} /></a>
+      )}
     </div>
   )
 }
@@ -21,14 +24,14 @@ function Hero({ page: { base, ar, t } }) {
         <h1 id="name">{ar ? 'أحمد محب' : 'Ahmed M.'}{' '}<span>{ar ? 'حمزه' : 'Hamzah'}.</span></h1>
         <p className="role">{t(role)}</p>
         <p className="bio">
-          {ar ? <>مؤسس <a href="#experience">حمزاوي سوفت</a>. بخبرة تتجاوز خمس سنوات في تطوير البرمجيات، أبني أنظمة الأعمال ووكلاء الذكاء الاصطناعي.</>
-            : <>Founder of <a href="#experience">Hamzawi Soft</a> with 5+ years in software engineering. I build APIs, AI agents, and business systems.</>}
+          {ar ? <>مؤسس <a href="#experience">حمزاوي سوفت</a> في صنعاء. منذ أكثر من خمس سنوات أُطوّر أنظمة الأعمال وواجهات البرمجة باستخدام Python وDjango، وأبني وكلاء ذكاء اصطناعي.</>
+            : <>Founder of <a href="#experience">Hamzawi Soft</a> in Sana’a, Yemen. I have 5+ years of experience building business software, from Python and Django APIs to AI agents.</>}
         </p>
         <div className="cta">
           <a className="btn primary" href="#projects">{t(['View projects', 'استكشف أعمالي'])}<Icon name="down" size={18} /></a>
           <a className="btn" href={base + resume} download>{t(['Download CV', 'السيرة الذاتية'])}<Icon name="download" size={18} /></a>
-          <SocialLinks />
         </div>
+        <SocialLinks />
       </div>
       <Stack base={base} />
     </section>
@@ -42,6 +45,10 @@ function Background({ page: { t } }) {
         <div>
           <h2>{t(['Experience', 'الخبرة المهنية'])}<span>.</span></h2>
           <p className="location"><Icon name="pin" size={16} />{t(['Sana’a, Yemen', 'صنعاء، اليمن'])}</p>
+          <dl className="impact">
+            <div><dt>{t(['Users across freelance projects', 'مستخدم لمشاريعي المستقلة'])}</dt><dd dir="ltr">10,000+</dd></div>
+            <div><dt>{t(['REST endpoints at NQ7', 'واجهة REST في مجموعة NQ7'])}</dt><dd dir="ltr">40+</dd></div>
+          </dl>
         </div>
         <div className="timeline">
           {experience.map(job => (
@@ -72,6 +79,48 @@ function Background({ page: { t } }) {
   )
 }
 
+function Questions({ page: { t, home } }) {
+  return (
+    <section className="section wrap questions" id="questions">
+      <h2>{t(['Working with me', 'العمل معي'])}<span>.</span></h2>
+      <div>
+        {questions.map(({ question, answer, project }) => {
+          const item = projects.find(p => p.slug === project)
+          return (
+            <details key={question[0]}>
+              <summary>{t(question)}<Icon name="plus" /></summary>
+              <p>{t(answer)}</p>
+              <a href={item ? `${home}projects/${item.slug}/` : '#contact'}>
+                {item ? t(item.name) : t(['Get in touch', 'تواصل معي'])}<Icon name="arrow" size={16} />
+              </a>
+            </details>
+          )
+        })}
+      </div>
+    </section>
+  )
+}
+
+function CopyEmail({ t }) {
+  const [status, setStatus] = useState('')
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(email)
+      setStatus('copied')
+    } catch {
+      setStatus('error')
+    }
+    setTimeout(() => setStatus(''), 2500)
+  }
+  const label = t(['Copy email address', 'نسخ البريد الإلكتروني'])
+  return (
+    <button className="copy" onClick={copy} aria-label={label} title={label}>
+      <Icon name={status === 'copied' ? 'check' : 'copy'} size={18} />
+      <span role="status">{status === 'copied' ? t(['Copied', 'تم النسخ']) : status && t(['Select the email to copy it', 'حدّد البريد لنسخه'])}</span>
+    </button>
+  )
+}
+
 function Contact({ page: { t, base } }) {
   return (
     <footer id="contact">
@@ -79,10 +128,17 @@ function Contact({ page: { t, base } }) {
         <div className="contact">
           <div>
             <h2>{t(['Let’s work together', 'لنعمل معًا'])}<span>.</span></h2>
-            <p>{t(['Tell me what you’re building and where you need help.', 'حدّثني عن مشروعك وما تحتاجه من خبرة.'])}</p>
+            <p>{t(['Have a project or a role in mind? Tell me about it.', 'لديك فكرة مشروع أو فرصة عمل؟ حدّثني عنها.'])}</p>
+            <div className="messaging">
+              <a className="btn primary" href={whatsapp}><Icon name="whatsapp" size={22} />{t(['WhatsApp', 'واتساب'])}</a>
+              <a className="btn" href={telegram}><Icon name="telegram" size={19} />{t(['Telegram', 'تليجرام'])}</a>
+            </div>
           </div>
           <div>
-            <a href={`mailto:${email}`} className="email"><bdi>{email}</bdi><Icon name="arrow" /></a>
+            <div className="email-line">
+              <a href={`mailto:${email}`} className="email"><bdi>{email}</bdi></a>
+              <CopyEmail t={t} />
+            </div>
             <a className="phone" href={`tel:${phone.replaceAll(' ', '')}`} dir="ltr">{phone}</a>
           </div>
         </div>
@@ -104,11 +160,12 @@ export default function App({ path }) {
       <a className="skip" href="#main">{page.t(['Skip to content', 'انتقل إلى المحتوى'])}</a>
       <div id="home" />
       <Navigation page={page} />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         {page.project ? <CaseStudy page={page} /> : <>
           <Hero page={page} />
           <Gallery page={page} />
           <Background page={page} />
+          <Questions page={page} />
         </>}
       </main>
       <Contact page={page} />

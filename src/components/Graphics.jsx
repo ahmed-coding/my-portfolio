@@ -10,6 +10,11 @@ const paths = {
   close: 'm5 5 14 14M19 5 5 19',
   plus: 'M4 12h16M12 4v16',
   minus: 'M4 12h16',
+  instagram: 'M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5ZM16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM17.4 6.6h.1',
+  telegram: 'M21.9 3.8 18.8 20c-.2 1.1-.9 1.4-1.9.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.3L6.1 13.3l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.4 2.7c1-.4 1.7.2 1.5 1.1Z',
+  whatsapp: 'M12 1a11 11 0 0 0-9.5 16.5L1 23l5.7-1.5A11 11 0 1 0 12 1Zm0 2a9 9 0 1 1-5.1 16.4l-3.1.8.8-3A9 9 0 0 1 12 3ZM8 6.9c-.6 0-1.6 1.3-1.6 2.6 0 1.7 1.6 4 3.4 5.5 2.3 1.9 4.4 2.6 5.5 2.3.9-.2 2-1 2.1-2.1.1-.5.1-.7-.2-.9l-2.5-1.2c-.3-.1-.5-.1-.7.2l-1 1.2c-.1.2-.3.2-.6.1-1.4-.7-2.7-1.8-3.3-3.1-.1-.2 0-.4.2-.6l.7-.9c.2-.2.2-.4.1-.7l-.9-2.1c-.1-.3-.3-.3-.6-.3Z',
+  copy: 'M10 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2ZM15 4V3H5a2 2 0 0 0-2 2v10h1',
+  check: 'm4 12 5 5 11-11',
   code: 'm6 7-5 5 5 5m12-10 5 5-5 5M14 3l-4 18',
   spark: 'm10 3 2.5 7.5L20 13l-7.5 2.5L10 23l-2.5-7.5L0 13l7.5-2.5L10 3Zm9-2v6m-3-3h6',
   server: 'M5 3h14q2 0 2 2v3q0 2-2 2H5q-2 0-2-2V5q0-2 2-2Zm0 11h14q2 0 2 2v3q0 2-2 2H5q-2 0-2-2v-3q0-2 2-2ZM7 6.5h.5M7 17.5h.5',
@@ -20,7 +25,7 @@ const paths = {
 }
 
 export function Icon({ name, size = 20 }) {
-  const solid = name === 'github' || name === 'linkedin'
+  const solid = ['github', 'linkedin', 'whatsapp', 'telegram'].includes(name)
   return (
     <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill={solid ? 'currentColor' : 'none'}
       stroke={solid ? 'none' : 'currentColor'} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -28,7 +33,7 @@ export function Icon({ name, size = 20 }) {
         <path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.17c-3.24.71-3.93-1.38-3.93-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.05-.72.08-.7.08-.7 1.17.09 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.3-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.49.12-3.09 0 0 .97-.31 3.2 1.2a11.2 11.2 0 0 1 5.82 0c2.22-1.51 3.19-1.2 3.19-1.2.64 1.6.24 2.79.12 3.09.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.06.79 2.15v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z" />
       ) : name === 'linkedin' ? (
         <path fillRule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.3 8.1h3.3v10.6H4.3ZM6 3.9a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8Zm3.7 5.2h3.1v1.5h.05a3.5 3.5 0 0 1 3.2-1.8c3.4 0 4 2.2 4 5.1v5.8h-3.3v-5.2c0-1.2 0-2.8-1.74-2.8S13 13 13 14.4v5.3H9.7Z" />
-      ) : <path d={paths[name]} />}
+      ) : <path fillRule="evenodd" d={paths[name]} />}
     </svg>
   )
 }
@@ -43,6 +48,13 @@ export function Mark() {
 
 // The traces use the same projection as the three layers of the hardware illustration.
 export function Stack({ base }) {
+  function tilt(event) {
+    if (event.pointerType !== 'mouse' || !window.matchMedia('(prefers-reduced-motion: no-preference)').matches) return
+    const box = event.currentTarget.getBoundingClientRect()
+    const x = (event.clientX - box.left) / box.width - .5
+    const y = (event.clientY - box.top) / box.height - .5
+    event.currentTarget.style.setProperty('--tilt', `rotateX(${-y * 12}deg) rotateY(${x * 16}deg)`)
+  }
   const circuits = [
     'M305 268 146 192H78L14 162', 'M330 267 155 183v-54L85 95',
     'M302 340 151 268H91L2 225', 'M261 336 146 281H52',
@@ -65,12 +77,16 @@ export function Stack({ base }) {
         </defs>
         <rect width="100%" height="100%" fill="url(#grid)" />
         {circuits.map((d, i) => <path key={d} d={d} stroke="currentColor" opacity={i % 3 ? '.46' : '.9'} />)}
+        {circuits.filter((_, i) => i % 3 === 0).map((d, i) =>
+          <path key={d} d={d} pathLength="100" className="signal" style={{ animationDelay: `${-i * 1.3}s` }} />)}
         {nodes.map(([x, y], i) => <circle key={x} cx={x} cy={y} r={i % 3 ? 2 : 3} fill="#bafa58" className={i % 3 ? '' : 'light'} />)}
         <path d="M221 85h12m-6-6v12m471 222h12m-6-6v12M138 365h12m-6-6v12m405-264h12m-6-6v12M365 578h12m-6-6v12" stroke="#bafa58" />
       </svg>
-      <img src={`${base}stack.webp`} srcSet={`${base}stack-small.webp 760w, ${base}stack.webp 1320w`}
-        sizes="(max-width: 740px) 90vw, (max-width: 1400px) 42vw, 590px"
-        width="1320" height="1320" alt="" fetchpriority="high" />
+      <div className="chip" onPointerMove={tilt} onPointerLeave={event => event.currentTarget.style.removeProperty('--tilt')}>
+        <img src={`${base}stack.webp`} srcSet={`${base}stack-small.webp 760w, ${base}stack.webp 1320w`}
+          sizes="(max-width: 740px) 90vw, (max-width: 1400px) 42vw, 590px"
+          width="1320" height="1320" alt="" fetchpriority="high" />
+      </div>
     </div>
   )
 }
