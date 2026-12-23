@@ -64,58 +64,6 @@
       ]
     },
     {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/gravitas-core/#project",
-      "name": "Gravitas Core",
-      "description": "A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/gravitas-core/",
-      "image": "https://ahmed-coding.vercel.app/work/gravitas-core.webp",
-      "keywords": [
-        "Python",
-        "MCP",
-        "UV",
-        "SQLite",
-        "Playwright",
-        "State machines"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/Gravitas-Core"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/real-estate/#project",
-      "name": "AI Real Estate Platform",
-      "description": "A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/real-estate/",
-      "image": "https://ahmed-coding.vercel.app/work/real-estate.webp",
-      "keywords": [
-        "Django",
-        "DRF",
-        "FastAPI",
-        "PostgreSQL",
-        "Redis",
-        "RabbitMQ",
-        "Elasticsearch",
-        "Celery",
-        "WebSockets",
-        "RAG",
-        "Docker"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/RealEstate-Project",
-        "https://github.com/ahmed-coding/RealEstate-Web"
-      ],
-      "inLanguage": "en"
-    },
-    {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/hotel-operations/#project",
       "name": "G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform",
@@ -135,164 +83,6 @@
         "Django REST Framework",
         "MySQL 8.4",
         "PostgreSQL 18"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/projects/agent-workspace/#project",
-      "name": "Sovereign MAS Agent Suite",
-      "description": "A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/agent-workspace/",
-      "image": "https://ahmed-coding.vercel.app/work/agent-workspace.webp",
-      "keywords": [
-        "Python",
-        "Frappe",
-        "Bench",
-        "MCP",
-        "Security scanning"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/fashion/#project",
-      "name": "Fashion Commerce",
-      "description": "A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.",
-      "contributor": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/fashion/",
-      "image": "https://ahmed-coding.vercel.app/work/fashion.webp",
-      "keywords": [
-        "Python",
-        "Django REST Framework",
-        "MySQL",
-        "Android",
-        "Java",
-        "Firebase",
-        "ReportLab"
-      ],
-      "codeRepository": [
-        "https://github.com/Ahmed-M-SH/Fashion-APIs",
-        "https://github.com/Ahmed-M-SH/Fashion-V2",
-        "https://github.com/Ahmed-M-SH/Fashion"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/jwark/#project",
-      "name": "Jwark Home Services Platform",
-      "description": "A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/jwark/",
-      "image": "https://ahmed-coding.vercel.app/work/jwark.webp",
-      "keywords": [
-        "Flutter",
-        "Dart",
-        "Firebase",
-        "Laravel"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/jwark-user-app",
-        "https://github.com/ahmed-coding/jwark-provider-app",
-        "https://github.com/ahmed-coding/jwark-admin-dashboard"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/projects/warranty/#project",
-      "name": "Warranty Management",
-      "description": "Warranty activation at the point of sale, public verification and dealer claim tracking.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/warranty/",
-      "image": "https://ahmed-coding.vercel.app/work/warranty.webp",
-      "keywords": [
-        "PHP",
-        "Laravel",
-        "QR codes",
-        "PDF"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/sanad/#project",
-      "name": "Sanad",
-      "description": "A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/sanad/",
-      "image": "https://ahmed-coding.vercel.app/work/sanad.webp",
-      "keywords": [
-        "PHP",
-        "MySQL",
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Google Maps",
-        "WhatsApp",
-        "Arabic RTL"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/sanad"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/projects/workforce/#project",
-      "name": "Workforce Operations",
-      "description": "An Arabic operations portal for employee records, contract history and document renewals.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/workforce/",
-      "image": "https://ahmed-coding.vercel.app/work/workforce.webp",
-      "keywords": [
-        "Django",
-        "PostgreSQL",
-        "Celery",
-        "Redis",
-        "RBAC"
-      ],
-      "inLanguage": "en"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/projects/trading-lab/#project",
-      "name": "Algorithmic Trading Lab",
-      "description": "A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/projects/trading-lab/",
-      "image": "https://ahmed-coding.vercel.app/work/trading-lab.webp",
-      "keywords": [
-        "Python",
-        "Django",
-        "Pandas",
-        "NumPy",
-        "TensorFlow/Keras",
-        "PPO",
-        "CNN-LSTM",
-        "Binance API",
-        "Technical analysis"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/drl-model",
-        "https://github.com/ahmed-coding/bot-admin-dashbord",
-        "https://github.com/ahmed-coding/dqn-models"
       ],
       "inLanguage": "en"
     },
@@ -347,36 +137,13 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/#project",
-      "name": "Gravitas Core",
-      "description": "منصة تحكم أصلية بلغة Python عبر MCP تحوّل وكلاء البرمجة عديمي الحالة إلى مسارات هندسية مستمرة وقابلة للتحقق، مع ذاكرة ومحرك طرفية ومتصفح وفهم للمشاريع وتسليم السياق بين النماذج.",
+      "@id": "https://ahmed-coding.vercel.app/projects/real-estate/#project",
+      "name": "AI Real Estate Platform",
+      "description": "A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/",
-      "image": "https://ahmed-coding.vercel.app/work/gravitas-core.webp",
-      "keywords": [
-        "Python",
-        "MCP",
-        "UV",
-        "SQLite",
-        "Playwright",
-        "State machines"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/Gravitas-Core"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/real-estate/#project",
-      "name": "منصة العقارات الذكية",
-      "description": "منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/real-estate/",
+      "url": "https://ahmed-coding.vercel.app/projects/real-estate/",
       "image": "https://ahmed-coding.vercel.app/work/real-estate.webp",
       "keywords": [
         "Django",
@@ -395,7 +162,188 @@
         "https://github.com/ahmed-coding/RealEstate-Project",
         "https://github.com/ahmed-coding/RealEstate-Web"
       ],
-      "inLanguage": "ar"
+      "inLanguage": "en"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/projects/agent-workspace/#project",
+      "name": "Sovereign MAS Agent Suite",
+      "description": "A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/agent-workspace/",
+      "image": "https://ahmed-coding.vercel.app/work/agent-workspace.webp",
+      "keywords": [
+        "Python",
+        "Frappe",
+        "Bench",
+        "MCP",
+        "Security scanning"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/projects/gravitas-core/#project",
+      "name": "Gravitas Core",
+      "description": "A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/gravitas-core/",
+      "image": "https://ahmed-coding.vercel.app/work/gravitas-core.webp",
+      "keywords": [
+        "Python",
+        "MCP",
+        "UV",
+        "SQLite",
+        "Playwright",
+        "State machines"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/Gravitas-Core"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/projects/trading-lab/#project",
+      "name": "Algorithmic Trading Lab",
+      "description": "A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/trading-lab/",
+      "image": "https://ahmed-coding.vercel.app/work/trading-lab.webp",
+      "keywords": [
+        "Python",
+        "Django",
+        "Pandas",
+        "NumPy",
+        "TensorFlow/Keras",
+        "PPO",
+        "CNN-LSTM",
+        "Binance API",
+        "Technical analysis"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/drl-model",
+        "https://github.com/ahmed-coding/bot-admin-dashbord",
+        "https://github.com/ahmed-coding/dqn-models"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/projects/workforce/#project",
+      "name": "Workforce Operations",
+      "description": "An Arabic operations portal for employee records, contract history and document renewals.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/workforce/",
+      "image": "https://ahmed-coding.vercel.app/work/workforce.webp",
+      "keywords": [
+        "Django",
+        "PostgreSQL",
+        "Celery",
+        "Redis",
+        "RBAC"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/projects/fashion/#project",
+      "name": "Fashion Commerce",
+      "description": "A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.",
+      "contributor": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/fashion/",
+      "image": "https://ahmed-coding.vercel.app/work/fashion.webp",
+      "keywords": [
+        "Python",
+        "Django REST Framework",
+        "MySQL",
+        "Android",
+        "Java",
+        "Firebase",
+        "ReportLab"
+      ],
+      "codeRepository": [
+        "https://github.com/Ahmed-M-SH/Fashion-APIs",
+        "https://github.com/Ahmed-M-SH/Fashion-V2",
+        "https://github.com/Ahmed-M-SH/Fashion"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/projects/sanad/#project",
+      "name": "Sanad",
+      "description": "A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/sanad/",
+      "image": "https://ahmed-coding.vercel.app/work/sanad.webp",
+      "keywords": [
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Google Maps",
+        "WhatsApp",
+        "Arabic RTL"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/sanad"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/projects/warranty/#project",
+      "name": "Warranty Management",
+      "description": "Warranty activation at the point of sale, public verification and dealer claim tracking.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/warranty/",
+      "image": "https://ahmed-coding.vercel.app/work/warranty.webp",
+      "keywords": [
+        "PHP",
+        "Laravel",
+        "QR codes",
+        "PDF"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/projects/jwark/#project",
+      "name": "Jwark Home Services Platform",
+      "description": "A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/projects/jwark/",
+      "image": "https://ahmed-coding.vercel.app/work/jwark.webp",
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Laravel"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/jwark-user-app",
+        "https://github.com/ahmed-coding/jwark-provider-app",
+        "https://github.com/ahmed-coding/jwark-admin-dashboard"
+      ],
+      "inLanguage": "en"
     },
     {
       "@type": "CreativeWork",
@@ -417,164 +365,6 @@
         "Django REST Framework",
         "MySQL 8.4",
         "PostgreSQL 18"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/agent-workspace/#project",
-      "name": "منظومة وكلاء MAS السياديين",
-      "description": "منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/agent-workspace/",
-      "image": "https://ahmed-coding.vercel.app/work/agent-workspace.webp",
-      "keywords": [
-        "Python",
-        "Frappe",
-        "Bench",
-        "MCP",
-        "Security scanning"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/fashion/#project",
-      "name": "منصة فاشن للتجارة الإلكترونية",
-      "description": "منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.",
-      "contributor": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/fashion/",
-      "image": "https://ahmed-coding.vercel.app/work/fashion.webp",
-      "keywords": [
-        "Python",
-        "Django REST Framework",
-        "MySQL",
-        "Android",
-        "Java",
-        "Firebase",
-        "ReportLab"
-      ],
-      "codeRepository": [
-        "https://github.com/Ahmed-M-SH/Fashion-APIs",
-        "https://github.com/Ahmed-M-SH/Fashion-V2",
-        "https://github.com/Ahmed-M-SH/Fashion"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/jwark/#project",
-      "name": "منصة جوارك للخدمات المنزلية",
-      "description": "منتج مخصّص للخدمات المنزلية منظّم في تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، مع مسارات جوال مدعومة بـFirebase ولوحة إدارة مبنية على Laravel.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/jwark/",
-      "image": "https://ahmed-coding.vercel.app/work/jwark.webp",
-      "keywords": [
-        "Flutter",
-        "Dart",
-        "Firebase",
-        "Laravel"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/jwark-user-app",
-        "https://github.com/ahmed-coding/jwark-provider-app",
-        "https://github.com/ahmed-coding/jwark-admin-dashboard"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/warranty/#project",
-      "name": "إدارة الضمانات",
-      "description": "تفعيل الضمان عند البيع، والتحقق العام من صلاحيته، ومتابعة مطالبات الوكلاء.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/warranty/",
-      "image": "https://ahmed-coding.vercel.app/work/warranty.webp",
-      "keywords": [
-        "PHP",
-        "Laravel",
-        "QR codes",
-        "PDF"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/sanad/#project",
-      "name": "سَنَد",
-      "description": "منصة عربية متجاوبة للصحة المجتمعية في اليمن، تنظّم إعارة وتبادل والتبرع بالأجهزة الطبية المستعملة مع التحقق الإنساني والمطابقة حسب الموقع.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/sanad/",
-      "image": "https://ahmed-coding.vercel.app/work/sanad.webp",
-      "keywords": [
-        "PHP",
-        "MySQL",
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Google Maps",
-        "WhatsApp",
-        "Arabic RTL"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/sanad"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/workforce/#project",
-      "name": "إدارة شؤون العاملين",
-      "description": "بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/workforce/",
-      "image": "https://ahmed-coding.vercel.app/work/workforce.webp",
-      "keywords": [
-        "Django",
-        "PostgreSQL",
-        "Celery",
-        "Redis",
-        "RBAC"
-      ],
-      "inLanguage": "ar"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://ahmed-coding.vercel.app/ar/projects/trading-lab/#project",
-      "name": "مختبر التداول الخوارزمي",
-      "description": "مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.",
-      "author": {
-        "@id": "https://ahmed-coding.vercel.app/#ahmed"
-      },
-      "url": "https://ahmed-coding.vercel.app/ar/projects/trading-lab/",
-      "image": "https://ahmed-coding.vercel.app/work/trading-lab.webp",
-      "keywords": [
-        "Python",
-        "Django",
-        "Pandas",
-        "NumPy",
-        "TensorFlow/Keras",
-        "PPO",
-        "CNN-LSTM",
-        "Binance API",
-        "Technical analysis"
-      ],
-      "codeRepository": [
-        "https://github.com/ahmed-coding/drl-model",
-        "https://github.com/ahmed-coding/bot-admin-dashbord",
-        "https://github.com/ahmed-coding/dqn-models"
       ],
       "inLanguage": "ar"
     },
@@ -624,6 +414,216 @@
         "Multi-tenant SaaS",
         "CRM",
         "Multimodal AI"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/real-estate/#project",
+      "name": "منصة العقارات الذكية",
+      "description": "منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/real-estate/",
+      "image": "https://ahmed-coding.vercel.app/work/real-estate.webp",
+      "keywords": [
+        "Django",
+        "DRF",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Elasticsearch",
+        "Celery",
+        "WebSockets",
+        "RAG",
+        "Docker"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/RealEstate-Project",
+        "https://github.com/ahmed-coding/RealEstate-Web"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/agent-workspace/#project",
+      "name": "منظومة وكلاء MAS السياديين",
+      "description": "منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/agent-workspace/",
+      "image": "https://ahmed-coding.vercel.app/work/agent-workspace.webp",
+      "keywords": [
+        "Python",
+        "Frappe",
+        "Bench",
+        "MCP",
+        "Security scanning"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/#project",
+      "name": "Gravitas Core",
+      "description": "منصة تحكم أصلية بلغة Python عبر MCP تحوّل وكلاء البرمجة عديمي الحالة إلى مسارات هندسية مستمرة وقابلة للتحقق، مع ذاكرة ومحرك طرفية ومتصفح وفهم للمشاريع وتسليم السياق بين النماذج.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/",
+      "image": "https://ahmed-coding.vercel.app/work/gravitas-core.webp",
+      "keywords": [
+        "Python",
+        "MCP",
+        "UV",
+        "SQLite",
+        "Playwright",
+        "State machines"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/Gravitas-Core"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/trading-lab/#project",
+      "name": "مختبر التداول الخوارزمي",
+      "description": "مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/trading-lab/",
+      "image": "https://ahmed-coding.vercel.app/work/trading-lab.webp",
+      "keywords": [
+        "Python",
+        "Django",
+        "Pandas",
+        "NumPy",
+        "TensorFlow/Keras",
+        "PPO",
+        "CNN-LSTM",
+        "Binance API",
+        "Technical analysis"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/drl-model",
+        "https://github.com/ahmed-coding/bot-admin-dashbord",
+        "https://github.com/ahmed-coding/dqn-models"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/workforce/#project",
+      "name": "إدارة شؤون العاملين",
+      "description": "بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/workforce/",
+      "image": "https://ahmed-coding.vercel.app/work/workforce.webp",
+      "keywords": [
+        "Django",
+        "PostgreSQL",
+        "Celery",
+        "Redis",
+        "RBAC"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/fashion/#project",
+      "name": "منصة فاشن للتجارة الإلكترونية",
+      "description": "منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.",
+      "contributor": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/fashion/",
+      "image": "https://ahmed-coding.vercel.app/work/fashion.webp",
+      "keywords": [
+        "Python",
+        "Django REST Framework",
+        "MySQL",
+        "Android",
+        "Java",
+        "Firebase",
+        "ReportLab"
+      ],
+      "codeRepository": [
+        "https://github.com/Ahmed-M-SH/Fashion-APIs",
+        "https://github.com/Ahmed-M-SH/Fashion-V2",
+        "https://github.com/Ahmed-M-SH/Fashion"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/sanad/#project",
+      "name": "سَنَد",
+      "description": "منصة عربية متجاوبة للصحة المجتمعية في اليمن، تنظّم إعارة وتبادل والتبرع بالأجهزة الطبية المستعملة مع التحقق الإنساني والمطابقة حسب الموقع.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/sanad/",
+      "image": "https://ahmed-coding.vercel.app/work/sanad.webp",
+      "keywords": [
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Google Maps",
+        "WhatsApp",
+        "Arabic RTL"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/sanad"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/warranty/#project",
+      "name": "إدارة الضمانات",
+      "description": "تفعيل الضمان عند البيع، والتحقق العام من صلاحيته، ومتابعة مطالبات الوكلاء.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/warranty/",
+      "image": "https://ahmed-coding.vercel.app/work/warranty.webp",
+      "keywords": [
+        "PHP",
+        "Laravel",
+        "QR codes",
+        "PDF"
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ahmed-coding.vercel.app/ar/projects/jwark/#project",
+      "name": "منصة جوارك للخدمات المنزلية",
+      "description": "منتج مخصّص للخدمات المنزلية منظّم في تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، مع مسارات جوال مدعومة بـFirebase ولوحة إدارة مبنية على Laravel.",
+      "author": {
+        "@id": "https://ahmed-coding.vercel.app/#ahmed"
+      },
+      "url": "https://ahmed-coding.vercel.app/ar/projects/jwark/",
+      "image": "https://ahmed-coding.vercel.app/work/jwark.webp",
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Laravel"
+      ],
+      "codeRepository": [
+        "https://github.com/ahmed-coding/jwark-user-app",
+        "https://github.com/ahmed-coding/jwark-provider-app",
+        "https://github.com/ahmed-coding/jwark-admin-dashboard"
       ],
       "inLanguage": "ar"
     }

@@ -37,18 +37,18 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 
 ## Projects
 
-- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
-- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
 - [G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
-- [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
-- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
-- [Jwark Home Services Platform](https://ahmed-coding.vercel.app/projects/jwark/index.md)
-- [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
-- [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
-- [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
-- [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md)
 - [Hamzawi Pro — Arabic-first Multi-Agent Business Suite](https://ahmed-coding.vercel.app/projects/business-assistant/index.md)
 - [AI Marketing, Sales & Customer Intelligence Platform](https://ahmed-coding.vercel.app/projects/conversation-api/index.md)
+- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
+- [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
+- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
+- [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md)
+- [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
+- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
+- [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
+- [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
+- [Jwark Home Services Platform](https://ahmed-coding.vercel.app/projects/jwark/index.md)
 
 ## Working with me
 
