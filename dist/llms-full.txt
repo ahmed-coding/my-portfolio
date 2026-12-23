@@ -2,9 +2,9 @@
 
 [Original page](https://ahmed-coding.vercel.app/)
 
-Senior Backend & AI Engineer
+Senior Backend, AI & Business Systems Engineer
 
-Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years building Python and Django backends, AI agents, business systems and mobile APIs.
+Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years designing backend platforms, ERP and business systems, AI agents, microservices and mobile APIs from requirements to production.
 
 ## Experience
 
@@ -12,13 +12,13 @@ Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years buildin
 
 Aug 2026 – Present
 
-I founded Hamzawi Soft in Sana’a to build custom software for businesses. I work with teams to map their processes, choose the architecture and deliver web, mobile and AI tools in Arabic and English.
+I founded Hamzawi Soft in Sana’a to design and build custom business software. I map operational processes, choose the architecture and lead delivery across ERP, web, mobile and AI products in Arabic and English.
 
 ### Independent · Backend & Trading Systems Developer
 
 Mar 2022 – Present
 
-I took five backend systems from requirements to production, serving over 10,000 users. My work included real estate search, ML price estimates and tools for testing trading strategies.
+I took backend platforms from requirements to production, including real-estate search and AI services, multi-service business workflows and research systems for testing trading strategies.
 
 ### NQ7 Group · Senior Django Developer & Team Lead
 
@@ -28,21 +28,21 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 
 ## Skills
 
-- Backend engineering: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets
-- Applied AI: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy
-- Data & infrastructure: PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD
+- Backend engineering: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · ASP.NET Core · REST · WebSockets · MCP
+- Applied AI: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · TensorFlow/Keras · Pandas · NumPy
+- Data & infrastructure: PostgreSQL · MySQL · SQLite · Redis · RabbitMQ · Celery · Elasticsearch · pgvector · Docker · Linux · CI/CD
 - Web & mobile: React · Next.js · TypeScript · JavaScript · Tailwind CSS · Flutter · Dart · Android · Java · Firebase · RTL · SEO
-- Security & quality: JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git
+- Security & quality: JWT · OAuth · RBAC · Tenant isolation · Audit trails · OpenAPI · pytest · Playwright · Vitest · Git
 - Technical leadership: Product discovery · Architecture · Team leadership · Code review · Technical documentation · Delivery planning
 
 ## Projects
 
 - [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
 - [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
-- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
+- [G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
 - [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
 - [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
-- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md)
+- [Jwark Home Services Platform](https://ahmed-coding.vercel.app/projects/jwark/index.md)
 - [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
 - [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
 - [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
@@ -54,15 +54,15 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 
 ### What can you build for my business?
 
-I design APIs and build web, desktop and mobile tools around your team’s daily work. For example, I connected hotel reception and housekeeping so both teams can track the same room from check-in to checkout.
+I design the architecture behind business products: ERP modules, financial workflows, APIs, web, desktop and mobile tools. In G4, hotel operations, POS, inventory, HR and accounting are designed as one connected system instead of isolated screens.
 
 ### Can an AI assistant work with our internal documents?
 
-Yes. I use retrieval-augmented generation (RAG) to find relevant passages before the model answers. In my Frappe workspace, each site has separate storage and access rules control which tools agents can use.
+Yes. I build governed AI workflows using RAG, embeddings, MCP tools and role-based access. My agent platforms separate tenants and tool permissions, preserve conversation state and add approvals, audit trails and recovery paths around sensitive actions.
 
 ### Can you join an existing development team?
 
-Yes. I’ve led a team of five backend developers and contributed to shared Django and Android repositories. On Fashion Commerce, I worked with the team on the APIs, shopping cart, checkout and PDF invoices.
+Yes. I can join an existing team as a backend engineer, technical lead or architecture owner. I’ve led five backend developers and contributed across Django APIs, Android clients, ERP services and AI platforms while keeping contracts, permissions and delivery boundaries clear.
 
 ### What should I include in a project brief?
 
@@ -85,7 +85,7 @@ Tell me who will use the product, which task takes the most time today and what 
 
 [Original page](https://ahmed-coding.vercel.app/projects/gravitas-core/)
 
-A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.
+A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.
 
 Ahmed M. Hamzah · Public code
 
@@ -97,13 +97,13 @@ Switching models mid-task can cost an agent its working context. A new session n
 
 ## My approach
 
-I built a task ledger in SQLite that records each transition from planning to execution and verification. It keeps failed attempts alongside the current state.
+I implemented a SQLite-backed task ledger and deterministic lifecycle from planning through coding, execution, verification, retry and rollback, preserving failure memory and canonical state.
 
-I connected browser checks in Playwright to the same workflow. A handover package carries the goal, constraints and evidence into the next session.
+I connected terminal and Playwright browser engines with project-structure analysis and generated model-resume packages so another model or restarted editor can continue with the goal, constraints and evidence intact.
 
 ## Technologies
 
-Python · MCP · SQLite · Playwright
+Python · MCP · UV · SQLite · Playwright · State machines
 
 ## GitHub
 
@@ -126,7 +126,7 @@ Python · MCP · SQLite · Playwright
 
 [Original page](https://ahmed-coding.vercel.app/projects/real-estate/)
 
-A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.
+A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.
 
 Ahmed M. Hamzah · Public code
 
@@ -140,11 +140,11 @@ Real-estate products often combine fast catalog queries with slower AI, search a
 
 I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.
 
-I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.
+I combined Elasticsearch search, WebSocket communication, Celery workers, Redis/RabbitMQ messaging and a RAG-based assistant behind a containerized service architecture.
 
 ## Technologies
 
-Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+Django · DRF · FastAPI · PostgreSQL · Redis · RabbitMQ · Elasticsearch · Celery · WebSockets · RAG · Docker
 
 ## GitHub
 
@@ -164,11 +164,11 @@ Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
 
 ---
 
-# Hotel Operations Suite
+# G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform
 
 [Original page](https://ahmed-coding.vercel.app/projects/hotel-operations/)
 
-G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.
+G4 is an enterprise hospitality ERP and operations platform that unifies hotel management, accounting, restaurants, retail, inventory, procurement, HR, payroll and guest services. Its Windows and local-first hotel workflow connects operational events to folios, payments, cost centres, stock costing and financial reporting, while a separate company platform manages accounts, licensing, billing, recovery, storage and data retention.
 
 Ahmed M. Hamzah · Private work
 
@@ -176,17 +176,19 @@ GitHub activity: Nov 2026 – Dec 2026
 
 ## The challenge
 
-Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.
+Hospitality businesses usually split hotel operations, finance, POS, stock, payroll and guest services across disconnected tools. G4 brings those workflows together while preserving hotel-level data isolation, accounting traceability, local continuity and a separate company control plane for the full customer lifecycle.
 
 ## My approach
 
-I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.
+I designed the ERP around a financial core with ledger posting, period close, budgets, cash and bank, tax, payables and receivables, then connected it to reservations, reception, folios, night audit, housekeeping, maintenance, restaurant POS, kitchen workflows, retail tills, warehouses and inventory costing.
 
-I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.
+I modelled guest QR service sessions, local-first continuity and isolated storage boundaries so each installation can define its database, files, backups, key reference and retention policy independently without mixing one hotel’s data with another.
+
+I separated the company control plane into a Django and Django REST Framework platform for customer accounts, licensing, entitlements, billing, trials, support, releases, incidents, recovery, key custody, retention and customer exit.
 
 ## Technologies
 
-C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
+C# · .NET · WinForms · ASP.NET Core · Blazor · Django · Django REST Framework · MySQL 8.4 · PostgreSQL 18
 
 ## Contact
 
@@ -242,7 +244,7 @@ Python · Frappe · Bench · MCP · Security scanning
 
 [Original page](https://ahmed-coding.vercel.app/projects/fashion/)
 
-A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.
+A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.
 
 Ahmed M. Hamzah · Team contributor
 
@@ -260,7 +262,7 @@ The public code is split by responsibility: Fashion-APIs, Fashion-V2 and Fashion
 
 ## Technologies
 
-Python · Django REST Framework · Android · Java · ReportLab
+Python · Django REST Framework · MySQL · Android · Java · Firebase · ReportLab
 
 ## GitHub
 
@@ -281,11 +283,11 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 ---
 
-# Jwark Home Services
+# Jwark Home Services Platform
 
 [Original page](https://ahmed-coding.vercel.app/projects/jwark/)
 
-A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.
+A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.
 
 Ahmed M. Hamzah · Public code
 
@@ -297,9 +299,9 @@ A home-service booking has two operational sides: the customer requests a servic
 
 ## My approach
 
-I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.
+I contributed to the customer and provider Flutter applications, keeping booking, service delivery and provider workflows separated into focused mobile clients.
 
-I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.
+I connected the mobile workflows with the Laravel/PHP administration surface used to manage providers, services and the operational lifecycle.
 
 ## Technologies
 
@@ -365,7 +367,7 @@ PHP · Laravel · QR codes · PDF
 
 [Original page](https://ahmed-coding.vercel.app/projects/sanad/)
 
-An Arabic marketplace for lending and donating medical equipment in Yemen.
+A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.
 
 Ahmed M. Hamzah · Public code
 
@@ -377,13 +379,13 @@ A family may have a wheelchair it no longer needs while someone nearby is strugg
 
 ## My approach
 
-I built a searchable catalog with location filters and device details so families can see what is available nearby.
+I built a searchable medical-equipment marketplace with governorate/district filters, map coordinates, device condition, images and donation or temporary-loan modes.
 
-I separated donor, beneficiary and administrator dashboards so an equipment listing and an incoming request can each be reviewed.
+I separated donor, beneficiary and admin workflows, adding medical-document review, listing approval, protected file serving and WhatsApp/phone handoff after approval.
 
 ## Technologies
 
-PHP · MySQL · Arabic RTL
+PHP · MySQL · HTML5 · CSS3 · JavaScript · Google Maps · WhatsApp · Arabic RTL
 
 ## GitHub
 
@@ -443,7 +445,7 @@ Django · PostgreSQL · Celery · Redis · RBAC
 
 [Original page](https://ahmed-coding.vercel.app/projects/trading-lab/)
 
-A Django control panel and reinforcement learning experiments for testing trading strategies.
+A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.
 
 Ahmed M. Hamzah · Public code
 
@@ -457,11 +459,11 @@ Comparing strategies requires a repeatable simulation and a clear record of how 
 
 I built a Django dashboard for configuring strategies and monitoring bots, then developed backtests using historical market data.
 
-I experimented with a CNN-LSTM model and a PPO agent, using technical indicators and normalized inputs to compare simulated trading decisions.
+I experimented with CNN-LSTM policy inputs and a PPO actor-critic agent, using RSI, ATR, Chaikin Money Flow, differencing and normalization to compare simulated trading decisions.
 
 ## Technologies
 
-Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+Python · Django · Pandas · NumPy · TensorFlow/Keras · PPO · CNN-LSTM · Binance API · Technical analysis
 
 ## GitHub
 
@@ -560,9 +562,9 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/)
 
-مهندس أول للأنظمة الخلفية والذكاء الاصطناعي
+مهندس أول للأنظمة الخلفية والذكاء الاصطناعي وأنظمة الأعمال
 
-أحمد محب حمزه، مؤسس حمزاوي سوفت في صنعاء، اليمن. أكثر من خمس سنوات في تطوير البرمجيات، مع خبرة في بايثون وDjango ووكلاء الذكاء الاصطناعي وأنظمة الأعمال.
+أحمد محب حمزه، مؤسس حمزاوي سوفت في صنعاء، اليمن. أكثر من خمس سنوات في تصميم المنصات الخلفية وأنظمة ERP والأعمال ووكلاء الذكاء الاصطناعي والخدمات المصغّرة وواجهات الجوال من تحليل المتطلبات حتى التشغيل.
 
 ## الخبرة
 
@@ -570,13 +572,13 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 أغسطس ٢٠٢٦ – الآن
 
-أسست حمزاوي سوفت في صنعاء لتطوير برمجيات مخصّصة للشركات. أعمل مع الفرق على فهم إجراءاتها، واختيار معمارية النظام، وتطوير تطبيقات الويب والجوال وأدوات الذكاء الاصطناعي بالعربية والإنجليزية.
+أسست حمزاوي سوفت في صنعاء لتصميم وتطوير برمجيات أعمال مخصّصة. أحلل إجراءات التشغيل، وأختار المعمارية، وأقود تسليم منتجات ERP والويب والجوال والذكاء الاصطناعي بالعربية والإنجليزية.
 
 ### عمل مستقل · مطوّر أنظمة خلفية وأنظمة تداول
 
 مارس ٢٠٢٢ – الآن
 
-طوّرت خمسة أنظمة خلفية من تحليل المتطلبات حتى التشغيل تخدم أكثر من ١٠ آلاف مستخدم. شملت أعمالي البحث العقاري وتقدير الأسعار بالتعلّم الآلي وأدوات اختبار استراتيجيات التداول.
+طوّرت منصات خلفية من تحليل المتطلبات حتى التشغيل، شملت البحث العقاري وخدمات الذكاء الاصطناعي ومسارات الأعمال متعددة الخدمات وأنظمة بحثية لاختبار استراتيجيات التداول.
 
 ### مجموعة NQ7 · مطوّر Django أول وقائد فريق
 
@@ -586,21 +588,21 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 ## المهارات
 
-- الأنظمة الخلفية: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets
-- الذكاء الاصطناعي التطبيقي: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy
-- البيانات والبنية التحتية: PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD
+- الأنظمة الخلفية: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · ASP.NET Core · REST · WebSockets · MCP
+- الذكاء الاصطناعي التطبيقي: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · TensorFlow/Keras · Pandas · NumPy
+- البيانات والبنية التحتية: PostgreSQL · MySQL · SQLite · Redis · RabbitMQ · Celery · Elasticsearch · pgvector · Docker · Linux · CI/CD
 - الويب والجوال: React · Next.js · TypeScript · JavaScript · Tailwind CSS · Flutter · Dart · Android · Java · Firebase · RTL · SEO
-- الأمان والجودة: JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git
+- الأمان والجودة: JWT · OAuth · RBAC · Tenant isolation · Audit trails · OpenAPI · pytest · Playwright · Vitest · Git
 - القيادة التقنية: تحليل احتياجات العملاء · معمارية الأنظمة · قيادة الفرق · مراجعة الكود · التوثيق التقني · تخطيط التسليم
 
 ## المشاريع
 
 - [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md)
 - [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md)
-- [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md)
+- [G4 — نظام ERP للفنادق والمطاعم والريتيل والمحاسبة](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md)
 - [منظومة وكلاء MAS السياديين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
 - [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md)
-- [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md)
+- [منصة جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md)
 - [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md)
 - [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md)
 - [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md)
@@ -612,15 +614,15 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 ### كيف يمكنك مساعدة شركتي برمجيًا؟
 
-أصمّم واجهات برمجية وأطوّر تطبيقات للويب والكمبيوتر والجوال تناسب طريقة عمل فريقك. في نظام إدارة الفنادق مثلًا، ربطت الاستقبال والتدبير الفندقي ليتمكّن الفريقان من متابعة حالة الغرفة من وصول النزيل إلى مغادرته.
+أصمّم المعمارية التي تقف خلف منتجات الأعمال: وحدات ERP، والمسارات المالية، وواجهات API، وتطبيقات الويب والكمبيوتر والجوال. في G4 صمّمت عمليات الفندق ونقاط البيع والمخزون والموارد البشرية والمحاسبة كنظام مترابط بدل شاشات منفصلة.
 
 ### هل يمكن لمساعد ذكي الإجابة من مستنداتنا الداخلية؟
 
-نعم. أستخدم تقنية التوليد المعزّز بالاسترجاع (RAG) للعثور على المقاطع ذات الصلة قبل توليد الإجابة. في منصة الوكلاء التي طوّرتها باستخدام Frappe، لكل موقع مساحة تخزين مستقلة، وتحدّد الصلاحيات الأدوات التي يُسمح للوكيل باستخدامها.
+نعم. أبني مسارات ذكاء اصطناعي محكومة باستخدام RAG وEmbeddings وأدوات MCP والصلاحيات حسب الأدوار. تفصل منصات الوكلاء التي طوّرتها المستأجرين وصلاحيات الأدوات، وتحفظ حالة المحادثة، وتضيف الموافقات وسجلات التدقيق ومسارات الاستعادة للإجراءات الحساسة.
 
 ### هل تعمل مع فرق تطوير لديها مشروع قائم؟
 
-نعم. قدت فريقًا من خمسة مطوّرين للأنظمة الخلفية، وساهمت في مستودعات مشتركة لمشاريع Django وأندرويد. في منصة فاشن عملت مع الفريق على الواجهات البرمجية وسلة التسوق وإتمام الطلبات وفواتير PDF.
+نعم. أستطيع الانضمام إلى فريق قائم كمهندس أنظمة خلفية أو قائد تقني أو مسؤول معمارية. قدت خمسة مطورين للأنظمة الخلفية وساهمت في واجهات Django وتطبيقات Android وخدمات ERP ومنصات الذكاء الاصطناعي مع الحفاظ على وضوح العقود والصلاحيات وحدود التسليم.
 
 ### ما المعلومات التي تحتاجها للبدء بمشروعي؟
 
@@ -643,7 +645,7 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/)
 
-نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.
+منصة تحكم أصلية بلغة Python عبر MCP تحوّل وكلاء البرمجة عديمي الحالة إلى مسارات هندسية مستمرة وقابلة للتحقق، مع ذاكرة ومحرك طرفية ومتصفح وفهم للمشاريع وتسليم السياق بين النماذج.
 
 أحمد محب حمزه · كود متاح
 
@@ -655,13 +657,13 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RA
 
 ## طريقة العمل
 
-بنيت سجلًا للمهام في SQLite يتتبّع الانتقال من التخطيط إلى التنفيذ والتحقّق، ويحفظ المحاولات الفاشلة مع حالة المهمة.
+بنيت سجل مهام مدعومًا بـSQLite ودورة حياة حتمية من التخطيط إلى البرمجة والتنفيذ والتحقق وإعادة المحاولة والاسترجاع، مع حفظ الذاكرة الخاصة بالأخطاء والحالة المرجعية.
 
-ربطت اختبارات المتصفح عبر Playwright بمسار العمل نفسه، وجمعت الهدف والقيود ونتائج الاختبارات في ملخص تستلمه الجلسة التالية.
+ربطت محركات الطرفية والمتصفح عبر Playwright بتحليل بنية المشروع، وأنشأت حزم استئناف للنموذج تحفظ الهدف والقيود والأدلة عند تبديل النموذج أو إعادة تشغيل المحرر.
 
 ## التقنيات
 
-Python · MCP · SQLite · Playwright
+Python · MCP · UV · SQLite · Playwright · State machines
 
 ## GitHub
 
@@ -684,7 +686,7 @@ Python · MCP · SQLite · Playwright
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/real-estate/)
 
-نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.
+منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.
 
 أحمد محب حمزه · كود متاح
 
@@ -698,11 +700,11 @@ Python · MCP · SQLite · Playwright
 
 استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.
 
-جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ومساعد مبني على RAG بحيث يمكن تطوير كل حمل بشكل مستقل.
+جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ورسائل Redis/RabbitMQ ومساعد مبني على RAG ضمن معمارية خدمات قابلة للتشغيل بالحاويات.
 
 ## التقنيات
 
-Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+Django · DRF · FastAPI · PostgreSQL · Redis · RabbitMQ · Elasticsearch · Celery · WebSockets · RAG · Docker
 
 ## GitHub
 
@@ -722,11 +724,11 @@ Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
 
 ---
 
-# نظام إدارة الفنادق
+# G4 — نظام ERP للفنادق والمطاعم والريتيل والمحاسبة
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/)
 
-G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.
+G4 هو نظام ERP مؤسسي متكامل للضيافة والعمليات التجارية، يربط إدارة الفنادق والمحاسبة والمطاعم والريتيل والمخزون والمشتريات والموارد البشرية والرواتب وخدمات النزلاء. يربط تشغيل الفندق المحلي الفواتير والمدفوعات ومراكز التكلفة وتكاليف المخزون والتقارير المالية، مع منصة شركة مستقلة لإدارة العملاء والتراخيص والفوترة والاستعادة والتخزين والاحتفاظ بالبيانات.
 
 أحمد محب حمزه · عمل خاص
 
@@ -734,17 +736,19 @@ G4 منتج لإدارة عمليات الفنادق يربط سير عمل مك
 
 ## التحدي
 
-تحتاج فرق الفندق إلى مسار محلي واحد للحجوزات والوصول والمغادرة وجاهزية الغرف والتدبير الفندقي، بينما تحتاج الشركة المطوّرة إلى منصة مستقلة تفصل العملاء والعقود حسب المنشأة.
+غالبًا ما توزّع منشآت الضيافة عمليات الفندق والمالية ونقاط البيع والمخزون والرواتب وخدمات النزلاء على أدوات منفصلة. يجمع G4 هذه المسارات مع الحفاظ على عزل بيانات كل فندق، والتتبع المحاسبي، والاستمرارية المحلية، ومنصة شركة مستقلة لدورة حياة العميل كاملة.
 
 ## طريقة العمل
 
-صمّمت وحدة Windows المكتبية حول الحجوزات والاستقبال والوصول والمغادرة وباقات النزلاء وجاهزية الغرف والتدبير الفندقي واستمرارية العمل محليًا.
+صمّمت النظام حول نواة مالية تشمل دفتر الأستاذ والترحيل وإغلاق الفترات والموازنات والخزينة والبنوك والضرائب والحسابات المدينة والدائنة، وربطتها بالحجوزات والاستقبال وملفات النزلاء والتدقيق الليلي والتدبير والصيانة ونقاط بيع المطاعم والمطبخ والريتيل والمستودعات وتكاليف المخزون.
 
-فصلت منصة الشركة في خدمة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والدعم والإصدارات والاستعادة وسجل التدقيق المقيّد بالنطاق.
+صمّمت جلسات خدمات النزيل عبر QR والاستمرارية المحلية وحدود التخزين المعزولة، بحيث تحدد كل منشأة قاعدة بياناتها وملفاتها ونسخها الاحتياطية ومفتاحها وسياسة الاحتفاظ بها بشكل مستقل دون خلط بيانات فندق بآخر.
+
+فصلت منصة التحكم الخاصة بالشركة في منصة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والتجارب والدعم والإصدارات والحوادث والاستعادة وحفظ المفاتيح والاحتفاظ بالبيانات وخروج العميل.
 
 ## التقنيات
 
-C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
+C# · .NET · WinForms · ASP.NET Core · Blazor · Django · Django REST Framework · MySQL 8.4 · PostgreSQL 18
 
 ## التواصل
 
@@ -800,7 +804,7 @@ Python · Frappe · Bench · MCP · Security scanning
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/fashion/)
 
-مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.
+منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.
 
 أحمد محب حمزه · مساهم ضمن فريق
 
@@ -818,7 +822,7 @@ Python · Frappe · Bench · MCP · Security scanning
 
 ## التقنيات
 
-Python · Django REST Framework · Android · Java · ReportLab
+Python · Django REST Framework · MySQL · Android · Java · Firebase · ReportLab
 
 ## GitHub
 
@@ -839,11 +843,11 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 ---
 
-# جوارك للخدمات المنزلية
+# منصة جوارك للخدمات المنزلية
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/jwark/)
 
-منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.
+منتج مخصّص للخدمات المنزلية منظّم في تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، مع مسارات جوال مدعومة بـFirebase ولوحة إدارة مبنية على Laravel.
 
 أحمد محب حمزه · كود متاح
 
@@ -855,9 +859,9 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 ## طريقة العمل
 
-عملت على تطبيقي Flutter للعميل ومقدّم الخدمة، مع تمثيل طرفَي دورة الخدمة في تطبيقين منفصلين.
+ساهمت في تطبيقي Flutter للعميل ومقدّم الخدمة، مع فصل الحجوزات وتنفيذ الخدمة ومسارات مقدّمها داخل تطبيقات جوال متخصصة.
 
-ربطت عمل المنتج على الجوال بمستودعات الإدارة المبنية على Laravel وPHP لإدارة تشغيل الخدمة.
+ربطت مسارات الجوال بواجهة الإدارة المبنية على Laravel وPHP لإدارة مقدّمي الخدمة والخدمات ودورة التشغيل.
 
 ## التقنيات
 
@@ -923,7 +927,7 @@ PHP · Laravel · QR codes · PDF
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/sanad/)
 
-منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.
+منصة عربية متجاوبة للصحة المجتمعية في اليمن، تنظّم إعارة وتبادل والتبرع بالأجهزة الطبية المستعملة مع التحقق الإنساني والمطابقة حسب الموقع.
 
 أحمد محب حمزه · كود متاح
 
@@ -935,13 +939,13 @@ PHP · Laravel · QR codes · PDF
 
 ## طريقة العمل
 
-بنيت دليلًا للأجهزة يتيح البحث حسب الموقع والاطلاع على التفاصيل لمعرفة ما هو متاح بالقرب من الأسرة.
+بنيت سوقًا للأجهزة الطبية يتيح البحث والفلترة حسب المحافظة والمديرية، مع الإحداثيات والصور وحالة الجهاز وخياري التبرع أو الإعارة المؤقتة.
 
-فصلت لوحات المتبرع والمستفيد والمشرف لتسهيل مراجعة إعلانات الأجهزة وطلبات الاستعارة كلٌّ على حدة.
+فصلت مسارات المتبرع والمستفيد والمشرف، وأضفت مراجعة التقارير الطبية واعتماد الإعلانات وحماية الملفات وتحويل التواصل إلى واتساب أو الهاتف بعد الموافقة.
 
 ## التقنيات
 
-PHP · MySQL · Arabic RTL
+PHP · MySQL · HTML5 · CSS3 · JavaScript · Google Maps · WhatsApp · Arabic RTL
 
 ## GitHub
 
@@ -1001,7 +1005,7 @@ Django · PostgreSQL · Celery · Redis · RBAC
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/trading-lab/)
 
-لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.
+مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.
 
 أحمد محب حمزه · كود متاح
 
@@ -1015,11 +1019,11 @@ Django · PostgreSQL · Celery · Redis · RBAC
 
 بنيت لوحة Django لضبط الاستراتيجيات ومراقبة الروبوتات، وطوّرت اختبارات تستند إلى بيانات السوق التاريخية.
 
-جرّبت نموذج CNN-LSTM ووكيل PPO مع مؤشرات فنية وبيانات مُطبّعة لمقارنة قرارات التداول في المحاكاة.
+جرّبت مدخلات CNN-LSTM ووكيل PPO من نوع actor-critic، باستخدام RSI وATR وChaikin Money Flow والاشتقاق والتطبيع لمقارنة قرارات التداول في المحاكاة.
 
 ## التقنيات
 
-Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+Python · Django · Pandas · NumPy · TensorFlow/Keras · PPO · CNN-LSTM · Binance API · Technical analysis
 
 ## GitHub
 

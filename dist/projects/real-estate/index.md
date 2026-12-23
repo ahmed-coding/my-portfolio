@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/real-estate/)
 
-A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.
+A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.
 
 Ahmed M. Hamzah · Public code
 
@@ -16,11 +16,11 @@ Real-estate products often combine fast catalog queries with slower AI, search a
 
 I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.
 
-I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.
+I combined Elasticsearch search, WebSocket communication, Celery workers, Redis/RabbitMQ messaging and a RAG-based assistant behind a containerized service architecture.
 
 ## Technologies
 
-Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+Django · DRF · FastAPI · PostgreSQL · Redis · RabbitMQ · Elasticsearch · Celery · WebSockets · RAG · Docker
 
 ## GitHub
 

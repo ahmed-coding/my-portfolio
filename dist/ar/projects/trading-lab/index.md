@@ -2,7 +2,7 @@
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/trading-lab/)
 
-لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.
+مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.
 
 أحمد محب حمزه · كود متاح
 
@@ -16,11 +16,11 @@
 
 بنيت لوحة Django لضبط الاستراتيجيات ومراقبة الروبوتات، وطوّرت اختبارات تستند إلى بيانات السوق التاريخية.
 
-جرّبت نموذج CNN-LSTM ووكيل PPO مع مؤشرات فنية وبيانات مُطبّعة لمقارنة قرارات التداول في المحاكاة.
+جرّبت مدخلات CNN-LSTM ووكيل PPO من نوع actor-critic، باستخدام RSI وATR وChaikin Money Flow والاشتقاق والتطبيع لمقارنة قرارات التداول في المحاكاة.
 
 ## التقنيات
 
-Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+Python · Django · Pandas · NumPy · TensorFlow/Keras · PPO · CNN-LSTM · Binance API · Technical analysis
 
 ## GitHub
 

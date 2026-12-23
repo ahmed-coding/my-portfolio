@@ -2,7 +2,7 @@
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/fashion/)
 
-مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.
+منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.
 
 أحمد محب حمزه · مساهم ضمن فريق
 
@@ -20,7 +20,7 @@
 
 ## التقنيات
 
-Python · Django REST Framework · Android · Java · ReportLab
+Python · Django REST Framework · MySQL · Android · Java · Firebase · ReportLab
 
 ## GitHub
 

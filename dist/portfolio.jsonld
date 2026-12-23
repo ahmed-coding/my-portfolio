@@ -12,7 +12,7 @@
         "Ahmed Hamzah",
         "أحمد محب حمزة"
       ],
-      "jobTitle": "Senior Backend & AI Engineer",
+      "jobTitle": "Senior Backend, AI & Business Systems Engineer",
       "sameAs": [
         "https://github.com/ahmed-coding",
         "https://www.linkedin.com/in/ahmed-coding/",
@@ -39,14 +39,24 @@
         "name": "UAE International University"
       },
       "knowsAbout": [
+        "ERP systems",
+        "Business software",
         "Python",
         "Django",
         "FastAPI",
+        "ASP.NET Core",
+        "C#",
         "AI agents",
+        "MCP",
+        "RAG",
         "Machine learning",
+        "Microservices",
         "REST APIs",
         "PostgreSQL",
-        "Frappe"
+        "MySQL",
+        "Frappe",
+        "POS",
+        "Inventory systems"
       ],
       "knowsLanguage": [
         "ar",
@@ -57,7 +67,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/gravitas-core/#project",
       "name": "Gravitas Core",
-      "description": "A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.",
+      "description": "A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -66,8 +76,10 @@
       "keywords": [
         "Python",
         "MCP",
+        "UV",
         "SQLite",
-        "Playwright"
+        "Playwright",
+        "State machines"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/Gravitas-Core"
@@ -78,7 +90,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/real-estate/#project",
       "name": "AI Real Estate Platform",
-      "description": "A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.",
+      "description": "A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -86,12 +98,16 @@
       "image": "https://ahmed-coding.vercel.app/work/real-estate.webp",
       "keywords": [
         "Django",
+        "DRF",
         "FastAPI",
         "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
         "Elasticsearch",
         "Celery",
         "WebSockets",
-        "RAG"
+        "RAG",
+        "Docker"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/RealEstate-Project",
@@ -102,8 +118,8 @@
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/hotel-operations/#project",
-      "name": "Hotel Operations Suite",
-      "description": "G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.",
+      "name": "G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform",
+      "description": "G4 is an enterprise hospitality ERP and operations platform that unifies hotel management, accounting, restaurants, retail, inventory, procurement, HR, payroll and guest services. Its Windows and local-first hotel workflow connects operational events to folios, payments, cost centres, stock costing and financial reporting, while a separate company platform manages accounts, licensing, billing, recovery, storage and data retention.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -112,10 +128,13 @@
       "keywords": [
         "C#",
         ".NET",
+        "WinForms",
+        "ASP.NET Core",
+        "Blazor",
         "Django",
         "Django REST Framework",
-        "MySQL",
-        "PostgreSQL"
+        "MySQL 8.4",
+        "PostgreSQL 18"
       ],
       "inLanguage": "en"
     },
@@ -142,7 +161,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/fashion/#project",
       "name": "Fashion Commerce",
-      "description": "A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.",
+      "description": "A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.",
       "contributor": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -151,8 +170,10 @@
       "keywords": [
         "Python",
         "Django REST Framework",
+        "MySQL",
         "Android",
         "Java",
+        "Firebase",
         "ReportLab"
       ],
       "codeRepository": [
@@ -165,8 +186,8 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/jwark/#project",
-      "name": "Jwark Home Services",
-      "description": "A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.",
+      "name": "Jwark Home Services Platform",
+      "description": "A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -207,7 +228,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/sanad/#project",
       "name": "Sanad",
-      "description": "An Arabic marketplace for lending and donating medical equipment in Yemen.",
+      "description": "A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -216,6 +237,11 @@
       "keywords": [
         "PHP",
         "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Google Maps",
+        "WhatsApp",
         "Arabic RTL"
       ],
       "codeRepository": [
@@ -246,7 +272,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/trading-lab/#project",
       "name": "Algorithmic Trading Lab",
-      "description": "A Django control panel and reinforcement learning experiments for testing trading strategies.",
+      "description": "A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -257,8 +283,11 @@
         "Django",
         "Pandas",
         "NumPy",
+        "TensorFlow/Keras",
         "PPO",
-        "CNN-LSTM"
+        "CNN-LSTM",
+        "Binance API",
+        "Technical analysis"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/drl-model",
@@ -320,7 +349,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/#project",
       "name": "Gravitas Core",
-      "description": "نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.",
+      "description": "منصة تحكم أصلية بلغة Python عبر MCP تحوّل وكلاء البرمجة عديمي الحالة إلى مسارات هندسية مستمرة وقابلة للتحقق، مع ذاكرة ومحرك طرفية ومتصفح وفهم للمشاريع وتسليم السياق بين النماذج.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -329,8 +358,10 @@
       "keywords": [
         "Python",
         "MCP",
+        "UV",
         "SQLite",
-        "Playwright"
+        "Playwright",
+        "State machines"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/Gravitas-Core"
@@ -341,7 +372,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/real-estate/#project",
       "name": "منصة العقارات الذكية",
-      "description": "نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.",
+      "description": "منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -349,12 +380,16 @@
       "image": "https://ahmed-coding.vercel.app/work/real-estate.webp",
       "keywords": [
         "Django",
+        "DRF",
         "FastAPI",
         "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
         "Elasticsearch",
         "Celery",
         "WebSockets",
-        "RAG"
+        "RAG",
+        "Docker"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/RealEstate-Project",
@@ -365,8 +400,8 @@
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/hotel-operations/#project",
-      "name": "نظام إدارة الفنادق",
-      "description": "G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.",
+      "name": "G4 — نظام ERP للفنادق والمطاعم والريتيل والمحاسبة",
+      "description": "G4 هو نظام ERP مؤسسي متكامل للضيافة والعمليات التجارية، يربط إدارة الفنادق والمحاسبة والمطاعم والريتيل والمخزون والمشتريات والموارد البشرية والرواتب وخدمات النزلاء. يربط تشغيل الفندق المحلي الفواتير والمدفوعات ومراكز التكلفة وتكاليف المخزون والتقارير المالية، مع منصة شركة مستقلة لإدارة العملاء والتراخيص والفوترة والاستعادة والتخزين والاحتفاظ بالبيانات.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -375,10 +410,13 @@
       "keywords": [
         "C#",
         ".NET",
+        "WinForms",
+        "ASP.NET Core",
+        "Blazor",
         "Django",
         "Django REST Framework",
-        "MySQL",
-        "PostgreSQL"
+        "MySQL 8.4",
+        "PostgreSQL 18"
       ],
       "inLanguage": "ar"
     },
@@ -405,7 +443,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/fashion/#project",
       "name": "منصة فاشن للتجارة الإلكترونية",
-      "description": "مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.",
+      "description": "منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.",
       "contributor": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -414,8 +452,10 @@
       "keywords": [
         "Python",
         "Django REST Framework",
+        "MySQL",
         "Android",
         "Java",
+        "Firebase",
         "ReportLab"
       ],
       "codeRepository": [
@@ -428,8 +468,8 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/jwark/#project",
-      "name": "جوارك للخدمات المنزلية",
-      "description": "منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.",
+      "name": "منصة جوارك للخدمات المنزلية",
+      "description": "منتج مخصّص للخدمات المنزلية منظّم في تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، مع مسارات جوال مدعومة بـFirebase ولوحة إدارة مبنية على Laravel.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -470,7 +510,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/sanad/#project",
       "name": "سَنَد",
-      "description": "منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.",
+      "description": "منصة عربية متجاوبة للصحة المجتمعية في اليمن، تنظّم إعارة وتبادل والتبرع بالأجهزة الطبية المستعملة مع التحقق الإنساني والمطابقة حسب الموقع.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -479,6 +519,11 @@
       "keywords": [
         "PHP",
         "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Google Maps",
+        "WhatsApp",
         "Arabic RTL"
       ],
       "codeRepository": [
@@ -509,7 +554,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/trading-lab/#project",
       "name": "مختبر التداول الخوارزمي",
-      "description": "لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.",
+      "description": "مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -520,8 +565,11 @@
         "Django",
         "Pandas",
         "NumPy",
+        "TensorFlow/Keras",
         "PPO",
-        "CNN-LSTM"
+        "CNN-LSTM",
+        "Binance API",
+        "Technical analysis"
       ],
       "codeRepository": [
         "https://github.com/ahmed-coding/drl-model",

@@ -2,9 +2,9 @@
 
 [Original page](https://ahmed-coding.vercel.app/)
 
-Senior Backend & AI Engineer
+Senior Backend, AI & Business Systems Engineer
 
-Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years building Python and Django backends, AI agents, business systems and mobile APIs.
+Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years designing backend platforms, ERP and business systems, AI agents, microservices and mobile APIs from requirements to production.
 
 ## Experience
 
@@ -12,13 +12,13 @@ Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years buildin
 
 Aug 2026 – Present
 
-I founded Hamzawi Soft in Sana’a to build custom software for businesses. I work with teams to map their processes, choose the architecture and deliver web, mobile and AI tools in Arabic and English.
+I founded Hamzawi Soft in Sana’a to design and build custom business software. I map operational processes, choose the architecture and lead delivery across ERP, web, mobile and AI products in Arabic and English.
 
 ### Independent · Backend & Trading Systems Developer
 
 Mar 2022 – Present
 
-I took five backend systems from requirements to production, serving over 10,000 users. My work included real estate search, ML price estimates and tools for testing trading strategies.
+I took backend platforms from requirements to production, including real-estate search and AI services, multi-service business workflows and research systems for testing trading strategies.
 
 ### NQ7 Group · Senior Django Developer & Team Lead
 
@@ -28,21 +28,21 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 
 ## Skills
 
-- Backend engineering: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets
-- Applied AI: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy
-- Data & infrastructure: PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD
+- Backend engineering: Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · ASP.NET Core · REST · WebSockets · MCP
+- Applied AI: AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · TensorFlow/Keras · Pandas · NumPy
+- Data & infrastructure: PostgreSQL · MySQL · SQLite · Redis · RabbitMQ · Celery · Elasticsearch · pgvector · Docker · Linux · CI/CD
 - Web & mobile: React · Next.js · TypeScript · JavaScript · Tailwind CSS · Flutter · Dart · Android · Java · Firebase · RTL · SEO
-- Security & quality: JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git
+- Security & quality: JWT · OAuth · RBAC · Tenant isolation · Audit trails · OpenAPI · pytest · Playwright · Vitest · Git
 - Technical leadership: Product discovery · Architecture · Team leadership · Code review · Technical documentation · Delivery planning
 
 ## Projects
 
 - [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
 - [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
-- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
+- [G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
 - [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
 - [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
-- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md)
+- [Jwark Home Services Platform](https://ahmed-coding.vercel.app/projects/jwark/index.md)
 - [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
 - [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
 - [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
@@ -54,15 +54,15 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 
 ### What can you build for my business?
 
-I design APIs and build web, desktop and mobile tools around your team’s daily work. For example, I connected hotel reception and housekeeping so both teams can track the same room from check-in to checkout.
+I design the architecture behind business products: ERP modules, financial workflows, APIs, web, desktop and mobile tools. In G4, hotel operations, POS, inventory, HR and accounting are designed as one connected system instead of isolated screens.
 
 ### Can an AI assistant work with our internal documents?
 
-Yes. I use retrieval-augmented generation (RAG) to find relevant passages before the model answers. In my Frappe workspace, each site has separate storage and access rules control which tools agents can use.
+Yes. I build governed AI workflows using RAG, embeddings, MCP tools and role-based access. My agent platforms separate tenants and tool permissions, preserve conversation state and add approvals, audit trails and recovery paths around sensitive actions.
 
 ### Can you join an existing development team?
 
-Yes. I’ve led a team of five backend developers and contributed to shared Django and Android repositories. On Fashion Commerce, I worked with the team on the APIs, shopping cart, checkout and PDF invoices.
+Yes. I can join an existing team as a backend engineer, technical lead or architecture owner. I’ve led five backend developers and contributed across Django APIs, Android clients, ERP services and AI platforms while keeping contracts, permissions and delivery boundaries clear.
 
 ### What should I include in a project brief?
 

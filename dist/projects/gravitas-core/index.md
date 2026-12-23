@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/gravitas-core/)
 
-A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.
+A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.
 
 Ahmed M. Hamzah · Public code
 
@@ -14,13 +14,13 @@ Switching models mid-task can cost an agent its working context. A new session n
 
 ## My approach
 
-I built a task ledger in SQLite that records each transition from planning to execution and verification. It keeps failed attempts alongside the current state.
+I implemented a SQLite-backed task ledger and deterministic lifecycle from planning through coding, execution, verification, retry and rollback, preserving failure memory and canonical state.
 
-I connected browser checks in Playwright to the same workflow. A handover package carries the goal, constraints and evidence into the next session.
+I connected terminal and Playwright browser engines with project-structure analysis and generated model-resume packages so another model or restarted editor can continue with the goal, constraints and evidence intact.
 
 ## Technologies
 
-Python · MCP · SQLite · Playwright
+Python · MCP · UV · SQLite · Playwright · State machines
 
 ## GitHub
 

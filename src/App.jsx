@@ -24,8 +24,8 @@ function Hero({ page: { base, ar, t } }) {
         <h1 id="name">{ar ? 'أحمد محب' : 'Ahmed M.'}{' '}<span>{ar ? 'حمزه' : 'Hamzah'}.</span></h1>
         <p className="role">{t(role)}</p>
         <p className="bio">
-          {ar ? <>مؤسس <a href="#experience">حمزاوي سوفت</a> في صنعاء. منذ أكثر من خمس سنوات أُطوّر أنظمة الأعمال وواجهات البرمجة باستخدام Python وDjango، وأبني وكلاء ذكاء اصطناعي.</>
-            : <>Founder of <a href="#experience">Hamzawi Soft</a> in Sana’a, Yemen. I have 5+ years of experience building business software, from Python and Django APIs to AI agents.</>}
+          {ar ? <>مؤسس <a href="#experience">حمزاوي سوفت</a> في صنعاء. منذ أكثر من خمس سنوات أصمّم منصات ERP وأنظمة الأعمال والخدمات المصغّرة، وأبني واجهات Python وDjango ووكلاء ذكاء اصطناعي.</>
+            : <>Founder of <a href="#experience">Hamzawi Soft</a> in Sana’a, Yemen. I have 5+ years designing ERP, business platforms and microservices, from Python and Django APIs to governed AI agents.</>}
         </p>
         <div className="cta">
           <a className="btn primary" href="#projects">{t(['View projects', 'استكشف أعمالي'])}<Icon name="down" size={18} /></a>

@@ -15,34 +15,34 @@ export const networks = [
 ]
 export const resume = 'Ahmed_Hamzah_Resume.pdf'
 export const name = ['Ahmed M. Hamzah', 'أحمد محب حمزه']
-export const role = ['Senior Backend & AI Engineer', 'مهندس أول للأنظمة الخلفية والذكاء الاصطناعي']
+export const role = ['Senior Backend, AI & Business Systems Engineer', 'مهندس أول للأنظمة الخلفية والذكاء الاصطناعي وأنظمة الأعمال']
 export const description = [
-  'Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years building Python and Django backends, AI agents, business systems and mobile APIs.',
-  'أحمد محب حمزه، مؤسس حمزاوي سوفت في صنعاء، اليمن. أكثر من خمس سنوات في تطوير البرمجيات، مع خبرة في بايثون وDjango ووكلاء الذكاء الاصطناعي وأنظمة الأعمال.',
+  'Ahmed Moheb Hamzah, founder of Hamzawi Soft in Sana’a, Yemen. 5+ years designing backend platforms, ERP and business systems, AI agents, microservices and mobile APIs from requirements to production.',
+  'أحمد محب حمزه، مؤسس حمزاوي سوفت في صنعاء، اليمن. أكثر من خمس سنوات في تصميم المنصات الخلفية وأنظمة ERP والأعمال ووكلاء الذكاء الاصطناعي والخدمات المصغّرة وواجهات الجوال من تحليل المتطلبات حتى التشغيل.',
 ]
 
 export const questions = [
   {
     question: ['What can you build for my business?', 'كيف يمكنك مساعدة شركتي برمجيًا؟'],
     answer: [
-      'I design APIs and build web, desktop and mobile tools around your team’s daily work. For example, I connected hotel reception and housekeeping so both teams can track the same room from check-in to checkout.',
-      'أصمّم واجهات برمجية وأطوّر تطبيقات للويب والكمبيوتر والجوال تناسب طريقة عمل فريقك. في نظام إدارة الفنادق مثلًا، ربطت الاستقبال والتدبير الفندقي ليتمكّن الفريقان من متابعة حالة الغرفة من وصول النزيل إلى مغادرته.',
+      'I design the architecture behind business products: ERP modules, financial workflows, APIs, web, desktop and mobile tools. In G4, hotel operations, POS, inventory, HR and accounting are designed as one connected system instead of isolated screens.',
+      'أصمّم المعمارية التي تقف خلف منتجات الأعمال: وحدات ERP، والمسارات المالية، وواجهات API، وتطبيقات الويب والكمبيوتر والجوال. في G4 صمّمت عمليات الفندق ونقاط البيع والمخزون والموارد البشرية والمحاسبة كنظام مترابط بدل شاشات منفصلة.',
     ],
     project: 'hotel-operations',
   },
   {
     question: ['Can an AI assistant work with our internal documents?', 'هل يمكن لمساعد ذكي الإجابة من مستنداتنا الداخلية؟'],
     answer: [
-      'Yes. I use retrieval-augmented generation (RAG) to find relevant passages before the model answers. In my Frappe workspace, each site has separate storage and access rules control which tools agents can use.',
-      'نعم. أستخدم تقنية التوليد المعزّز بالاسترجاع (RAG) للعثور على المقاطع ذات الصلة قبل توليد الإجابة. في منصة الوكلاء التي طوّرتها باستخدام Frappe، لكل موقع مساحة تخزين مستقلة، وتحدّد الصلاحيات الأدوات التي يُسمح للوكيل باستخدامها.',
+      'Yes. I build governed AI workflows using RAG, embeddings, MCP tools and role-based access. My agent platforms separate tenants and tool permissions, preserve conversation state and add approvals, audit trails and recovery paths around sensitive actions.',
+      'نعم. أبني مسارات ذكاء اصطناعي محكومة باستخدام RAG وEmbeddings وأدوات MCP والصلاحيات حسب الأدوار. تفصل منصات الوكلاء التي طوّرتها المستأجرين وصلاحيات الأدوات، وتحفظ حالة المحادثة، وتضيف الموافقات وسجلات التدقيق ومسارات الاستعادة للإجراءات الحساسة.',
     ],
     project: 'agent-workspace',
   },
   {
     question: ['Can you join an existing development team?', 'هل تعمل مع فرق تطوير لديها مشروع قائم؟'],
     answer: [
-      'Yes. I’ve led a team of five backend developers and contributed to shared Django and Android repositories. On Fashion Commerce, I worked with the team on the APIs, shopping cart, checkout and PDF invoices.',
-      'نعم. قدت فريقًا من خمسة مطوّرين للأنظمة الخلفية، وساهمت في مستودعات مشتركة لمشاريع Django وأندرويد. في منصة فاشن عملت مع الفريق على الواجهات البرمجية وسلة التسوق وإتمام الطلبات وفواتير PDF.',
+      'Yes. I can join an existing team as a backend engineer, technical lead or architecture owner. I’ve led five backend developers and contributed across Django APIs, Android clients, ERP services and AI platforms while keeping contracts, permissions and delivery boundaries clear.',
+      'نعم. أستطيع الانضمام إلى فريق قائم كمهندس أنظمة خلفية أو قائد تقني أو مسؤول معمارية. قدت خمسة مطورين للأنظمة الخلفية وساهمت في واجهات Django وتطبيقات Android وخدمات ERP ومنصات الذكاء الاصطناعي مع الحفاظ على وضوح العقود والصلاحيات وحدود التسليم.',
     ],
     project: 'fashion',
   },
@@ -61,8 +61,8 @@ export const experience = [
     title: ['Founder & Software Engineer', 'المؤسس ومهندس برمجيات'],
     period: ['Aug 2026 – Present', 'أغسطس ٢٠٢٦ – الآن'],
     detail: [
-      'I founded Hamzawi Soft in Sana’a to build custom software for businesses. I work with teams to map their processes, choose the architecture and deliver web, mobile and AI tools in Arabic and English.',
-      'أسست حمزاوي سوفت في صنعاء لتطوير برمجيات مخصّصة للشركات. أعمل مع الفرق على فهم إجراءاتها، واختيار معمارية النظام، وتطوير تطبيقات الويب والجوال وأدوات الذكاء الاصطناعي بالعربية والإنجليزية.',
+      'I founded Hamzawi Soft in Sana’a to design and build custom business software. I map operational processes, choose the architecture and lead delivery across ERP, web, mobile and AI products in Arabic and English.',
+      'أسست حمزاوي سوفت في صنعاء لتصميم وتطوير برمجيات أعمال مخصّصة. أحلل إجراءات التشغيل، وأختار المعمارية، وأقود تسليم منتجات ERP والويب والجوال والذكاء الاصطناعي بالعربية والإنجليزية.',
     ],
   },
   {
@@ -70,8 +70,8 @@ export const experience = [
     title: ['Backend & Trading Systems Developer', 'مطوّر أنظمة خلفية وأنظمة تداول'],
     period: ['Mar 2022 – Present', 'مارس ٢٠٢٢ – الآن'],
     detail: [
-      'I took five backend systems from requirements to production, serving over 10,000 users. My work included real estate search, ML price estimates and tools for testing trading strategies.',
-      'طوّرت خمسة أنظمة خلفية من تحليل المتطلبات حتى التشغيل تخدم أكثر من ١٠ آلاف مستخدم. شملت أعمالي البحث العقاري وتقدير الأسعار بالتعلّم الآلي وأدوات اختبار استراتيجيات التداول.',
+      'I took backend platforms from requirements to production, including real-estate search and AI services, multi-service business workflows and research systems for testing trading strategies.',
+      'طوّرت منصات خلفية من تحليل المتطلبات حتى التشغيل، شملت البحث العقاري وخدمات الذكاء الاصطناعي ومسارات الأعمال متعددة الخدمات وأنظمة بحثية لاختبار استراتيجيات التداول.',
     ],
   },
   {
@@ -88,15 +88,15 @@ export const experience = [
 export const skills = [
   {
     name: ['Backend engineering', 'الأنظمة الخلفية'], icon: 'code',
-    tools: 'Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · REST · WebSockets',
+    tools: 'Python · Django · DRF · FastAPI · PHP · Laravel · Frappe · C# · .NET · ASP.NET Core · REST · WebSockets · MCP',
   },
   {
     name: ['Applied AI', 'الذكاء الاصطناعي التطبيقي'], icon: 'spark',
-    tools: 'AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · Pandas · NumPy',
+    tools: 'AI agents · MCP · RAG · Embeddings · OCR · Speech-to-text · PPO · CNN-LSTM · TensorFlow/Keras · Pandas · NumPy',
   },
   {
     name: ['Data & infrastructure', 'البيانات والبنية التحتية'], icon: 'server',
-    tools: 'PostgreSQL · MySQL · SQLite · Redis · Celery · Elasticsearch · Docker · AWS · Linux · CI/CD',
+    tools: 'PostgreSQL · MySQL · SQLite · Redis · RabbitMQ · Celery · Elasticsearch · pgvector · Docker · Linux · CI/CD',
   },
   {
     name: ['Web & mobile', 'الويب والجوال'], icon: 'screen',
@@ -104,7 +104,7 @@ export const skills = [
   },
   {
     name: ['Security & quality', 'الأمان والجودة'], icon: 'shield',
-    tools: 'JWT · OAuth · RBAC · Tenant isolation · OpenAPI · pytest · Playwright · Vitest · Git',
+    tools: 'JWT · OAuth · RBAC · Tenant isolation · Audit trails · OpenAPI · pytest · Playwright · Vitest · Git',
   },
   {
     name: ['Technical leadership', 'القيادة التقنية'], icon: 'layers',

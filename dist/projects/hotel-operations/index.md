@@ -1,8 +1,8 @@
-# Hotel Operations Suite
+# G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform
 
 [Original page](https://ahmed-coding.vercel.app/projects/hotel-operations/)
 
-G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.
+G4 is an enterprise hospitality ERP and operations platform that unifies hotel management, accounting, restaurants, retail, inventory, procurement, HR, payroll and guest services. Its Windows and local-first hotel workflow connects operational events to folios, payments, cost centres, stock costing and financial reporting, while a separate company platform manages accounts, licensing, billing, recovery, storage and data retention.
 
 Ahmed M. Hamzah · Private work
 
@@ -10,17 +10,19 @@ GitHub activity: Nov 2026 – Dec 2026
 
 ## The challenge
 
-Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.
+Hospitality businesses usually split hotel operations, finance, POS, stock, payroll and guest services across disconnected tools. G4 brings those workflows together while preserving hotel-level data isolation, accounting traceability, local continuity and a separate company control plane for the full customer lifecycle.
 
 ## My approach
 
-I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.
+I designed the ERP around a financial core with ledger posting, period close, budgets, cash and bank, tax, payables and receivables, then connected it to reservations, reception, folios, night audit, housekeeping, maintenance, restaurant POS, kitchen workflows, retail tills, warehouses and inventory costing.
 
-I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.
+I modelled guest QR service sessions, local-first continuity and isolated storage boundaries so each installation can define its database, files, backups, key reference and retention policy independently without mixing one hotel’s data with another.
+
+I separated the company control plane into a Django and Django REST Framework platform for customer accounts, licensing, entitlements, billing, trials, support, releases, incidents, recovery, key custody, retention and customer exit.
 
 ## Technologies
 
-C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
+C# · .NET · WinForms · ASP.NET Core · Blazor · Django · Django REST Framework · MySQL 8.4 · PostgreSQL 18
 
 ## Contact
 

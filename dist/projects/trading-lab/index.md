@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/trading-lab/)
 
-A Django control panel and reinforcement learning experiments for testing trading strategies.
+A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.
 
 Ahmed M. Hamzah · Public code
 
@@ -16,11 +16,11 @@ Comparing strategies requires a repeatable simulation and a clear record of how 
 
 I built a Django dashboard for configuring strategies and monitoring bots, then developed backtests using historical market data.
 
-I experimented with a CNN-LSTM model and a PPO agent, using technical indicators and normalized inputs to compare simulated trading decisions.
+I experimented with CNN-LSTM policy inputs and a PPO actor-critic agent, using RSI, ATR, Chaikin Money Flow, differencing and normalization to compare simulated trading decisions.
 
 ## Technologies
 
-Python · Django · Pandas · NumPy · PPO · CNN-LSTM
+Python · Django · Pandas · NumPy · TensorFlow/Keras · PPO · CNN-LSTM · Binance API · Technical analysis
 
 ## GitHub
 

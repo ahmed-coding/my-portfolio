@@ -14,29 +14,29 @@ export const projects = [
   {
     slug: 'gravitas-core', category: 'ai', dates: ['2026-02'],
     name: ['Gravitas Core', 'Gravitas Core'],
-    stack: ['Python', 'MCP', 'SQLite', 'Playwright'],
+    stack: ['Python', 'MCP', 'UV', 'SQLite', 'Playwright', 'State machines'],
     repos: ['Gravitas-Core'],
     summary: [
-      'A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.',
-      'نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.',
+      'A Python-native MCP control plane that turns stateless coding agents into persistent, self-verifying engineering workflows with memory, terminal and browser engines, project intelligence and model handover.',
+      'منصة تحكم أصلية بلغة Python عبر MCP تحوّل وكلاء البرمجة عديمي الحالة إلى مسارات هندسية مستمرة وقابلة للتحقق، مع ذاكرة ومحرك طرفية ومتصفح وفهم للمشاريع وتسليم السياق بين النماذج.',
     ],
     problem: [
       'Switching models mid-task can cost an agent its working context. A new session needs to know what changed, which checks failed and what to try next.',
       'عند تبديل النموذج أثناء البرمجة قد يفقد الوكيل سياق العمل. تحتاج الجلسة الجديدة إلى معرفة ما تغيّر، وأي الاختبارات فشلت، وما الخطوة التالية.',
     ],
     work: [
-      ['I built a task ledger in SQLite that records each transition from planning to execution and verification. It keeps failed attempts alongside the current state.', 'بنيت سجلًا للمهام في SQLite يتتبّع الانتقال من التخطيط إلى التنفيذ والتحقّق، ويحفظ المحاولات الفاشلة مع حالة المهمة.'],
-      ['I connected browser checks in Playwright to the same workflow. A handover package carries the goal, constraints and evidence into the next session.', 'ربطت اختبارات المتصفح عبر Playwright بمسار العمل نفسه، وجمعت الهدف والقيود ونتائج الاختبارات في ملخص تستلمه الجلسة التالية.'],
+      ['I implemented a SQLite-backed task ledger and deterministic lifecycle from planning through coding, execution, verification, retry and rollback, preserving failure memory and canonical state.', 'بنيت سجل مهام مدعومًا بـSQLite ودورة حياة حتمية من التخطيط إلى البرمجة والتنفيذ والتحقق وإعادة المحاولة والاسترجاع، مع حفظ الذاكرة الخاصة بالأخطاء والحالة المرجعية.'],
+      ['I connected terminal and Playwright browser engines with project-structure analysis and generated model-resume packages so another model or restarted editor can continue with the goal, constraints and evidence intact.', 'ربطت محركات الطرفية والمتصفح عبر Playwright بتحليل بنية المشروع، وأنشأت حزم استئناف للنموذج تحفظ الهدف والقيود والأدلة عند تبديل النموذج أو إعادة تشغيل المحرر.'],
     ],
   },
   {
     slug: 'real-estate', category: 'ai', dates: ['2024-01', '2026-03'],
     name: ['AI Real Estate Platform', 'منصة العقارات الذكية'],
-    stack: ['Django', 'FastAPI', 'PostgreSQL', 'Elasticsearch', 'Celery', 'WebSockets', 'RAG'],
+    stack: ['Django', 'DRF', 'FastAPI', 'PostgreSQL', 'Redis', 'RabbitMQ', 'Elasticsearch', 'Celery', 'WebSockets', 'RAG', 'Docker'],
     repos: ['RealEstate-Project', 'RealEstate-Web'],
     summary: [
-      'A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.',
-      'نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.',
+      'A microservices-based real-estate platform with Django as the API gateway and FastAPI services for price prediction, recommendations, content generation, RAG assistance, Elasticsearch search and real-time communication.',
+      'منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.',
     ],
     problem: [
       'Real-estate products often combine fast catalog queries with slower AI, search and messaging workloads. Treating them as one process makes the platform harder to scale and maintain.',
@@ -44,24 +44,25 @@ export const projects = [
     ],
     work: [
       ['I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.', 'استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.'],
-      ['I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.', 'جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ومساعد مبني على RAG بحيث يمكن تطوير كل حمل بشكل مستقل.'],
+      ['I combined Elasticsearch search, WebSocket communication, Celery workers, Redis/RabbitMQ messaging and a RAG-based assistant behind a containerized service architecture.', 'جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ورسائل Redis/RabbitMQ ومساعد مبني على RAG ضمن معمارية خدمات قابلة للتشغيل بالحاويات.'],
     ],
   },
   {
     slug: 'hotel-operations', category: 'systems', dates: ['2026-11', '2026-12'],
-    name: ['Hotel Operations Suite', 'نظام إدارة الفنادق'],
-    stack: ['C#', '.NET', 'Django', 'Django REST Framework', 'MySQL', 'PostgreSQL'],
+    name: ['G4 Hospitality ERP — Finance, Hotel, Retail & Guest Operations Platform', 'G4 — نظام ERP للفنادق والمطاعم والريتيل والمحاسبة'],
+    stack: ['C#', '.NET', 'WinForms', 'ASP.NET Core', 'Blazor', 'Django', 'Django REST Framework', 'MySQL 8.4', 'PostgreSQL 18'],
     summary: [
-      'G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.',
-      'G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.',
+      'G4 is an enterprise hospitality ERP and operations platform that unifies hotel management, accounting, restaurants, retail, inventory, procurement, HR, payroll and guest services. Its Windows and local-first hotel workflow connects operational events to folios, payments, cost centres, stock costing and financial reporting, while a separate company platform manages accounts, licensing, billing, recovery, storage and data retention.',
+      'G4 هو نظام ERP مؤسسي متكامل للضيافة والعمليات التجارية، يربط إدارة الفنادق والمحاسبة والمطاعم والريتيل والمخزون والمشتريات والموارد البشرية والرواتب وخدمات النزلاء. يربط تشغيل الفندق المحلي الفواتير والمدفوعات ومراكز التكلفة وتكاليف المخزون والتقارير المالية، مع منصة شركة مستقلة لإدارة العملاء والتراخيص والفوترة والاستعادة والتخزين والاحتفاظ بالبيانات.',
     ],
     problem: [
-      'Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.',
-      'تحتاج فرق الفندق إلى مسار محلي واحد للحجوزات والوصول والمغادرة وجاهزية الغرف والتدبير الفندقي، بينما تحتاج الشركة المطوّرة إلى منصة مستقلة تفصل العملاء والعقود حسب المنشأة.',
+      'Hospitality businesses usually split hotel operations, finance, POS, stock, payroll and guest services across disconnected tools. G4 brings those workflows together while preserving hotel-level data isolation, accounting traceability, local continuity and a separate company control plane for the full customer lifecycle.',
+      'غالبًا ما توزّع منشآت الضيافة عمليات الفندق والمالية ونقاط البيع والمخزون والرواتب وخدمات النزلاء على أدوات منفصلة. يجمع G4 هذه المسارات مع الحفاظ على عزل بيانات كل فندق، والتتبع المحاسبي، والاستمرارية المحلية، ومنصة شركة مستقلة لدورة حياة العميل كاملة.',
     ],
     work: [
-      ['I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.', 'صمّمت وحدة Windows المكتبية حول الحجوزات والاستقبال والوصول والمغادرة وباقات النزلاء وجاهزية الغرف والتدبير الفندقي واستمرارية العمل محليًا.'],
-      ['I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.', 'فصلت منصة الشركة في خدمة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والدعم والإصدارات والاستعادة وسجل التدقيق المقيّد بالنطاق.'],
+      ['I designed the ERP around a financial core with ledger posting, period close, budgets, cash and bank, tax, payables and receivables, then connected it to reservations, reception, folios, night audit, housekeeping, maintenance, restaurant POS, kitchen workflows, retail tills, warehouses and inventory costing.', 'صمّمت النظام حول نواة مالية تشمل دفتر الأستاذ والترحيل وإغلاق الفترات والموازنات والخزينة والبنوك والضرائب والحسابات المدينة والدائنة، وربطتها بالحجوزات والاستقبال وملفات النزلاء والتدقيق الليلي والتدبير والصيانة ونقاط بيع المطاعم والمطبخ والريتيل والمستودعات وتكاليف المخزون.'],
+      ['I modelled guest QR service sessions, local-first continuity and isolated storage boundaries so each installation can define its database, files, backups, key reference and retention policy independently without mixing one hotel’s data with another.', 'صمّمت جلسات خدمات النزيل عبر QR والاستمرارية المحلية وحدود التخزين المعزولة، بحيث تحدد كل منشأة قاعدة بياناتها وملفاتها ونسخها الاحتياطية ومفتاحها وسياسة الاحتفاظ بها بشكل مستقل دون خلط بيانات فندق بآخر.'],
+      ['I separated the company control plane into a Django and Django REST Framework platform for customer accounts, licensing, entitlements, billing, trials, support, releases, incidents, recovery, key custody, retention and customer exit.', 'فصلت منصة التحكم الخاصة بالشركة في منصة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والتجارب والدعم والإصدارات والحوادث والاستعادة وحفظ المفاتيح والاحتفاظ بالبيانات وخروج العميل.'],
     ],
   },
   {
@@ -84,11 +85,11 @@ export const projects = [
   {
     slug: 'fashion', category: 'api', dates: ['2023-12', '2024-02'], collaboration: true,
     name: ['Fashion Commerce', 'منصة فاشن للتجارة الإلكترونية'],
-    stack: ['Python', 'Django REST Framework', 'Android', 'Java', 'ReportLab'],
+    stack: ['Python', 'Django REST Framework', 'MySQL', 'Android', 'Java', 'Firebase', 'ReportLab'],
     repos: ['Ahmed-M-SH/Fashion-APIs', 'Ahmed-M-SH/Fashion-V2', 'Ahmed-M-SH/Fashion'],
     summary: [
-      'A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.',
-      'مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.',
+      'A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.',
+      'منتج تجارة إلكترونية جماعي يجمع خادم Django REST وتطبيقات Android أصلية ووحدات ويب للتصفح والسلة وإتمام الطلبات والإشعارات وفواتير PDF.',
     ],
     problem: [
       'A shopper sees the same purchase as a cart, an order and an invoice. The Android app and the backend need to agree on products and promotions at every step.',
@@ -101,20 +102,20 @@ export const projects = [
   },
   {
     slug: 'jwark', category: 'web', dates: ['2026-02', '2026-04'],
-    name: ['Jwark Home Services', 'جوارك للخدمات المنزلية'],
+    name: ['Jwark Home Services Platform', 'منصة جوارك للخدمات المنزلية'],
     stack: ['Flutter', 'Dart', 'Firebase', 'Laravel'],
     repos: ['jwark-user-app', 'jwark-provider-app', 'jwark-admin-dashboard'],
     summary: [
-      'A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.',
-      'منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.',
+      'A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.',
+      'منتج مخصّص للخدمات المنزلية منظّم في تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، مع مسارات جوال مدعومة بـFirebase ولوحة إدارة مبنية على Laravel.',
     ],
     problem: [
       'A home-service booking has two operational sides: the customer requests a service and the provider manages delivery. The administration team needs a separate control surface.',
       'يمتلك حجز الخدمة المنزلية جانبين تشغيليين: يطلب العميل الخدمة ويدير مقدّمها التنفيذ، بينما يحتاج فريق الإدارة إلى لوحة تحكم مستقلة.',
     ],
     work: [
-      ['I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.', 'عملت على تطبيقي Flutter للعميل ومقدّم الخدمة، مع تمثيل طرفَي دورة الخدمة في تطبيقين منفصلين.'],
-      ['I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.', 'ربطت عمل المنتج على الجوال بمستودعات الإدارة المبنية على Laravel وPHP لإدارة تشغيل الخدمة.'],
+      ['I contributed to the customer and provider Flutter applications, keeping booking, service delivery and provider workflows separated into focused mobile clients.', 'ساهمت في تطبيقي Flutter للعميل ومقدّم الخدمة، مع فصل الحجوزات وتنفيذ الخدمة ومسارات مقدّمها داخل تطبيقات جوال متخصصة.'],
+      ['I connected the mobile workflows with the Laravel/PHP administration surface used to manage providers, services and the operational lifecycle.', 'ربطت مسارات الجوال بواجهة الإدارة المبنية على Laravel وPHP لإدارة مقدّمي الخدمة والخدمات ودورة التشغيل.'],
     ],
   },
   {
@@ -137,19 +138,19 @@ export const projects = [
   {
     slug: 'sanad', category: 'web', dates: ['2026-06'],
     name: ['Sanad', 'سَنَد'],
-    stack: ['PHP', 'MySQL', 'Arabic RTL'],
+    stack: ['PHP', 'MySQL', 'HTML5', 'CSS3', 'JavaScript', 'Google Maps', 'WhatsApp', 'Arabic RTL'],
     repos: ['sanad'],
     summary: [
-      'An Arabic marketplace for lending and donating medical equipment in Yemen.',
-      'منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.',
+      'A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.',
+      'منصة عربية متجاوبة للصحة المجتمعية في اليمن، تنظّم إعارة وتبادل والتبرع بالأجهزة الطبية المستعملة مع التحقق الإنساني والمطابقة حسب الموقع.',
     ],
     problem: [
       'A family may have a wheelchair it no longer needs while someone nearby is struggling to find one. Finding a suitable device and arranging a handover are separate tasks.',
       'قد تحتفظ أسرة بكرسي متحرك لم تعد تحتاج إليه، بينما تبحث عنه أسرة قريبة. العثور على الجهاز المناسب وتنظيم تسليمه يحتاجان إلى خطوتين مختلفتين.',
     ],
     work: [
-      ['I built a searchable catalog with location filters and device details so families can see what is available nearby.', 'بنيت دليلًا للأجهزة يتيح البحث حسب الموقع والاطلاع على التفاصيل لمعرفة ما هو متاح بالقرب من الأسرة.'],
-      ['I separated donor, beneficiary and administrator dashboards so an equipment listing and an incoming request can each be reviewed.', 'فصلت لوحات المتبرع والمستفيد والمشرف لتسهيل مراجعة إعلانات الأجهزة وطلبات الاستعارة كلٌّ على حدة.'],
+      ['I built a searchable medical-equipment marketplace with governorate/district filters, map coordinates, device condition, images and donation or temporary-loan modes.', 'بنيت سوقًا للأجهزة الطبية يتيح البحث والفلترة حسب المحافظة والمديرية، مع الإحداثيات والصور وحالة الجهاز وخياري التبرع أو الإعارة المؤقتة.'],
+      ['I separated donor, beneficiary and admin workflows, adding medical-document review, listing approval, protected file serving and WhatsApp/phone handoff after approval.', 'فصلت مسارات المتبرع والمستفيد والمشرف، وأضفت مراجعة التقارير الطبية واعتماد الإعلانات وحماية الملفات وتحويل التواصل إلى واتساب أو الهاتف بعد الموافقة.'],
     ],
   },
   {
@@ -172,11 +173,11 @@ export const projects = [
   {
     slug: 'trading-lab', category: 'ai', dates: ['2024-10', '2026-01'],
     name: ['Algorithmic Trading Lab', 'مختبر التداول الخوارزمي'],
-    stack: ['Python', 'Django', 'Pandas', 'NumPy', 'PPO', 'CNN-LSTM'],
+    stack: ['Python', 'Django', 'Pandas', 'NumPy', 'TensorFlow/Keras', 'PPO', 'CNN-LSTM', 'Binance API', 'Technical analysis'],
     repos: ['drl-model', 'bot-admin-dashbord', 'dqn-models'],
     summary: [
-      'A Django control panel and reinforcement learning experiments for testing trading strategies.',
-      'لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.',
+      'A research and control suite for cryptocurrency trading experiments, combining a Django bot dashboard with PPO reinforcement learning, CNN-LSTM sequence modelling, technical indicators, Binance simulation and backtesting.',
+      'مختبر ومنظومة تحكم لتجارب تداول العملات الرقمية، تجمع لوحة Django مع التعلّم المعزّز PPO ونمذجة CNN-LSTM ومؤشرات فنية ومحاكاة Binance واختبارات تاريخية.',
     ],
     problem: [
       'Comparing strategies requires a repeatable simulation and a clear record of how each run was configured.',
@@ -184,7 +185,7 @@ export const projects = [
     ],
     work: [
       ['I built a Django dashboard for configuring strategies and monitoring bots, then developed backtests using historical market data.', 'بنيت لوحة Django لضبط الاستراتيجيات ومراقبة الروبوتات، وطوّرت اختبارات تستند إلى بيانات السوق التاريخية.'],
-      ['I experimented with a CNN-LSTM model and a PPO agent, using technical indicators and normalized inputs to compare simulated trading decisions.', 'جرّبت نموذج CNN-LSTM ووكيل PPO مع مؤشرات فنية وبيانات مُطبّعة لمقارنة قرارات التداول في المحاكاة.'],
+      ['I experimented with CNN-LSTM policy inputs and a PPO actor-critic agent, using RSI, ATR, Chaikin Money Flow, differencing and normalization to compare simulated trading decisions.', 'جرّبت مدخلات CNN-LSTM ووكيل PPO من نوع actor-critic، باستخدام RSI وATR وChaikin Money Flow والاشتقاق والتطبيع لمقارنة قرارات التداول في المحاكاة.'],
     ],
   },
   {

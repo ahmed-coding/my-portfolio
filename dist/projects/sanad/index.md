@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/sanad/)
 
-An Arabic marketplace for lending and donating medical equipment in Yemen.
+A responsive Arabic community-health marketplace for lending, exchanging and donating used medical equipment in Yemen, with human verification and location-aware matching.
 
 Ahmed M. Hamzah · Public code
 
@@ -14,13 +14,13 @@ A family may have a wheelchair it no longer needs while someone nearby is strugg
 
 ## My approach
 
-I built a searchable catalog with location filters and device details so families can see what is available nearby.
+I built a searchable medical-equipment marketplace with governorate/district filters, map coordinates, device condition, images and donation or temporary-loan modes.
 
-I separated donor, beneficiary and administrator dashboards so an equipment listing and an incoming request can each be reviewed.
+I separated donor, beneficiary and admin workflows, adding medical-document review, listing approval, protected file serving and WhatsApp/phone handoff after approval.
 
 ## Technologies
 
-PHP · MySQL · Arabic RTL
+PHP · MySQL · HTML5 · CSS3 · JavaScript · Google Maps · WhatsApp · Arabic RTL
 
 ## GitHub
 

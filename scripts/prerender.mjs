@@ -27,7 +27,7 @@ function structuredData({ lang, project, path, t }) {
       founder: { '@id': `${site}#ahmed` },
     },
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'UAE International University' },
-    knowsAbout: ['Python', 'Django', 'FastAPI', 'AI agents', 'Machine learning', 'REST APIs', 'PostgreSQL', 'Frappe'],
+    knowsAbout: ['ERP systems', 'Business software', 'Python', 'Django', 'FastAPI', 'ASP.NET Core', 'C#', 'AI agents', 'MCP', 'RAG', 'Machine learning', 'Microservices', 'REST APIs', 'PostgreSQL', 'MySQL', 'Frappe', 'POS', 'Inventory systems'],
     knowsLanguage: ['ar', 'en'],
   }
   const entity = project ? {

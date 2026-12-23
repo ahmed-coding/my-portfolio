@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/fashion/)
 
-A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.
+A team e-commerce product spanning a Django REST backend, native Android storefronts and supporting web modules for product browsing, carts, checkout, notifications and PDF invoices.
 
 Ahmed M. Hamzah · Team contributor
 
@@ -20,7 +20,7 @@ The public code is split by responsibility: Fashion-APIs, Fashion-V2 and Fashion
 
 ## Technologies
 
-Python · Django REST Framework · Android · Java · ReportLab
+Python · Django REST Framework · MySQL · Android · Java · Firebase · ReportLab
 
 ## GitHub
 

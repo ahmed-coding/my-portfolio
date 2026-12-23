@@ -1,8 +1,8 @@
-# Jwark Home Services
+# Jwark Home Services Platform
 
 [Original page](https://ahmed-coding.vercel.app/projects/jwark/)
 
-A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.
+A customized home-services product organized as separate Flutter apps for customers and providers, with Firebase-backed mobile workflows and a Laravel administration surface.
 
 Ahmed M. Hamzah · Public code
 
@@ -14,9 +14,9 @@ A home-service booking has two operational sides: the customer requests a servic
 
 ## My approach
 
-I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.
+I contributed to the customer and provider Flutter applications, keeping booking, service delivery and provider workflows separated into focused mobile clients.
 
-I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.
+I connected the mobile workflows with the Laravel/PHP administration surface used to manage providers, services and the operational lifecycle.
 
 ## Technologies
 

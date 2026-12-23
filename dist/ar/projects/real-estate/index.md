@@ -2,7 +2,7 @@
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/real-estate/)
 
-نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.
+منصة عقارية مبنية على الخدمات المصغّرة، تستخدم Django كبوابة API وخدمات FastAPI لتوقع الأسعار والتوصيات وتوليد المحتوى ومساعد RAG والبحث عبر Elasticsearch والتواصل الفوري.
 
 أحمد محب حمزه · كود متاح
 
@@ -16,11 +16,11 @@
 
 استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.
 
-جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ومساعد مبني على RAG بحيث يمكن تطوير كل حمل بشكل مستقل.
+جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ورسائل Redis/RabbitMQ ومساعد مبني على RAG ضمن معمارية خدمات قابلة للتشغيل بالحاويات.
 
 ## التقنيات
 
-Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
+Django · DRF · FastAPI · PostgreSQL · Redis · RabbitMQ · Elasticsearch · Celery · WebSockets · RAG · Docker
 
 ## GitHub
 
