@@ -47,8 +47,8 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 - [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md)
 - [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md)
 - [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md)
-- [Arabic Business Assistant](https://ahmed-coding.vercel.app/projects/business-assistant/index.md)
-- [Customer Conversation API](https://ahmed-coding.vercel.app/projects/conversation-api/index.md)
+- [Hamzawi Pro — Arabic-first Multi-Agent Business Suite](https://ahmed-coding.vercel.app/projects/business-assistant/index.md)
+- [AI Marketing, Sales & Customer Intelligence Platform](https://ahmed-coding.vercel.app/projects/conversation-api/index.md)
 
 ## Working with me
 

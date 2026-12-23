@@ -19,8 +19,8 @@
 - [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md): An Arabic marketplace for lending and donating medical equipment in Yemen.
 - [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md): An Arabic operations portal for employee records, contract history and document renewals.
 - [Algorithmic Trading Lab](https://ahmed-coding.vercel.app/projects/trading-lab/index.md): A Django control panel and reinforcement learning experiments for testing trading strategies.
-- [Arabic Business Assistant](https://ahmed-coding.vercel.app/projects/business-assistant/index.md): A bilingual business assistant connecting document reading, chat and staff permissions.
-- [Customer Conversation API](https://ahmed-coding.vercel.app/projects/conversation-api/index.md): Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.
+- [Hamzawi Pro — Arabic-first Multi-Agent Business Suite](https://ahmed-coding.vercel.app/projects/business-assistant/index.md): An Arabic-first Frappe business suite with a supervised multi-persona AI engine for executive, finance, HR, operations, sales, procurement, developer and read-only secretary workflows. It combines LangGraph-style routing, MCP tools, provider failover, Telegram and bilingual briefing artifacts with role gates, approvals, audit trails and rollback safeguards.
+- [AI Marketing, Sales & Customer Intelligence Platform](https://ahmed-coding.vercel.app/projects/conversation-api/index.md): A multi-tenant SaaS foundation for AI marketing, sales, customer support, CRM, customer intelligence and revenue automation. Its Django API uses explicit workspace scoping and separates conversations, CRM, knowledge, campaigns, studio, billing, tenancy, audit and voice workflows instead of treating the product as a traditional chatbot.
 
 ## دراسات المشاريع
 
@@ -34,8 +34,8 @@
 - [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md): منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.
 - [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md): بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.
 - [مختبر التداول الخوارزمي](https://ahmed-coding.vercel.app/ar/projects/trading-lab/index.md): لوحة تحكم وتجارب في التعلّم المعزّز لاختبار استراتيجيات التداول.
-- [مساعد الأعمال العربي](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md): مساعد أعمال ثنائي اللغة يربط قراءة المستندات والمحادثات بصلاحيات الموظفين.
-- [واجهة محادثات العملاء](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md): واجهات Django متعددة المستأجرين لمحادثات العملاء والرسائل الصوتية والمساعدة الذكية.
+- [حمزاوي برو — منظومة أعمال عربية متعددة الوكلاء](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md): منظومة أعمال عربية أولًا مبنية على Frappe، تضم محرك ذكاء متعدد الشخصيات للأدوار التنفيذية والمالية والموارد البشرية والعمليات والمبيعات والمشتريات والمطوّر والسكرتير للقراءة فقط. تجمع توجيهًا على نمط LangGraph وأدوات MCP وتبديلًا بين مزوّدي النماذج وTelegram وتقارير عربية ثنائية اللغة، مع بوابات أدوار وموافقات وتدقيق وضوابط استعادة.
+- [منصة التسويق والمبيعات وذكاء العملاء بالذكاء الاصطناعي](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md): أساس SaaS متعدد المستأجرين للتسويق والمبيعات والدعم وCRM وذكاء العملاء وأتمتة الإيرادات بالذكاء الاصطناعي. تستخدم واجهة Django نطاق workspace صريحًا، وتفصل المحادثات وCRM والمعرفة والحملات والاستوديو والفوترة والمستأجرين والتدقيق والصوت، بدل اختزال المنتج في chatbot تقليدي.
 
 ## Optional
 

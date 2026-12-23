@@ -270,8 +270,8 @@
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/business-assistant/#project",
-      "name": "Arabic Business Assistant",
-      "description": "A bilingual business assistant connecting document reading, chat and staff permissions.",
+      "name": "Hamzawi Pro — Arabic-first Multi-Agent Business Suite",
+      "description": "An Arabic-first Frappe business suite with a supervised multi-persona AI engine for executive, finance, HR, operations, sales, procurement, developer and read-only secretary workflows. It combines LangGraph-style routing, MCP tools, provider failover, Telegram and bilingual briefing artifacts with role gates, approvals, audit trails and rollback safeguards.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -279,28 +279,40 @@
       "image": "https://ahmed-coding.vercel.app/work/business-assistant.webp",
       "keywords": [
         "Frappe",
+        "Bench",
         "Python",
-        "OCR",
+        "LangGraph",
+        "MCP",
+        "OpenAI-compatible providers",
         "Telegram",
-        "MCP"
+        "OCR / vision",
+        "Voice",
+        "RBAC",
+        "Audit & rollback"
       ],
       "inLanguage": "en"
     },
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/conversation-api/#project",
-      "name": "Customer Conversation API",
-      "description": "Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.",
+      "name": "AI Marketing, Sales & Customer Intelligence Platform",
+      "description": "A multi-tenant SaaS foundation for AI marketing, sales, customer support, CRM, customer intelligence and revenue automation. Its Django API uses explicit workspace scoping and separates conversations, CRM, knowledge, campaigns, studio, billing, tenancy, audit and voice workflows instead of treating the product as a traditional chatbot.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
       "url": "https://ahmed-coding.vercel.app/projects/conversation-api/",
       "image": "https://ahmed-coding.vercel.app/work/conversation-api.webp",
       "keywords": [
+        "Python",
         "Django",
         "Django REST Framework",
-        "Speech-to-text",
-        "pytest"
+        "PostgreSQL",
+        "Celery",
+        "Redis",
+        "RAG",
+        "Multi-tenant SaaS",
+        "CRM",
+        "Multimodal AI"
       ],
       "inLanguage": "en"
     },
@@ -521,8 +533,8 @@
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/business-assistant/#project",
-      "name": "مساعد الأعمال العربي",
-      "description": "مساعد أعمال ثنائي اللغة يربط قراءة المستندات والمحادثات بصلاحيات الموظفين.",
+      "name": "حمزاوي برو — منظومة أعمال عربية متعددة الوكلاء",
+      "description": "منظومة أعمال عربية أولًا مبنية على Frappe، تضم محرك ذكاء متعدد الشخصيات للأدوار التنفيذية والمالية والموارد البشرية والعمليات والمبيعات والمشتريات والمطوّر والسكرتير للقراءة فقط. تجمع توجيهًا على نمط LangGraph وأدوات MCP وتبديلًا بين مزوّدي النماذج وTelegram وتقارير عربية ثنائية اللغة، مع بوابات أدوار وموافقات وتدقيق وضوابط استعادة.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -530,28 +542,40 @@
       "image": "https://ahmed-coding.vercel.app/work/business-assistant.webp",
       "keywords": [
         "Frappe",
+        "Bench",
         "Python",
-        "OCR",
+        "LangGraph",
+        "MCP",
+        "OpenAI-compatible providers",
         "Telegram",
-        "MCP"
+        "OCR / vision",
+        "Voice",
+        "RBAC",
+        "Audit & rollback"
       ],
       "inLanguage": "ar"
     },
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/conversation-api/#project",
-      "name": "واجهة محادثات العملاء",
-      "description": "واجهات Django متعددة المستأجرين لمحادثات العملاء والرسائل الصوتية والمساعدة الذكية.",
+      "name": "منصة التسويق والمبيعات وذكاء العملاء بالذكاء الاصطناعي",
+      "description": "أساس SaaS متعدد المستأجرين للتسويق والمبيعات والدعم وCRM وذكاء العملاء وأتمتة الإيرادات بالذكاء الاصطناعي. تستخدم واجهة Django نطاق workspace صريحًا، وتفصل المحادثات وCRM والمعرفة والحملات والاستوديو والفوترة والمستأجرين والتدقيق والصوت، بدل اختزال المنتج في chatbot تقليدي.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
       "url": "https://ahmed-coding.vercel.app/ar/projects/conversation-api/",
       "image": "https://ahmed-coding.vercel.app/work/conversation-api.webp",
       "keywords": [
+        "Python",
         "Django",
         "Django REST Framework",
-        "Speech-to-text",
-        "pytest"
+        "PostgreSQL",
+        "Celery",
+        "Redis",
+        "RAG",
+        "Multi-tenant SaaS",
+        "CRM",
+        "Multimodal AI"
       ],
       "inLanguage": "ar"
     }

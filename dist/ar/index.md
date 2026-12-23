@@ -47,8 +47,8 @@
 - [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md)
 - [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md)
 - [مختبر التداول الخوارزمي](https://ahmed-coding.vercel.app/ar/projects/trading-lab/index.md)
-- [مساعد الأعمال العربي](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md)
-- [واجهة محادثات العملاء](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md)
+- [حمزاوي برو — منظومة أعمال عربية متعددة الوكلاء](https://ahmed-coding.vercel.app/ar/projects/business-assistant/index.md)
+- [منصة التسويق والمبيعات وذكاء العملاء بالذكاء الاصطناعي](https://ahmed-coding.vercel.app/ar/projects/conversation-api/index.md)
 
 ## العمل معي
 

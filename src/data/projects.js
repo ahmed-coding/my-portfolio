@@ -189,36 +189,36 @@ export const projects = [
   },
   {
     slug: 'business-assistant', category: 'systems', dates: ['2026-09', '2026-10'],
-    name: ['Arabic Business Assistant', 'مساعد الأعمال العربي'],
-    stack: ['Frappe', 'Python', 'OCR', 'Telegram', 'MCP'],
+    name: ['Hamzawi Pro — Arabic-first Multi-Agent Business Suite', 'حمزاوي برو — منظومة أعمال عربية متعددة الوكلاء'],
+    stack: ['Frappe', 'Bench', 'Python', 'LangGraph', 'MCP', 'OpenAI-compatible providers', 'Telegram', 'OCR / vision', 'Voice', 'RBAC', 'Audit & rollback'],
     summary: [
-      'A bilingual business assistant connecting document reading, chat and staff permissions.',
-      'مساعد أعمال ثنائي اللغة يربط قراءة المستندات والمحادثات بصلاحيات الموظفين.',
+      'An Arabic-first Frappe business suite with a supervised multi-persona AI engine for executive, finance, HR, operations, sales, procurement, developer and read-only secretary workflows. It combines LangGraph-style routing, MCP tools, provider failover, Telegram and bilingual briefing artifacts with role gates, approvals, audit trails and rollback safeguards.',
+      'منظومة أعمال عربية أولًا مبنية على Frappe، تضم محرك ذكاء متعدد الشخصيات للأدوار التنفيذية والمالية والموارد البشرية والعمليات والمبيعات والمشتريات والمطوّر والسكرتير للقراءة فقط. تجمع توجيهًا على نمط LangGraph وأدوات MCP وتبديلًا بين مزوّدي النماذج وTelegram وتقارير عربية ثنائية اللغة، مع بوابات أدوار وموافقات وتدقيق وضوابط استعادة.',
     ],
     problem: [
-      'Staff need a way to ask about business records from chat while keeping the access rules they already have in the main application.',
-      'يحتاج الموظفون إلى الاستعلام عن سجلات العمل من المحادثة مع الحفاظ على صلاحياتهم المعتمدة في التطبيق الرئيسي.',
+      'Business assistants become risky when every user shares one unrestricted agent. Sensitive actions need persona-specific tools, explicit approvals, durable conversation state and a recovery path when a provider or operation fails.',
+      'يصبح مساعد الأعمال خطرًا عندما يستخدم الجميع وكيلًا واحدًا بلا قيود. تحتاج الإجراءات الحساسة إلى أدوات خاصة بكل شخصية، وموافقات صريحة، وحالة محادثة محفوظة، ومسار استعادة عند تعطل المزوّد أو فشل العملية.',
     ],
     work: [
-      ['I worked on an Arabic-first Frappe application with a chat interface, document text recognition and a Telegram integration.', 'طوّرت وظائف في تطبيق Frappe يضع العربية أولًا، تشمل واجهة محادثة وقراءة النصوص من المستندات والتكامل مع Telegram.'],
-      ['I added tests for bilingual conversations, role-specific access and the approval path for proposed actions.', 'أضفت اختبارات للمحادثة باللغتين وصلاحيات الأدوار ومسار الموافقة على الإجراءات المقترحة.'],
+      ['I shaped the AI core around eight governed personas, a supervisor router and tool-node whitelists. MCP exposes the same read, draft and developer-safe operations as the native path, so RBAC, persona permissions and audit behavior remain consistent.', 'بنيت نواة الذكاء حول ثماني شخصيات محكومة، وموجّه supervisor وقوائم سماح للأدوات. وتعرض MCP العمليات نفسها لمسارات القراءة والمسودات وبيئة المطوّر الآمنة، بحيث تبقى RBAC والصلاحيات والتدقيق متسقة مع المسار الأصلي.'],
+      ['I added provider verification and ordered failover, 30-day thread checkpoints, prompt-injection refusal, attachment guidance, Telegram identity binding and deduplication, voice transcription with partial-result preservation, approval cards, restore controls and Arabic/XLSX/PDF briefing outputs.', 'أضفت التحقق من مزوّدي النماذج والتبديل المرتّب بينهم، ونقاط حفظ للمحادثات مع تقليمها، ورفض حقن التعليمات، وتوجيه المرفقات غير المدعومة، وربط هوية Telegram ومنع التكرار، وتفريغ الصوت مع حفظ النتيجة الجزئية، وبطاقات الموافقة وضوابط الاستعادة ومخرجات إحاطات عربية بصيغ XLSX وPDF.'],
     ],
   },
   {
     slug: 'conversation-api', category: 'api', dates: ['2026-08', '2026-11'],
-    name: ['Customer Conversation API', 'واجهة محادثات العملاء'],
-    stack: ['Django', 'Django REST Framework', 'Speech-to-text', 'pytest'],
+    name: ['AI Marketing, Sales & Customer Intelligence Platform', 'منصة التسويق والمبيعات وذكاء العملاء بالذكاء الاصطناعي'],
+    stack: ['Python', 'Django', 'Django REST Framework', 'PostgreSQL', 'Celery', 'Redis', 'RAG', 'Multi-tenant SaaS', 'CRM', 'Multimodal AI'],
     summary: [
-      'Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.',
-      'واجهات Django متعددة المستأجرين لمحادثات العملاء والرسائل الصوتية والمساعدة الذكية.',
+      'A multi-tenant SaaS foundation for AI marketing, sales, customer support, CRM, customer intelligence and revenue automation. Its Django API uses explicit workspace scoping and separates conversations, CRM, knowledge, campaigns, studio, billing, tenancy, audit and voice workflows instead of treating the product as a traditional chatbot.',
+      'أساس SaaS متعدد المستأجرين للتسويق والمبيعات والدعم وCRM وذكاء العملاء وأتمتة الإيرادات بالذكاء الاصطناعي. تستخدم واجهة Django نطاق workspace صريحًا، وتفصل المحادثات وCRM والمعرفة والحملات والاستوديو والفوترة والمستأجرين والتدقيق والصوت، بدل اختزال المنتج في chatbot تقليدي.',
     ],
     problem: [
-      'A voice note may arrive more than once when a client retries. A sales or support team needs a single conversation history even if connections are unreliable.',
-      'قد تُرسل الملاحظة الصوتية أكثر من مرة عند إعادة المحاولة. يحتاج فريق المبيعات والدعم إلى سجل محادثة واحد حتى مع ضعف الاتصال.',
+      'Companies need AI that can understand customer and company context, move a conversation from intent to qualification and purchase, and still obey tenant boundaries, CRM rules, campaign lifecycles, billing state and human-handoff decisions.',
+      'تحتاج الشركات إلى ذكاء يفهم سياق العميل والشركة وينقل المحادثة من اكتشاف النية إلى التأهيل والشراء، مع الالتزام بعزل المستأجرين وقواعد CRM ودورة الحملات وحالة الفوترة وقرارات التحويل للبشر.',
     ],
     work: [
-      ['I worked on a modular Django backend separating tenant settings, CRM, conversations and voice processing.', 'عملت على نظام Django مقسّم إلى وحدات منفصلة لإعدادات الشركات وإدارة علاقات العملاء والمحادثات ومعالجة الصوت.'],
-      ['I added speech-to-text workflows, duplicate request handling and validation for clients fetching new messages since their last update.', 'أضفت تحويل الصوت إلى نص ومعالجة الطلبات المكررة والتحقق من طلبات جلب الرسائل الجديدة منذ آخر تحديث.'],
+      ['I organized the backend into real domain apps for tenancy, conversations, CRM, knowledge, campaigns, studio, billing, audit, assistance and voice. Workspace scope is explicit through X-Workspace-ID and fails closed when the tenant context is missing.', 'نظّمت الخادم في تطبيقات نطاق حقيقية للمستأجرين والمحادثات وCRM والمعرفة والحملات والاستوديو والفوترة والتدقيق والمساعدة والصوت. ويُمرّر نطاق workspace صراحة عبر X-Workspace-ID، ويفشل النظام مغلقًا عند غياب سياق المستأجر.'],
+      ['I modeled append-only messages with idempotency, optimistic conversation versions and AI/human state transitions; CRM proposals require operator acceptance, while campaign, studio, billing and voice flows expose lifecycle, quarantine, approval, retry and audit controls.', 'صمّمت الرسائل كوقائع append-only مع idempotency وإصدارات متفائلة للمحادثة وانتقالات واضحة بين AI والبشر؛ ولا تتحول مقترحات CRM إلى leads إلا بعد قبول المشغّل، بينما تعرض مسارات الحملات والاستوديو والفوترة والصوت ضوابط دورة حياة وحجر وموافقة وإعادة محاولة وتدقيق.'],
     ],
   },
 ]

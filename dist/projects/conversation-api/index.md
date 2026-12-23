@@ -1,8 +1,8 @@
-# Customer Conversation API
+# AI Marketing, Sales & Customer Intelligence Platform
 
 [Original page](https://ahmed-coding.vercel.app/projects/conversation-api/)
 
-Multi-tenant Django APIs for CRM conversations, voice messages and AI assistance.
+A multi-tenant SaaS foundation for AI marketing, sales, customer support, CRM, customer intelligence and revenue automation. Its Django API uses explicit workspace scoping and separates conversations, CRM, knowledge, campaigns, studio, billing, tenancy, audit and voice workflows instead of treating the product as a traditional chatbot.
 
 Ahmed M. Hamzah · Private work
 
@@ -10,17 +10,17 @@ GitHub activity: Aug 2026 – Nov 2026
 
 ## The challenge
 
-A voice note may arrive more than once when a client retries. A sales or support team needs a single conversation history even if connections are unreliable.
+Companies need AI that can understand customer and company context, move a conversation from intent to qualification and purchase, and still obey tenant boundaries, CRM rules, campaign lifecycles, billing state and human-handoff decisions.
 
 ## My approach
 
-I worked on a modular Django backend separating tenant settings, CRM, conversations and voice processing.
+I organized the backend into real domain apps for tenancy, conversations, CRM, knowledge, campaigns, studio, billing, audit, assistance and voice. Workspace scope is explicit through X-Workspace-ID and fails closed when the tenant context is missing.
 
-I added speech-to-text workflows, duplicate request handling and validation for clients fetching new messages since their last update.
+I modeled append-only messages with idempotency, optimistic conversation versions and AI/human state transitions; CRM proposals require operator acceptance, while campaign, studio, billing and voice flows expose lifecycle, quarantine, approval, retry and audit controls.
 
 ## Technologies
 
-Django · Django REST Framework · Speech-to-text · pytest
+Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · RAG · Multi-tenant SaaS · CRM · Multimodal AI
 
 ## Contact
 
