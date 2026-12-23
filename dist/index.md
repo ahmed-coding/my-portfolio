@@ -40,7 +40,7 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 - [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
 - [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
 - [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
-- [Multi-Agent Workspace](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
+- [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
 - [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
 - [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md)
 - [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)

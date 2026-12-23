@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/real-estate/)
 
-Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.
+A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.
 
 Ahmed M. Hamzah · Public code
 
@@ -10,13 +10,13 @@ GitHub activity: Jan 2024 – Mar 2026
 
 ## The challenge
 
-A buyer needs fast search results while a seller may be generating a description or estimating a price. Putting every request through the same process makes lightweight interactions wait for slower ones.
+Real-estate products often combine fast catalog queries with slower AI, search and messaging workloads. Treating them as one process makes the platform harder to scale and maintain.
 
 ## My approach
 
 I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.
 
-I combined Elasticsearch filters with a retrieval-based assistant so people can explore the catalog with structured criteria or a question in their own words.
+I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.
 
 ## Technologies
 

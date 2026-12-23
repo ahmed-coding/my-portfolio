@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/gravitas-core/)
 
-A Python MCP server that lets coding agents pick up unfinished work after a restart.
+A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.
 
 Ahmed M. Hamzah · Public code
 

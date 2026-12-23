@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/jwark/)
 
-Arabic localization and booking flows across customer and provider apps for home services.
+A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.
 
 Ahmed M. Hamzah · Public code
 
@@ -10,13 +10,13 @@ GitHub activity: Feb 2026 – Apr 2026
 
 ## The challenge
 
-A booking involves two people looking at the same appointment from different sides. Both apps need consistent language and phone sign-in that fits the local market.
+A home-service booking has two operational sides: the customer requests a service and the provider manages delivery. The administration team needs a separate control surface.
 
 ## My approach
 
-I adapted an existing Flutter booking solution, revising onboarding, phone verification and Arabic wording in both mobile apps.
+I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.
 
-I worked across the provider profile, customer journey and Laravel administration panel to align the service configuration.
+I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.
 
 ## Technologies
 

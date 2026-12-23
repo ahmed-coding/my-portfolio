@@ -17,8 +17,8 @@ export const projects = [
     stack: ['Python', 'MCP', 'SQLite', 'Playwright'],
     repos: ['Gravitas-Core'],
     summary: [
-      'A Python MCP server that lets coding agents pick up unfinished work after a restart.',
-      'خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.',
+      'A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.',
+      'نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.',
     ],
     problem: [
       'Switching models mid-task can cost an agent its working context. A new session needs to know what changed, which checks failed and what to try next.',
@@ -35,50 +35,50 @@ export const projects = [
     stack: ['Django', 'FastAPI', 'PostgreSQL', 'Elasticsearch', 'Celery', 'WebSockets', 'RAG'],
     repos: ['RealEstate-Project', 'RealEstate-Web'],
     summary: [
-      'Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.',
-      'بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.',
+      'A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.',
+      'نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.',
     ],
     problem: [
-      'A buyer needs fast search results while a seller may be generating a description or estimating a price. Putting every request through the same process makes lightweight interactions wait for slower ones.',
-      'يحتاج المشتري إلى نتائج بحث سريعة في الوقت الذي يطلب فيه البائع تقدير السعر أو توليد وصف للعقار. جمع هذه الطلبات في مسار واحد يبطئ التفاعلات البسيطة.',
+      'Real-estate products often combine fast catalog queries with slower AI, search and messaging workloads. Treating them as one process makes the platform harder to scale and maintain.',
+      'تجمع منصات العقارات بين استعلامات الكتالوج السريعة وأحمال الذكاء الاصطناعي والبحث والمراسلة الأبطأ. التعامل معها كعملية واحدة يجعل التوسع والصيانة أصعب.',
     ],
     work: [
       ['I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.', 'استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.'],
-      ['I combined Elasticsearch filters with a retrieval-based assistant so people can explore the catalog with structured criteria or a question in their own words.', 'جمعت بين مرشحات Elasticsearch ومساعد يسترجع معلومات العقارات ليتمكن المستخدم من تحديد شروط البحث أو طرح سؤال بلغته.'],
+      ['I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.', 'جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ومساعد مبني على RAG بحيث يمكن تطوير كل حمل بشكل مستقل.'],
     ],
   },
   {
     slug: 'hotel-operations', category: 'systems', dates: ['2026-11', '2026-12'],
     name: ['Hotel Operations Suite', 'نظام إدارة الفنادق'],
-    stack: ['C#', '.NET', 'Django', 'Django REST Framework'],
+    stack: ['C#', '.NET', 'Django', 'Django REST Framework', 'MySQL', 'PostgreSQL'],
     summary: [
-      'A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.',
-      'تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.',
+      'G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.',
+      'G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.',
     ],
     problem: [
-      'Reception and housekeeping need a shared view of room readiness. The company operating the software also needs to manage subscriptions across properties while keeping each hotel’s records separate.',
-      'يحتاج الاستقبال والتدبير الفندقي إلى معرفة جاهزية الغرف لحظة بلحظة، وتحتاج الشركة المشغّلة إلى إدارة الاشتراكات مع فصل سجلات كل فندق.',
+      'Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.',
+      'تحتاج فرق الفندق إلى مسار محلي واحد للحجوزات والوصول والمغادرة وجاهزية الغرف والتدبير الفندقي، بينما تحتاج الشركة المطوّرة إلى منصة مستقلة تفصل العملاء والعقود حسب المنشأة.',
     ],
     work: [
-      ['I worked on a Windows application in C# and .NET that connects reservations, arrivals, room status and checkout in one hotel-local workflow.', 'طوّرت ضمن تطبيق Windows باستخدام C# و.NET مسارًا يربط الحجوزات والوصول وحالة الغرفة والمغادرة على مستوى الفندق.'],
-      ['I separated licensing, billing and support into a Django platform with a versioned REST API and audit records scoped to each property.', 'فصلت التراخيص والفوترة والدعم في منصة Django بواجهة REST ذات إصدارات وسجل تدقيق خاص بكل منشأة.'],
+      ['I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.', 'صمّمت وحدة Windows المكتبية حول الحجوزات والاستقبال والوصول والمغادرة وباقات النزلاء وجاهزية الغرف والتدبير الفندقي واستمرارية العمل محليًا.'],
+      ['I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.', 'فصلت منصة الشركة في خدمة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والدعم والإصدارات والاستعادة وسجل التدقيق المقيّد بالنطاق.'],
     ],
   },
   {
     slug: 'agent-workspace', category: 'ai', dates: ['2026-10', '2026-11'],
-    name: ['Multi-Agent Workspace', 'منصة الوكلاء الذكيين'],
-    stack: ['Python', 'Frappe', 'React', 'TypeScript', 'Embeddings'],
+    name: ['Sovereign MAS Agent Suite', 'منظومة وكلاء MAS السياديين'],
+    stack: ['Python', 'Frappe', 'Bench', 'MCP', 'Security scanning'],
     summary: [
-      'A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.',
-      'مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.',
+      'A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.',
+      'منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.',
     ],
     problem: [
-      'An agent answering a question needs the right documents and a controlled set of tools. With several teams sharing infrastructure, both have to respect the boundaries of each workspace.',
-      'يحتاج الوكيل إلى وثائق محددة وأدوات مسموح بها للإجابة عن الأسئلة. وعندما تشترك فرق عدة في البنية التحتية يجب أن تحترم كل عملية حدود مساحة العمل.',
+      'A multi-agent system needs clear boundaries between roles, governed tools and evidence that can be checked before changes move forward.',
+      'يحتاج نظام الوكلاء المتعددين إلى حدود واضحة بين الأدوار وأدوات محكومة وأدلة يمكن التحقق منها قبل تمرير التغييرات.',
     ],
     work: [
-      ['I split the runtime, knowledge store and tool registry into Frappe apps. Document ingestion handles chunking, embeddings and separate storage for each site.', 'فصلت التشغيل ومخزن المعرفة وسجل الأدوات في تطبيقات Frappe. تشمل معالجة الوثائق تقسيم النصوص وتوليد التضمينات وتخزين بيانات كل موقع على حدة.'],
-      ['I connected a bilingual React interface to document ingestion and added task evaluations, access rules and data retention checks.', 'ربطت واجهة React ثنائية اللغة بإدخال المستندات، وأضفت تقييمات للمهام وقواعد للصلاحيات والتحقق من فترات الاحتفاظ بالبيانات.'],
+      ['I organized the suite as installable Frappe apps on the version-16 branch, separating agent responsibilities instead of presenting them as one undifferentiated codebase.', 'نظّمت المنظومة كتطبيقات Frappe قابلة للتثبيت على فرع version-16، مع فصل مسؤوليات الوكلاء بدل عرضها كقاعدة كود واحدة غير مميّزة.'],
+      ['The security app exposes a governed artefact scan with severity buckets, safe/unsafe gate logic, hashing and a weekly full-scan workflow.', 'يقدّم تطبيق الأمان فحصًا محكومًا للملفات مع تصنيف للخطورة ومنطق قرار آمن/غير آمن وبصمة تجزئة ومسار فحص أسبوعي شامل.'],
     ],
   },
   {
@@ -87,16 +87,16 @@ export const projects = [
     stack: ['Python', 'Django REST Framework', 'Android', 'Java', 'ReportLab'],
     repos: ['Ahmed-M-SH/Fashion-APIs', 'Ahmed-M-SH/Fashion-V2', 'Ahmed-M-SH/Fashion'],
     summary: [
-      'A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.',
-      'مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.',
+      'A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.',
+      'مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.',
     ],
     problem: [
       'A shopper sees the same purchase as a cart, an order and an invoice. The Android app and the backend need to agree on products and promotions at every step.',
       'تظهر عملية الشراء للعميل كسلة ثم طلب ثم فاتورة. يحتاج تطبيق أندرويد والخادم إلى عرض بيانات متسقة للمنتجات والعروض في كل مرحلة.',
     ],
     work: [
-      ['I contributed to the team’s Django REST APIs for products, carts, favorites, promotions and orders, and added PDF invoice export.', 'ساهمت مع الفريق في تطوير واجهات Django REST للمنتجات والسلة والمفضّلة والعروض والطلبات، وأضفت تصدير الفواتير بصيغة PDF.'],
-      ['On Android, I integrated the product API and worked on sign-in, cart updates and checkout screens in Java. My contributions span three shared repositories.', 'على أندرويد، ربطت واجهة المنتجات وطوّرت أجزاء من تسجيل الدخول وتحديث السلة وشاشات إتمام الشراء بلغة Java. تتوزع مساهماتي على ثلاثة مستودعات مشتركة.'],
+      ['I contributed across the team repositories for the API, Android and web parts of the product, keeping the storefront and service layers aligned.', 'ساهمت عبر مستودعات الفريق الخاصة بالواجهات البرمجية وتطبيق Android والجزء الويب من المنتج، مع الحفاظ على اتساق طبقات المتجر والخدمات.'],
+      ['The public code is split by responsibility: Fashion-APIs, Fashion-V2 and Fashion, with additional Android and web repositories maintained by the team.', 'ينقسم الكود العام حسب المسؤولية إلى Fashion-APIs وFashion-V2 وFashion، مع مستودعات إضافية لتطبيقات Android والويب يديرها الفريق.'],
     ],
   },
   {
@@ -105,16 +105,16 @@ export const projects = [
     stack: ['Flutter', 'Dart', 'Firebase', 'Laravel'],
     repos: ['jwark-user-app', 'jwark-provider-app', 'jwark-admin-dashboard'],
     summary: [
-      'Arabic localization and booking flows across customer and provider apps for home services.',
-      'تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.',
+      'A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.',
+      'منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.',
     ],
     problem: [
-      'A booking involves two people looking at the same appointment from different sides. Both apps need consistent language and phone sign-in that fits the local market.',
-      'يشاهد العميل ومقدّم الخدمة الحجز نفسه من زاويتين مختلفتين. يحتاج الطرفان إلى مصطلحات متّسقة وتجربة دخول برقم الهاتف تناسب السوق المحلي.',
+      'A home-service booking has two operational sides: the customer requests a service and the provider manages delivery. The administration team needs a separate control surface.',
+      'يمتلك حجز الخدمة المنزلية جانبين تشغيليين: يطلب العميل الخدمة ويدير مقدّمها التنفيذ، بينما يحتاج فريق الإدارة إلى لوحة تحكم مستقلة.',
     ],
     work: [
-      ['I adapted an existing Flutter booking solution, revising onboarding, phone verification and Arabic wording in both mobile apps.', 'خصّصت حل حجوزات قائمًا على Flutter، وعدّلت خطوات التعريف بالتطبيق والتحقق من الهاتف والنصوص العربية في التطبيقين.'],
-      ['I worked across the provider profile, customer journey and Laravel administration panel to align the service configuration.', 'عملت على ملف مقدّم الخدمة ورحلة العميل ولوحة الإدارة المبنية على Laravel لتوحيد إعدادات الخدمات.'],
+      ['I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.', 'عملت على تطبيقي Flutter للعميل ومقدّم الخدمة، مع تمثيل طرفَي دورة الخدمة في تطبيقين منفصلين.'],
+      ['I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.', 'ربطت عمل المنتج على الجوال بمستودعات الإدارة المبنية على Laravel وPHP لإدارة تشغيل الخدمة.'],
     ],
   },
   {

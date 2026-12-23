@@ -9,12 +9,12 @@
 
 ## Project case studies
 
-- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md): A Python MCP server that lets coding agents pick up unfinished work after a restart.
-- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md): Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.
-- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md): A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.
-- [Multi-Agent Workspace](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md): A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.
-- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md): A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.
-- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md): Arabic localization and booking flows across customer and provider apps for home services.
+- [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md): A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.
+- [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md): A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.
+- [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md): G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.
+- [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md): A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.
+- [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md): A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.
+- [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md): A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.
 - [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md): Warranty activation at the point of sale, public verification and dealer claim tracking.
 - [Sanad](https://ahmed-coding.vercel.app/projects/sanad/index.md): An Arabic marketplace for lending and donating medical equipment in Yemen.
 - [Workforce Operations](https://ahmed-coding.vercel.app/projects/workforce/index.md): An Arabic operations portal for employee records, contract history and document renewals.
@@ -24,12 +24,12 @@
 
 ## دراسات المشاريع
 
-- [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md): خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.
-- [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md): بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.
-- [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md): تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.
-- [منصة الوكلاء الذكيين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md): مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.
-- [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md): مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.
-- [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md): تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.
+- [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md): نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.
+- [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md): نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.
+- [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md): G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.
+- [منظومة وكلاء MAS السياديين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md): منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.
+- [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md): مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.
+- [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md): منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.
 - [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md): تفعيل الضمان عند البيع، والتحقق العام من صلاحيته، ومتابعة مطالبات الوكلاء.
 - [سَنَد](https://ahmed-coding.vercel.app/ar/projects/sanad/index.md): منصة يمنية لإعارة الأجهزة الطبية والتبرع بها بين أفراد المجتمع.
 - [إدارة شؤون العاملين](https://ahmed-coding.vercel.app/ar/projects/workforce/index.md): بوابة عربية لإدارة سجلات الموظفين وتاريخ العقود وتجديد الوثائق.

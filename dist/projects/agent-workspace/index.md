@@ -1,8 +1,8 @@
-# Multi-Agent Workspace
+# Sovereign MAS Agent Suite
 
 [Original page](https://ahmed-coding.vercel.app/projects/agent-workspace/)
 
-A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.
+A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.
 
 Ahmed M. Hamzah · Private work
 
@@ -10,17 +10,17 @@ GitHub activity: Oct 2026 – Nov 2026
 
 ## The challenge
 
-An agent answering a question needs the right documents and a controlled set of tools. With several teams sharing infrastructure, both have to respect the boundaries of each workspace.
+A multi-agent system needs clear boundaries between roles, governed tools and evidence that can be checked before changes move forward.
 
 ## My approach
 
-I split the runtime, knowledge store and tool registry into Frappe apps. Document ingestion handles chunking, embeddings and separate storage for each site.
+I organized the suite as installable Frappe apps on the version-16 branch, separating agent responsibilities instead of presenting them as one undifferentiated codebase.
 
-I connected a bilingual React interface to document ingestion and added task evaluations, access rules and data retention checks.
+The security app exposes a governed artefact scan with severity buckets, safe/unsafe gate logic, hashing and a weekly full-scan workflow.
 
 ## Technologies
 
-Python · Frappe · React · TypeScript · Embeddings
+Python · Frappe · Bench · MCP · Security scanning
 
 ## Contact
 

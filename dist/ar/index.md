@@ -40,7 +40,7 @@
 - [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md)
 - [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md)
 - [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md)
-- [منصة الوكلاء الذكيين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
+- [منظومة وكلاء MAS السياديين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
 - [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md)
 - [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md)
 - [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md)

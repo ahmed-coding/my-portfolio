@@ -40,7 +40,7 @@ I led five backend developers and coordinated with frontend and mobile teams. We
 - [Gravitas Core](https://ahmed-coding.vercel.app/projects/gravitas-core/index.md)
 - [AI Real Estate Platform](https://ahmed-coding.vercel.app/projects/real-estate/index.md)
 - [Hotel Operations Suite](https://ahmed-coding.vercel.app/projects/hotel-operations/index.md)
-- [Multi-Agent Workspace](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
+- [Sovereign MAS Agent Suite](https://ahmed-coding.vercel.app/projects/agent-workspace/index.md)
 - [Fashion Commerce](https://ahmed-coding.vercel.app/projects/fashion/index.md)
 - [Jwark Home Services](https://ahmed-coding.vercel.app/projects/jwark/index.md)
 - [Warranty Management](https://ahmed-coding.vercel.app/projects/warranty/index.md)
@@ -85,7 +85,7 @@ Tell me who will use the product, which task takes the most time today and what 
 
 [Original page](https://ahmed-coding.vercel.app/projects/gravitas-core/)
 
-A Python MCP server that lets coding agents pick up unfinished work after a restart.
+A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.
 
 Ahmed M. Hamzah · Public code
 
@@ -126,7 +126,7 @@ Python · MCP · SQLite · Playwright
 
 [Original page](https://ahmed-coding.vercel.app/projects/real-estate/)
 
-Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.
+A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.
 
 Ahmed M. Hamzah · Public code
 
@@ -134,13 +134,13 @@ GitHub activity: Jan 2024 – Mar 2026
 
 ## The challenge
 
-A buyer needs fast search results while a seller may be generating a description or estimating a price. Putting every request through the same process makes lightweight interactions wait for slower ones.
+Real-estate products often combine fast catalog queries with slower AI, search and messaging workloads. Treating them as one process makes the platform harder to scale and maintain.
 
 ## My approach
 
 I kept Django as the API gateway and separated AI, search and real-time messaging into services. Heavy jobs run through Celery workers.
 
-I combined Elasticsearch filters with a retrieval-based assistant so people can explore the catalog with structured criteria or a question in their own words.
+I combined Elasticsearch search, WebSocket communication, Celery workers and a RAG-based assistant so each workload can evolve independently.
 
 ## Technologies
 
@@ -168,7 +168,7 @@ Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
 
 [Original page](https://ahmed-coding.vercel.app/projects/hotel-operations/)
 
-A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.
+G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.
 
 Ahmed M. Hamzah · Private work
 
@@ -176,17 +176,17 @@ GitHub activity: Nov 2026 – Dec 2026
 
 ## The challenge
 
-Reception and housekeeping need a shared view of room readiness. The company operating the software also needs to manage subscriptions across properties while keeping each hotel’s records separate.
+Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.
 
 ## My approach
 
-I worked on a Windows application in C# and .NET that connects reservations, arrivals, room status and checkout in one hotel-local workflow.
+I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.
 
-I separated licensing, billing and support into a Django platform with a versioned REST API and audit records scoped to each property.
+I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.
 
 ## Technologies
 
-C# · .NET · Django · Django REST Framework
+C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
 
 ## Contact
 
@@ -201,11 +201,11 @@ C# · .NET · Django · Django REST Framework
 
 ---
 
-# Multi-Agent Workspace
+# Sovereign MAS Agent Suite
 
 [Original page](https://ahmed-coding.vercel.app/projects/agent-workspace/)
 
-A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.
+A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.
 
 Ahmed M. Hamzah · Private work
 
@@ -213,17 +213,17 @@ GitHub activity: Oct 2026 – Nov 2026
 
 ## The challenge
 
-An agent answering a question needs the right documents and a controlled set of tools. With several teams sharing infrastructure, both have to respect the boundaries of each workspace.
+A multi-agent system needs clear boundaries between roles, governed tools and evidence that can be checked before changes move forward.
 
 ## My approach
 
-I split the runtime, knowledge store and tool registry into Frappe apps. Document ingestion handles chunking, embeddings and separate storage for each site.
+I organized the suite as installable Frappe apps on the version-16 branch, separating agent responsibilities instead of presenting them as one undifferentiated codebase.
 
-I connected a bilingual React interface to document ingestion and added task evaluations, access rules and data retention checks.
+The security app exposes a governed artefact scan with severity buckets, safe/unsafe gate logic, hashing and a weekly full-scan workflow.
 
 ## Technologies
 
-Python · Frappe · React · TypeScript · Embeddings
+Python · Frappe · Bench · MCP · Security scanning
 
 ## Contact
 
@@ -242,7 +242,7 @@ Python · Frappe · React · TypeScript · Embeddings
 
 [Original page](https://ahmed-coding.vercel.app/projects/fashion/)
 
-A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.
+A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.
 
 Ahmed M. Hamzah · Team contributor
 
@@ -254,9 +254,9 @@ A shopper sees the same purchase as a cart, an order and an invoice. The Android
 
 ## My approach
 
-I contributed to the team’s Django REST APIs for products, carts, favorites, promotions and orders, and added PDF invoice export.
+I contributed across the team repositories for the API, Android and web parts of the product, keeping the storefront and service layers aligned.
 
-On Android, I integrated the product API and worked on sign-in, cart updates and checkout screens in Java. My contributions span three shared repositories.
+The public code is split by responsibility: Fashion-APIs, Fashion-V2 and Fashion, with additional Android and web repositories maintained by the team.
 
 ## Technologies
 
@@ -285,7 +285,7 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 [Original page](https://ahmed-coding.vercel.app/projects/jwark/)
 
-Arabic localization and booking flows across customer and provider apps for home services.
+A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.
 
 Ahmed M. Hamzah · Public code
 
@@ -293,13 +293,13 @@ GitHub activity: Feb 2026 – Apr 2026
 
 ## The challenge
 
-A booking involves two people looking at the same appointment from different sides. Both apps need consistent language and phone sign-in that fits the local market.
+A home-service booking has two operational sides: the customer requests a service and the provider manages delivery. The administration team needs a separate control surface.
 
 ## My approach
 
-I adapted an existing Flutter booking solution, revising onboarding, phone verification and Arabic wording in both mobile apps.
+I worked across the customer and provider Flutter applications, keeping the two sides of the service workflow represented in separate mobile clients.
 
-I worked across the provider profile, customer journey and Laravel administration panel to align the service configuration.
+I connected the mobile product work with the Laravel/PHP administration repositories used to manage the service operation.
 
 ## Technologies
 
@@ -598,7 +598,7 @@ Django · Django REST Framework · Speech-to-text · pytest
 - [Gravitas Core](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/index.md)
 - [منصة العقارات الذكية](https://ahmed-coding.vercel.app/ar/projects/real-estate/index.md)
 - [نظام إدارة الفنادق](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/index.md)
-- [منصة الوكلاء الذكيين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
+- [منظومة وكلاء MAS السياديين](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/index.md)
 - [منصة فاشن للتجارة الإلكترونية](https://ahmed-coding.vercel.app/ar/projects/fashion/index.md)
 - [جوارك للخدمات المنزلية](https://ahmed-coding.vercel.app/ar/projects/jwark/index.md)
 - [إدارة الضمانات](https://ahmed-coding.vercel.app/ar/projects/warranty/index.md)
@@ -643,7 +643,7 @@ Django · Django REST Framework · Speech-to-text · pytest
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/gravitas-core/)
 
-خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.
+نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.
 
 أحمد محب حمزه · كود متاح
 
@@ -684,7 +684,7 @@ Python · MCP · SQLite · Playwright
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/real-estate/)
 
-بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.
+نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.
 
 أحمد محب حمزه · كود متاح
 
@@ -692,13 +692,13 @@ Python · MCP · SQLite · Playwright
 
 ## التحدي
 
-يحتاج المشتري إلى نتائج بحث سريعة في الوقت الذي يطلب فيه البائع تقدير السعر أو توليد وصف للعقار. جمع هذه الطلبات في مسار واحد يبطئ التفاعلات البسيطة.
+تجمع منصات العقارات بين استعلامات الكتالوج السريعة وأحمال الذكاء الاصطناعي والبحث والمراسلة الأبطأ. التعامل معها كعملية واحدة يجعل التوسع والصيانة أصعب.
 
 ## طريقة العمل
 
 استخدمت Django بوابة للطلبات، وفصلت الذكاء الاصطناعي والبحث والمراسلة الفورية في خدمات مستقلة، وأسندت المهام الطويلة إلى Celery.
 
-جمعت بين مرشحات Elasticsearch ومساعد يسترجع معلومات العقارات ليتمكن المستخدم من تحديد شروط البحث أو طرح سؤال بلغته.
+جمعت بين بحث Elasticsearch والتواصل عبر WebSocket وعمال Celery ومساعد مبني على RAG بحيث يمكن تطوير كل حمل بشكل مستقل.
 
 ## التقنيات
 
@@ -726,7 +726,7 @@ Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/hotel-operations/)
 
-تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.
+G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.
 
 أحمد محب حمزه · عمل خاص
 
@@ -734,17 +734,17 @@ Django · FastAPI · PostgreSQL · Elasticsearch · Celery · WebSockets · RAG
 
 ## التحدي
 
-يحتاج الاستقبال والتدبير الفندقي إلى معرفة جاهزية الغرف لحظة بلحظة، وتحتاج الشركة المشغّلة إلى إدارة الاشتراكات مع فصل سجلات كل فندق.
+تحتاج فرق الفندق إلى مسار محلي واحد للحجوزات والوصول والمغادرة وجاهزية الغرف والتدبير الفندقي، بينما تحتاج الشركة المطوّرة إلى منصة مستقلة تفصل العملاء والعقود حسب المنشأة.
 
 ## طريقة العمل
 
-طوّرت ضمن تطبيق Windows باستخدام C# و.NET مسارًا يربط الحجوزات والوصول وحالة الغرفة والمغادرة على مستوى الفندق.
+صمّمت وحدة Windows المكتبية حول الحجوزات والاستقبال والوصول والمغادرة وباقات النزلاء وجاهزية الغرف والتدبير الفندقي واستمرارية العمل محليًا.
 
-فصلت التراخيص والفوترة والدعم في منصة Django بواجهة REST ذات إصدارات وسجل تدقيق خاص بكل منشأة.
+فصلت منصة الشركة في خدمة مبنية على Django وDjango REST Framework لإدارة حسابات العملاء والتراخيص والصلاحيات والفوترة والدعم والإصدارات والاستعادة وسجل التدقيق المقيّد بالنطاق.
 
 ## التقنيات
 
-C# · .NET · Django · Django REST Framework
+C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
 
 ## التواصل
 
@@ -759,11 +759,11 @@ C# · .NET · Django · Django REST Framework
 
 ---
 
-# منصة الوكلاء الذكيين
+# منظومة وكلاء MAS السياديين
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/agent-workspace/)
 
-مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.
+منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.
 
 أحمد محب حمزه · عمل خاص
 
@@ -771,17 +771,17 @@ C# · .NET · Django · Django REST Framework
 
 ## التحدي
 
-يحتاج الوكيل إلى وثائق محددة وأدوات مسموح بها للإجابة عن الأسئلة. وعندما تشترك فرق عدة في البنية التحتية يجب أن تحترم كل عملية حدود مساحة العمل.
+يحتاج نظام الوكلاء المتعددين إلى حدود واضحة بين الأدوار وأدوات محكومة وأدلة يمكن التحقق منها قبل تمرير التغييرات.
 
 ## طريقة العمل
 
-فصلت التشغيل ومخزن المعرفة وسجل الأدوات في تطبيقات Frappe. تشمل معالجة الوثائق تقسيم النصوص وتوليد التضمينات وتخزين بيانات كل موقع على حدة.
+نظّمت المنظومة كتطبيقات Frappe قابلة للتثبيت على فرع version-16، مع فصل مسؤوليات الوكلاء بدل عرضها كقاعدة كود واحدة غير مميّزة.
 
-ربطت واجهة React ثنائية اللغة بإدخال المستندات، وأضفت تقييمات للمهام وقواعد للصلاحيات والتحقق من فترات الاحتفاظ بالبيانات.
+يقدّم تطبيق الأمان فحصًا محكومًا للملفات مع تصنيف للخطورة ومنطق قرار آمن/غير آمن وبصمة تجزئة ومسار فحص أسبوعي شامل.
 
 ## التقنيات
 
-Python · Frappe · React · TypeScript · Embeddings
+Python · Frappe · Bench · MCP · Security scanning
 
 ## التواصل
 
@@ -800,7 +800,7 @@ Python · Frappe · React · TypeScript · Embeddings
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/fashion/)
 
-مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.
+مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.
 
 أحمد محب حمزه · مساهم ضمن فريق
 
@@ -812,9 +812,9 @@ Python · Frappe · React · TypeScript · Embeddings
 
 ## طريقة العمل
 
-ساهمت مع الفريق في تطوير واجهات Django REST للمنتجات والسلة والمفضّلة والعروض والطلبات، وأضفت تصدير الفواتير بصيغة PDF.
+ساهمت عبر مستودعات الفريق الخاصة بالواجهات البرمجية وتطبيق Android والجزء الويب من المنتج، مع الحفاظ على اتساق طبقات المتجر والخدمات.
 
-على أندرويد، ربطت واجهة المنتجات وطوّرت أجزاء من تسجيل الدخول وتحديث السلة وشاشات إتمام الشراء بلغة Java. تتوزع مساهماتي على ثلاثة مستودعات مشتركة.
+ينقسم الكود العام حسب المسؤولية إلى Fashion-APIs وFashion-V2 وFashion، مع مستودعات إضافية لتطبيقات Android والويب يديرها الفريق.
 
 ## التقنيات
 
@@ -843,7 +843,7 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 [الصفحة الأصلية](https://ahmed-coding.vercel.app/ar/projects/jwark/)
 
-تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.
+منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.
 
 أحمد محب حمزه · كود متاح
 
@@ -851,13 +851,13 @@ Python · Django REST Framework · Android · Java · ReportLab
 
 ## التحدي
 
-يشاهد العميل ومقدّم الخدمة الحجز نفسه من زاويتين مختلفتين. يحتاج الطرفان إلى مصطلحات متّسقة وتجربة دخول برقم الهاتف تناسب السوق المحلي.
+يمتلك حجز الخدمة المنزلية جانبين تشغيليين: يطلب العميل الخدمة ويدير مقدّمها التنفيذ، بينما يحتاج فريق الإدارة إلى لوحة تحكم مستقلة.
 
 ## طريقة العمل
 
-خصّصت حل حجوزات قائمًا على Flutter، وعدّلت خطوات التعريف بالتطبيق والتحقق من الهاتف والنصوص العربية في التطبيقين.
+عملت على تطبيقي Flutter للعميل ومقدّم الخدمة، مع تمثيل طرفَي دورة الخدمة في تطبيقين منفصلين.
 
-عملت على ملف مقدّم الخدمة ورحلة العميل ولوحة الإدارة المبنية على Laravel لتوحيد إعدادات الخدمات.
+ربطت عمل المنتج على الجوال بمستودعات الإدارة المبنية على Laravel وPHP لإدارة تشغيل الخدمة.
 
 ## التقنيات
 

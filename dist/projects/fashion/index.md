@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/fashion/)
 
-A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.
+A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.
 
 Ahmed M. Hamzah · Team contributor
 
@@ -14,9 +14,9 @@ A shopper sees the same purchase as a cart, an order and an invoice. The Android
 
 ## My approach
 
-I contributed to the team’s Django REST APIs for products, carts, favorites, promotions and orders, and added PDF invoice export.
+I contributed across the team repositories for the API, Android and web parts of the product, keeping the storefront and service layers aligned.
 
-On Android, I integrated the product API and worked on sign-in, cart updates and checkout screens in Java. My contributions span three shared repositories.
+The public code is split by responsibility: Fashion-APIs, Fashion-V2 and Fashion, with additional Android and web repositories maintained by the team.
 
 ## Technologies
 

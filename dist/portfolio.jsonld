@@ -57,7 +57,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/gravitas-core/#project",
       "name": "Gravitas Core",
-      "description": "A Python MCP server that lets coding agents pick up unfinished work after a restart.",
+      "description": "A Python-native MCP control plane that gives AI coding tools persistent task state, memory, terminal and browser capabilities.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -78,7 +78,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/real-estate/#project",
       "name": "AI Real Estate Platform",
-      "description": "Property discovery, price estimates and real-time chat for a catalog of 2,000+ listings.",
+      "description": "A microservices-based real-estate backend with a Django API gateway and FastAPI services for AI, search and real-time communication.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -103,7 +103,7 @@
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/hotel-operations/#project",
       "name": "Hotel Operations Suite",
-      "description": "A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.",
+      "description": "G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -113,15 +113,17 @@
         "C#",
         ".NET",
         "Django",
-        "Django REST Framework"
+        "Django REST Framework",
+        "MySQL",
+        "PostgreSQL"
       ],
       "inLanguage": "en"
     },
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/projects/agent-workspace/#project",
-      "name": "Multi-Agent Workspace",
-      "description": "A shared workspace for AI agents, with document retrieval, tool permissions and task evaluation.",
+      "name": "Sovereign MAS Agent Suite",
+      "description": "A modular Frappe app suite for role-specific AI agents, with a governed security scanner and separate components for expert, BI, developer, decision and public-facing work.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -130,9 +132,9 @@
       "keywords": [
         "Python",
         "Frappe",
-        "React",
-        "TypeScript",
-        "Embeddings"
+        "Bench",
+        "MCP",
+        "Security scanning"
       ],
       "inLanguage": "en"
     },
@@ -140,7 +142,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/fashion/#project",
       "name": "Fashion Commerce",
-      "description": "A team project spanning Django APIs, an Android shopping cart, promotions and PDF invoices.",
+      "description": "A team e-commerce project split across Django APIs, Android applications and web modules for the Fashion product.",
       "contributor": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -164,7 +166,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/projects/jwark/#project",
       "name": "Jwark Home Services",
-      "description": "Arabic localization and booking flows across customer and provider apps for home services.",
+      "description": "A home-services product with separate Flutter apps for customers and providers plus a Laravel administration surface.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -306,7 +308,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/gravitas-core/#project",
       "name": "Gravitas Core",
-      "description": "خادم MCP بلغة Python يمكّن وكلاء البرمجة من استئناف المهام بعد إعادة التشغيل.",
+      "description": "نواة تحكم بلغة Python عبر MCP تمنح أدوات البرمجة بالذكاء الاصطناعي حالة مهام وذاكرة وقدرات للتعامل مع الطرفية والمتصفح بشكل مستمر.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -327,7 +329,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/real-estate/#project",
       "name": "منصة العقارات الذكية",
-      "description": "بحث وتقدير أسعار ومحادثات فورية في منصة تضم أكثر من ٢٬٠٠٠ إعلان عقاري.",
+      "description": "نظام خلفي عقاري مبني على الخدمات المصغّرة، تقوده بوابة Django وتدعمه خدمات FastAPI للذكاء الاصطناعي والبحث والتواصل الفوري.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -352,7 +354,7 @@
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/hotel-operations/#project",
       "name": "نظام إدارة الفنادق",
-      "description": "تطبيق مكتبي لموظفي الفندق، ومنصة مستقلة لإدارة حسابات العملاء والتراخيص.",
+      "description": "G4 منتج لإدارة عمليات الفنادق يربط سير عمل مكتبيًا على Windows بمنصة مستقلة لحسابات العملاء والتراخيص والاحتفاظ بالبيانات.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -362,15 +364,17 @@
         "C#",
         ".NET",
         "Django",
-        "Django REST Framework"
+        "Django REST Framework",
+        "MySQL",
+        "PostgreSQL"
       ],
       "inLanguage": "ar"
     },
     {
       "@type": "CreativeWork",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/agent-workspace/#project",
-      "name": "منصة الوكلاء الذكيين",
-      "description": "مساحة عمل مشتركة لوكلاء الذكاء الاصطناعي، تشمل استرجاع المستندات وصلاحيات الأدوات وتقييم المهام.",
+      "name": "منظومة وكلاء MAS السياديين",
+      "description": "منظومة تطبيقات Frappe معيارية لوكلاء ذكاء اصطناعي متخصصين، مع ماسح أمني محكوم ومكوّنات منفصلة للخبير والتحليلات والمطوّر والقرار والواجهات العامة.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -379,9 +383,9 @@
       "keywords": [
         "Python",
         "Frappe",
-        "React",
-        "TypeScript",
-        "Embeddings"
+        "Bench",
+        "MCP",
+        "Security scanning"
       ],
       "inLanguage": "ar"
     },
@@ -389,7 +393,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/fashion/#project",
       "name": "منصة فاشن للتجارة الإلكترونية",
-      "description": "مشروع جماعي شاركت فيه بتطوير واجهات Django وسلة التسوّق على أندرويد والعروض وفواتير PDF.",
+      "description": "مشروع تجارة إلكترونية جماعي موزّع بين واجهات Django وتطبيقات Android ووحدات ويب لمنتج Fashion.",
       "contributor": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },
@@ -413,7 +417,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://ahmed-coding.vercel.app/ar/projects/jwark/#project",
       "name": "جوارك للخدمات المنزلية",
-      "description": "تخصيص تجربة الحجز وتعريب تطبيقي العميل ومقدّم الخدمة ضمن منصة للخدمات المنزلية.",
+      "description": "منتج للخدمات المنزلية يضم تطبيقَي Flutter منفصلين للعملاء ومقدّمي الخدمة، إلى جانب لوحة إدارة مبنية على Laravel.",
       "author": {
         "@id": "https://ahmed-coding.vercel.app/#ahmed"
       },

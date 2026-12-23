@@ -2,7 +2,7 @@
 
 [Original page](https://ahmed-coding.vercel.app/projects/hotel-operations/)
 
-A desktop workspace for hotel staff and a separate platform for customer accounts and licensing.
+G4 is a hotel operations product that connects a Windows desktop workflow with a separate company platform for accounts, licensing and retention.
 
 Ahmed M. Hamzah · Private work
 
@@ -10,17 +10,17 @@ GitHub activity: Nov 2026 – Dec 2026
 
 ## The challenge
 
-Reception and housekeeping need a shared view of room readiness. The company operating the software also needs to manage subscriptions across properties while keeping each hotel’s records separate.
+Hotel teams need one local workflow for reservations, check-in/out, room readiness and housekeeping, while the software company needs a separate tenant-scoped platform for its customers and contracts.
 
 ## My approach
 
-I worked on a Windows application in C# and .NET that connects reservations, arrivals, room status and checkout in one hotel-local workflow.
+I shaped the Windows desktop module around reservations, reception, check-in/out, guest packages, room readiness, housekeeping and hotel-local continuity.
 
-I separated licensing, billing and support into a Django platform with a versioned REST API and audit records scoped to each property.
+I separated the company platform into a Django and Django REST Framework service for customer accounts, licensing, entitlements, billing, support, releases, recovery and scoped audit.
 
 ## Technologies
 
-C# · .NET · Django · Django REST Framework
+C# · .NET · Django · Django REST Framework · MySQL · PostgreSQL
 
 ## Contact
 
